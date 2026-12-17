@@ -1,0 +1,506 @@
+mode,split,epoch,scan_weight,episode,file,sfc_id,arrival,decision_time,deadline,length,arrivals_in_slot,reason,stage,vnf_index,stage_start,servers,after_cpu,after_ram,after_hdd,after_stage,after_destination,candidate_failures
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,0,0.0,0.0,30.4812060151,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,2,0.0,0.0,25.9868878696,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,1,0.0,0.0,34.0163847087,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,3,0.0,0.0,30.2759589196,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,4,1.0,1.0,38.4741442013,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,5,1.0,1.0,29.183623397,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,6,1.0,1.0,42.9028893322,8,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,7,2.0,2.0,30.658033242,6,4,schedule_conflict,vnf,4,15.242332241664965,31,29,28,25,0,0,"{""cpu"": 2, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 25}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,8,2.0,2.0,12.8290941174,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,10,2.0,2.0,36.7291627105,6,4,schedule_conflict,vnf,5,19.53648811088688,31,30,26,25,0,0,"{""bandwidth"": 1, ""cpu"": 1, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,9,2.0,2.0,38.9510276413,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,11,3.0,3.0,14.0990710541,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,12,3.0,3.0,27.1643132321,4,2,schedule_conflict,vnf,2,7.270577236191769,31,30,25,21,0,0,"{""cpu"": 1, ""hdd"": 4, ""ram"": 5, ""schedule_conflict"": 21}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,13,4.0,4.0,37.1442142919,6,2,schedule_conflict,vnf,2,8.681357816327509,31,29,27,18,0,0,"{""cpu"": 2, ""hdd"": 9, ""ram"": 2, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,14,4.0,4.0,28.6156184342,4,2,bandwidth,destination,4,18.26282529873385,31,30,26,24,14,0,"{""bandwidth"": 14, ""cpu"": 1, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,15,6.0,6.0,45.1140408758,7,1,schedule_conflict,vnf,5,24.797859262921662,31,28,27,20,0,0,"{""bandwidth"": 8, ""cpu"": 3, ""hdd"": 7, ""ram"": 1, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,16,7.0,7.0,25.9428553848,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,17,7.0,7.0,21.171322339699998,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,20,8.0,8.0,24.5735735244,3,4,schedule_conflict,vnf,2,14.348323641412115,31,21,11,9,0,0,"{""cpu"": 10, ""hdd"": 2, ""ram"": 10, ""schedule_conflict"": 9}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,19,8.0,8.0,19.827816868,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,18,8.0,8.0,24.7780907398,3,4,bandwidth,destination,3,15.43486556171136,31,28,26,22,5,0,"{""bandwidth"": 19, ""cpu"": 3, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,21,8.0,8.0,27.9860104508,3,4,bandwidth,destination,3,17.807340634543635,31,30,28,25,13,0,"{""bandwidth"": 21, ""cpu"": 1, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,22,9.0,9.0,40.3222283985,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,23,10.0,10.0,33.929966649600004,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,25,11.0,11.0,46.0513417171,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,26,11.0,11.0,44.0052681385,6,3,bandwidth,vnf,3,20.008261414576864,31,30,26,23,0,0,"{""bandwidth"": 14, ""cpu"": 1, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 9}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,24,11.0,11.0,49.9235027656,7,3,schedule_conflict,vnf,2,15.965346220946657,31,26,23,18,0,0,"{""cpu"": 5, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,28,12.0,12.0,25.4064101354,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,27,12.0,12.0,24.4291638543,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,29,13.0,13.0,28.9203457149,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,30,14.0,14.0,39.6159186285,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,32,14.0,14.0,53.8148331236,8,3,schedule_conflict,vnf,4,25.849230559418366,31,26,22,20,0,0,"{""bandwidth"": 9, ""cpu"": 5, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,31,14.0,14.0,40.7156015314,5,3,bandwidth,vnf,2,18.136186063703413,31,21,11,9,0,0,"{""bandwidth"": 9, ""cpu"": 10, ""hdd"": 2, ""ram"": 10}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,33,15.0,15.0,52.673955087,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,35,16.0,16.0,39.7952791907,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,34,16.0,16.0,54.7246967209,7,3,schedule_conflict,vnf,4,26.045933497544752,31,28,24,20,0,0,"{""cpu"": 3, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,36,16.0,16.0,35.4155280919,3,3,bandwidth,vnf,1,16.0,31,26,18,13,0,0,"{""bandwidth"": 10, ""cpu"": 5, ""hdd"": 5, ""ram"": 8, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,39,17.0,17.0,36.1056764007,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,38,17.0,17.0,28.6741860275,2,3,bandwidth,vnf,1,17.0,31,26,18,14,0,0,"{""bandwidth"": 11, ""cpu"": 5, ""hdd"": 4, ""ram"": 8, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,37,17.0,17.0,60.2366778474,8,3,bandwidth,vnf,1,17.0,31,26,15,12,0,0,"{""bandwidth"": 11, ""cpu"": 5, ""hdd"": 3, ""ram"": 11, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,41,19.0,19.0,54.5743984301,6,2,schedule_conflict,vnf,3,25.18817843164993,31,20,8,5,0,0,"{""cpu"": 11, ""hdd"": 3, ""ram"": 12, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,40,19.0,19.0,48.9812406977,5,2,schedule_conflict,vnf,1,19.0,31,19,8,6,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 11, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,42,22.0,22.0,44.035079101,4,4,schedule_conflict,vnf,2,25.67025834797423,31,27,23,19,0,0,"{""bandwidth"": 7, ""cpu"": 4, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,45,22.0,22.0,65.8000607495,7,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,43,22.0,22.0,41.7565656541,4,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,44,22.0,22.0,33.8627153444,2,4,schedule_conflict,vnf,2,27.20520708266625,31,25,20,17,0,0,"{""bandwidth"": 2, ""cpu"": 6, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,46,24.0,24.0,58.8434313837,7,2,schedule_conflict,vnf,2,29.422184905389727,31,27,12,11,0,0,"{""cpu"": 4, ""hdd"": 1, ""ram"": 15, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,47,24.0,24.0,72.6190801585,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,49,25.0,25.0,54.082627471500004,5,3,schedule_conflict,vnf,1,25.0,31,18,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 11, ""schedule_conflict"": 4}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,48,25.0,25.0,62.0230061227,8,3,bandwidth,vnf,3,32.44911033961295,31,25,21,19,0,0,"{""bandwidth"": 13, ""cpu"": 6, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,50,25.0,25.0,71.442885226,8,3,schedule_conflict,vnf,1,25.0,31,26,18,14,0,0,"{""bandwidth"": 6, ""cpu"": 5, ""hdd"": 4, ""ram"": 8, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,53,26.0,26.0,51.881349971199995,5,3,schedule_conflict,vnf,1,26.0,31,18,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 11, ""schedule_conflict"": 4}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,52,26.0,26.0,57.2410859576,6,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,51,26.0,26.0,48.522615406,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,55,27.0,27.0,64.8369443558,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,54,27.0,27.0,36.489486570400004,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,56,28.0,28.0,43.172128752700004,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,57,29.0,29.0,42.984189093,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,58,30.0,30.0,44.9946471211,3,1,schedule_conflict,vnf,2,33.61114519448605,31,26,20,14,0,0,"{""bandwidth"": 4, ""cpu"": 5, ""hdd"": 6, ""ram"": 6, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,60,34.0,34.0,70.5626545257,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,59,34.0,34.0,69.9616374261,6,2,schedule_conflict,vnf,6,57.09581238025936,31,30,29,29,0,0,"{""cpu"": 1, ""ram"": 1, ""schedule_conflict"": 29}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,62,35.0,35.0,51.96458468,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,61,35.0,35.0,56.795545444599995,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,64,36.0,36.0,49.1476147025,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,63,36.0,36.0,78.16572766050001,8,2,schedule_conflict,vnf,5,57.69499087395089,31,26,15,13,0,0,"{""cpu"": 5, ""hdd"": 2, ""ram"": 11, ""schedule_conflict"": 13}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,65,37.0,37.0,79.4385073773,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,66,38.0,38.0,48.9877015485,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,69,39.0,39.0,51.2062499957,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,68,39.0,39.0,76.5891303477,7,3,schedule_conflict,vnf,3,46.99107408948544,31,30,24,22,0,0,"{""bandwidth"": 1, ""cpu"": 1, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 21}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,67,39.0,39.0,75.7311676063,8,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,71,40.0,40.0,68.3424755064,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,70,40.0,40.0,56.690291318700005,3,3,bandwidth,destination,3,49.35689030106101,31,27,24,17,4,0,"{""bandwidth"": 6, ""cpu"": 4, ""hdd"": 7, ""ram"": 3, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,72,40.0,40.0,70.8616100127,6,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,73,41.0,41.0,72.9034071133,6,1,schedule_conflict,vnf,5,57.389977712387726,31,27,27,24,0,0,"{""cpu"": 4, ""hdd"": 3, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,74,42.0,42.0,52.2799075442,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,76,43.0,43.0,68.1415028345,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,75,43.0,43.0,57.3990218471,3,2,schedule_conflict,destination,3,51.74721133367555,31,29,23,21,3,0,"{""cpu"": 2, ""deadline"": 4, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,77,45.0,45.0,68.5354121278,4,2,schedule_conflict,vnf,2,48.73352372552965,31,30,23,18,0,0,"{""cpu"": 1, ""hdd"": 5, ""ram"": 7, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,78,45.0,45.0,79.3470754161,7,2,schedule_conflict,vnf,2,48.97254734261437,31,19,7,6,0,0,"{""cpu"": 12, ""hdd"": 1, ""ram"": 12, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,79,46.0,46.0,90.270501075,8,2,bandwidth,vnf,4,58.739543240523254,31,29,28,27,0,0,"{""bandwidth"": 16, ""cpu"": 2, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,80,46.0,46.0,58.372619136,2,2,bandwidth,destination,2,50.108400277190285,31,29,23,20,5,0,"{""bandwidth"": 3, ""cpu"": 2, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,82,47.0,47.0,86.0799716058,6,2,schedule_conflict,vnf,3,56.02775470176783,31,27,22,21,0,0,"{""bandwidth"": 1, ""cpu"": 4, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,81,47.0,47.0,78.983155393,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,83,48.0,48.0,58.1620264505,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,85,49.0,49.0,75.2531286818,5,3,schedule_conflict,vnf,3,58.29820675422543,31,30,27,24,0,0,"{""bandwidth"": 1, ""cpu"": 1, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,84,49.0,49.0,76.7956778718,6,3,schedule_conflict,vnf,4,66.12533186624339,31,31,28,27,0,0,"{""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 27}"
+HRL-VGAE,evaluation,0,,1,data/experiment_02/val\episode_0000.json,86,49.0,49.0,70.5273160055,4,3,schedule_conflict,vnf,3,58.46240879321224,31,28,28,19,0,0,"{""bandwidth"": 1, ""cpu"": 3, ""hdd"": 9, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,0,0.0,0.0,38.3780553037,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,1,1.0,1.0,12.0307872256,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,4,1.0,1.0,29.9088941866,4,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,3,1.0,1.0,26.1269129237,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,2,1.0,1.0,32.641532233,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,6,3.0,3.0,15.7308672491,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,5,3.0,3.0,33.8926118025,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,8,3.0,3.0,48.0120563944,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,7,3.0,3.0,40.0668255118,7,4,schedule_conflict,vnf,6,24.137613382970706,31,31,28,26,0,0,"{""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 26}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,10,4.0,4.0,14.6055849346,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,9,4.0,4.0,27.8405702511,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,12,5.0,5.0,36.839850878600004,7,2,schedule_conflict,vnf,4,18.16292943380339,31,29,27,24,0,0,"{""cpu"": 2, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,11,5.0,5.0,51.1334149091,8,2,bandwidth,vnf,4,20.618970902061722,31,29,27,23,0,0,"{""bandwidth"": 13, ""cpu"": 2, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,14,6.0,6.0,34.6559132932,5,4,bandwidth,vnf,4,19.79397539341142,31,31,29,24,0,0,"{""bandwidth"": 14, ""hdd"": 5, ""ram"": 2, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,15,6.0,6.0,24.1482540319,3,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,16,6.0,6.0,31.6257425649,4,4,schedule_conflict,vnf,3,14.314955580925226,31,31,27,24,0,0,"{""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,13,6.0,6.0,49.2987210767,8,4,schedule_conflict,vnf,3,15.443675570342707,31,25,13,10,0,0,"{""cpu"": 6, ""hdd"": 3, ""ram"": 12, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,17,7.0,7.0,33.4380049815,5,1,schedule_conflict,vnf,2,12.661530700048235,31,26,21,20,0,0,"{""cpu"": 5, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,20,8.0,8.0,32.0455448454,3,3,schedule_conflict,vnf,2,13.216525120757725,31,30,25,22,0,0,"{""cpu"": 1, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,19,8.0,8.0,36.206707654599995,5,3,schedule_conflict,vnf,3,16.10287167446492,31,30,28,25,0,0,"{""bandwidth"": 8, ""cpu"": 1, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,18,8.0,8.0,48.9790565653,8,3,schedule_conflict,vnf,3,16.997297072314996,31,31,27,24,0,0,"{""bandwidth"": 9, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,21,9.0,9.0,25.7579308287,3,4,schedule_conflict,vnf,2,13.712203116552969,31,30,28,25,0,0,"{""cpu"": 1, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 25}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,22,9.0,9.0,22.6604236865,3,4,schedule_conflict,vnf,3,16.724559868428493,31,31,27,24,0,0,"{""bandwidth"": 4, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,24,9.0,9.0,38.7417901174,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,23,9.0,9.0,50.6668484464,7,4,schedule_conflict,vnf,2,14.364586055018048,31,26,25,22,0,0,"{""bandwidth"": 8, ""cpu"": 5, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,25,10.0,10.0,29.1040702049,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,26,11.0,11.0,23.1476716376,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,27,11.0,11.0,51.5106755982,8,2,schedule_conflict,vnf,3,19.369974661019256,31,28,23,19,0,0,"{""cpu"": 3, ""hdd"": 4, ""ram"": 5, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,28,12.0,12.0,47.9104697358,7,1,schedule_conflict,vnf,3,20.49313389472445,31,23,12,10,0,0,"{""cpu"": 8, ""hdd"": 2, ""ram"": 11, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,29,13.0,13.0,47.5934580937,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,32,13.0,13.0,55.5723830207,7,4,schedule_conflict,vnf,2,16.76551479119627,31,23,10,7,0,0,"{""cpu"": 8, ""hdd"": 3, ""ram"": 13, ""schedule_conflict"": 7}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,31,13.0,13.0,54.5475804485,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,30,13.0,13.0,59.4890895701,8,4,schedule_conflict,vnf,2,18.895451152630304,31,27,25,20,0,0,"{""cpu"": 4, ""hdd"": 5, ""ram"": 2, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,36,14.0,14.0,34.6900392039,3,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,35,14.0,14.0,27.9446896345,2,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,34,14.0,14.0,24.8420487817,2,5,bandwidth,destination,2,17.511474837541684,31,27,24,16,6,0,"{""bandwidth"": 11, ""cpu"": 4, ""hdd"": 8, ""ram"": 3, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,37,14.0,14.0,42.779371466200004,4,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,33,14.0,14.0,48.8406881013,7,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,40,15.0,15.0,45.9504826835,6,3,schedule_conflict,vnf,3,22.760210503181817,31,28,22,18,0,0,"{""bandwidth"": 2, ""cpu"": 3, ""hdd"": 4, ""ram"": 6, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,38,15.0,15.0,51.3700944622,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,39,15.0,15.0,53.8911373618,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,45,16.0,16.0,59.9876381097,7,5,schedule_conflict,vnf,2,20.36450910220298,31,28,19,14,0,0,"{""cpu"": 3, ""hdd"": 5, ""ram"": 9, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,42,16.0,16.0,27.3216484506,2,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,41,16.0,16.0,26.428879084000002,2,5,bandwidth,vnf,2,20.01365601468415,31,25,16,12,0,0,"{""bandwidth"": 7, ""cpu"": 6, ""hdd"": 4, ""ram"": 9, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,43,16.0,16.0,58.6466980685,8,5,schedule_conflict,vnf,1,16.0,31,16,7,4,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 9, ""schedule_conflict"": 4}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,44,16.0,16.0,40.5863140418,4,5,bandwidth,vnf,2,20.562826706744055,31,25,17,11,0,0,"{""bandwidth"": 6, ""cpu"": 6, ""hdd"": 6, ""ram"": 8, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,47,17.0,17.0,63.4922200875,8,2,schedule_conflict,vnf,2,21.71707930076479,31,26,19,15,0,0,"{""bandwidth"": 1, ""cpu"": 5, ""hdd"": 4, ""ram"": 7, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,46,17.0,17.0,28.3639241294,2,2,bandwidth,vnf,2,21.687423470272062,31,23,19,15,0,0,"{""bandwidth"": 11, ""cpu"": 8, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 4}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,48,18.0,18.0,37.4727301172,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,50,19.0,19.0,60.2529249521,8,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,49,19.0,19.0,28.5196925124,2,3,schedule_conflict,vnf,1,19.0,31,28,15,10,0,0,"{""cpu"": 3, ""hdd"": 5, ""ram"": 13, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,51,19.0,19.0,47.3427241278,5,3,bandwidth,vnf,2,22.406705067987932,31,21,17,13,0,0,"{""bandwidth"": 10, ""cpu"": 10, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,53,20.0,20.0,49.6894674806,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,52,20.0,20.0,41.078024321,3,2,bandwidth,vnf,2,23.761924976973354,31,20,15,13,0,0,"{""bandwidth"": 12, ""cpu"": 11, ""hdd"": 2, ""ram"": 5, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,57,21.0,21.0,44.4248186229,5,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,56,21.0,21.0,51.0787197873,5,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,54,21.0,21.0,55.6803252449,7,5,schedule_conflict,vnf,3,29.84154519528997,31,26,20,18,0,0,"{""cpu"": 5, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,55,21.0,21.0,62.7654235991,8,5,schedule_conflict,vnf,1,21.0,31,19,12,8,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 7, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,58,21.0,21.0,55.1427047126,7,5,bandwidth,vnf,1,21.0,31,15,6,4,0,0,"{""bandwidth"": 3, ""cpu"": 16, ""hdd"": 2, ""ram"": 9, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,59,22.0,22.0,32.720272112800004,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,60,22.0,22.0,32.670068801599996,2,2,bandwidth,vnf,1,22.0,31,18,12,9,0,0,"{""bandwidth"": 6, ""cpu"": 13, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,61,23.0,23.0,47.2997066127,5,2,bandwidth,vnf,1,23.0,31,23,13,9,0,0,"{""bandwidth"": 8, ""cpu"": 8, ""hdd"": 4, ""ram"": 10, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,62,23.0,23.0,53.339668151,5,2,schedule_conflict,vnf,5,41.42324934387766,31,30,30,20,0,0,"{""cpu"": 1, ""hdd"": 10, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,63,24.0,24.0,47.2980013577,5,2,bandwidth,vnf,1,24.0,31,14,7,4,0,0,"{""bandwidth"": 3, ""cpu"": 17, ""hdd"": 3, ""ram"": 7, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,64,24.0,24.0,55.7545451011,6,2,schedule_conflict,vnf,2,29.37562251715907,31,27,18,16,0,0,"{""cpu"": 4, ""hdd"": 2, ""ram"": 9, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,65,25.0,25.0,62.745922514,7,1,schedule_conflict,vnf,2,29.17150816217879,31,25,18,16,0,0,"{""cpu"": 6, ""hdd"": 2, ""ram"": 7, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,67,26.0,26.0,54.164100379299995,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,69,26.0,26.0,59.2783485035,6,4,schedule_conflict,vnf,2,29.45338876361614,31,17,8,7,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 9, ""schedule_conflict"": 7}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,68,26.0,26.0,64.6818273458,7,4,schedule_conflict,vnf,2,29.710120490489633,31,27,17,15,0,0,"{""bandwidth"": 1, ""cpu"": 4, ""hdd"": 2, ""ram"": 10, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,66,26.0,26.0,69.5486546954,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,70,27.0,27.0,62.542674174,7,1,schedule_conflict,vnf,1,27.0,31,25,17,13,0,0,"{""cpu"": 6, ""hdd"": 4, ""ram"": 8, ""schedule_conflict"": 13}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,74,28.0,28.0,62.7349154774,6,5,schedule_conflict,vnf,2,32.69310774302045,31,22,18,17,0,0,"{""bandwidth"": 6, ""cpu"": 9, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,71,28.0,28.0,56.6620227923,5,5,schedule_conflict,vnf,5,43.03607736451064,31,30,29,23,0,0,"{""cpu"": 1, ""hdd"": 6, ""ram"": 1, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,73,28.0,28.0,42.5770588067,2,5,schedule_conflict,vnf,2,32.68897858041977,31,28,20,18,0,0,"{""bandwidth"": 6, ""cpu"": 3, ""hdd"": 2, ""ram"": 8, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,72,28.0,28.0,67.4268352313,8,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,75,28.0,28.0,61.2094751128,6,5,schedule_conflict,vnf,4,40.50236909758213,31,25,21,19,0,0,"{""bandwidth"": 7, ""cpu"": 6, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,76,29.0,29.0,37.6626184598,2,3,deadline,vnf,2,34.322048009856786,31,29,23,18,0,0,"{""cpu"": 2, ""deadline"": 18, ""hdd"": 5, ""ram"": 6}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,77,29.0,29.0,53.8748039997,4,3,schedule_conflict,vnf,4,43.03019146876868,31,26,24,20,0,0,"{""cpu"": 5, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,78,29.0,29.0,74.03597325749999,8,3,schedule_conflict,vnf,1,29.0,31,16,7,6,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 9, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,79,30.0,30.0,44.3421852226,3,1,schedule_conflict,vnf,3,38.000272493790995,31,25,21,17,0,0,"{""bandwidth"": 1, ""cpu"": 6, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,81,31.0,31.0,50.3021621595,4,2,schedule_conflict,vnf,4,42.86413977808077,31,26,24,20,0,0,"{""cpu"": 5, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,80,31.0,31.0,63.4811659376,7,2,schedule_conflict,vnf,4,44.241810195726075,31,22,11,9,0,0,"{""bandwidth"": 1, ""cpu"": 9, ""hdd"": 2, ""ram"": 11, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,82,32.0,32.0,47.864672937899996,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,85,33.0,33.0,55.3871590133,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,84,33.0,33.0,46.223494128300004,3,3,schedule_conflict,destination,3,41.13222675477336,31,29,26,20,1,0,"{""cpu"": 2, ""deadline"": 6, ""hdd"": 6, ""ram"": 3, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,83,33.0,33.0,50.257793921200005,3,3,bandwidth,vnf,1,33.0,31,21,18,16,0,0,"{""bandwidth"": 10, ""cpu"": 10, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,86,34.0,34.0,64.4801913065,5,2,schedule_conflict,vnf,3,44.06029952992745,31,28,24,20,0,0,"{""cpu"": 3, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,87,34.0,34.0,45.1252198552,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,88,35.0,35.0,49.3469253931,3,1,schedule_conflict,vnf,2,40.64625496958284,31,24,15,15,0,0,"{""bandwidth"": 1, ""cpu"": 7, ""ram"": 9, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,89,36.0,36.0,68.87141936660001,6,1,schedule_conflict,vnf,2,42.105409397904225,31,29,25,19,0,0,"{""cpu"": 2, ""hdd"": 6, ""ram"": 4, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,95,37.0,37.0,64.12108607249999,5,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,91,37.0,37.0,67.3870165334,6,7,schedule_conflict,vnf,2,41.24254418292004,31,29,24,18,0,0,"{""bandwidth"": 1, ""cpu"": 2, ""hdd"": 6, ""ram"": 5, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,94,37.0,37.0,70.57509840329999,6,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,96,37.0,37.0,51.087605308600004,2,7,schedule_conflict,vnf,1,37.0,31,23,14,12,0,0,"{""bandwidth"": 1, ""cpu"": 8, ""hdd"": 2, ""ram"": 9, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,93,37.0,37.0,74.8654626278,7,7,bandwidth,vnf,7,60.73628001859279,31,29,29,27,0,0,"{""bandwidth"": 16, ""cpu"": 2, ""hdd"": 2, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,90,37.0,37.0,73.1529322888,7,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,92,37.0,37.0,67.0706138991,5,7,bandwidth,vnf,2,41.54787968874967,31,25,21,16,0,0,"{""bandwidth"": 10, ""cpu"": 6, ""hdd"": 5, ""ram"": 4, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,97,38.0,38.0,68.6547106826,6,2,schedule_conflict,vnf,2,43.404334896013175,31,27,25,19,0,0,"{""cpu"": 4, ""hdd"": 6, ""ram"": 2, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,98,38.0,38.0,68.5256729939,6,2,schedule_conflict,vnf,1,38.0,31,26,20,16,0,0,"{""bandwidth"": 1, ""cpu"": 5, ""hdd"": 4, ""ram"": 6, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,100,39.0,39.0,50.5479708247,2,2,schedule_conflict,vnf,2,42.02348102552791,31,25,21,16,0,0,"{""cpu"": 6, ""hdd"": 5, ""ram"": 4, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,99,39.0,39.0,63.7953835076,5,2,schedule_conflict,vnf,2,44.294707417894415,31,19,9,7,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 10, ""schedule_conflict"": 7}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,101,40.0,40.0,60.2432141117,4,1,schedule_conflict,vnf,1,40.0,31,21,11,11,0,0,"{""bandwidth"": 3, ""cpu"": 10, ""ram"": 10, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,102,41.0,41.0,85.07681413489999,8,2,schedule_conflict,vnf,1,41.0,31,28,20,15,0,0,"{""bandwidth"": 2, ""cpu"": 3, ""hdd"": 5, ""ram"": 8, ""schedule_conflict"": 13}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,103,41.0,41.0,82.6001038661,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,106,42.0,42.0,68.8713920647,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,104,42.0,42.0,66.7008430326,5,3,schedule_conflict,vnf,3,52.42618865118985,31,26,23,22,0,0,"{""cpu"": 5, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,105,42.0,42.0,51.7105738761,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,107,43.0,43.0,64.4974803238,4,3,schedule_conflict,vnf,3,52.38745930368825,31,28,25,24,0,0,"{""cpu"": 3, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,108,43.0,43.0,59.8934101201,3,3,bandwidth,vnf,1,43.0,31,23,21,11,0,0,"{""bandwidth"": 8, ""cpu"": 8, ""hdd"": 10, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,109,43.0,43.0,87.8174937043,8,3,bandwidth,vnf,5,61.14810576018385,31,26,13,10,0,0,"{""bandwidth"": 8, ""cpu"": 5, ""hdd"": 3, ""ram"": 13, ""schedule_conflict"": 2}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,110,44.0,44.0,61.3360959381,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,111,45.0,45.0,66.5671156713,4,1,schedule_conflict,vnf,3,53.58281851924668,31,30,26,24,0,0,"{""cpu"": 1, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,112,46.0,46.0,66.4533388033,4,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,114,46.0,46.0,88.90533230669999,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,113,46.0,46.0,72.2998530927,6,4,bandwidth,vnf,1,46.0,31,19,8,6,0,0,"{""bandwidth"": 5, ""cpu"": 12, ""hdd"": 2, ""ram"": 11, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,115,46.0,46.0,94.89036376199999,8,4,schedule_conflict,vnf,2,50.53113372262773,31,20,8,6,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 12, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,116,48.0,48.0,81.4782753244,7,2,schedule_conflict,vnf,2,52.38380112325862,31,28,22,21,0,0,"{""bandwidth"": 2, ""cpu"": 3, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,117,48.0,48.0,78.7212635923,5,2,schedule_conflict,vnf,3,57.24024182461378,31,27,23,21,0,0,"{""cpu"": 4, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 21}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,119,49.0,49.0,79.27616139759999,5,2,schedule_conflict,vnf,3,58.10797738671935,31,30,27,24,0,0,"{""cpu"": 1, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,2,data/experiment_02/val\episode_0001.json,118,49.0,49.0,78.2503031921,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,0,0.0,0.0,46.1450336336,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,3,1.0,1.0,12.9615732317,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,2,1.0,1.0,10.2949485213,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,1,1.0,1.0,30.6441277175,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,4,2.0,2.0,32.5926383594,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,5,4.0,4.0,54.3017842978,8,1,schedule_conflict,vnf,3,14.156761508672366,31,31,29,28,0,0,"{""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 28}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,7,5.0,5.0,15.1536610034,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,8,5.0,5.0,15.1795295073,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,6,5.0,5.0,25.9980294382,4,3,schedule_conflict,vnf,4,20.34499247184931,31,26,15,13,0,0,"{""cpu"": 5, ""deadline"": 5, ""hdd"": 2, ""ram"": 11, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,12,6.0,6.0,19.1293616579,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,9,6.0,6.0,30.7316437382,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,10,6.0,6.0,45.1219144207,8,4,schedule_conflict,vnf,4,19.24028942370339,31,30,30,28,0,0,"{""cpu"": 1, ""hdd"": 2, ""schedule_conflict"": 28}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,11,6.0,6.0,48.52748257,7,4,schedule_conflict,vnf,4,18.091980753282837,31,31,29,27,0,0,"{""bandwidth"": 9, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,14,7.0,7.0,40.5240601913,7,2,schedule_conflict,vnf,4,19.92313934344905,31,25,15,12,0,0,"{""cpu"": 6, ""hdd"": 3, ""ram"": 10, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,13,7.0,7.0,44.0425424426,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,16,8.0,8.0,46.5184892581,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,15,8.0,8.0,40.2948806689,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,17,9.0,9.0,40.924751990000004,7,3,schedule_conflict,vnf,3,19.436126835343558,31,29,28,25,0,0,"{""cpu"": 2, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 25}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,19,9.0,9.0,53.2646446332,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,18,9.0,9.0,37.2383791803,5,3,schedule_conflict,vnf,2,13.936919799263054,31,31,28,23,0,0,"{""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,20,10.0,10.0,35.437009262000004,5,1,schedule_conflict,vnf,3,18.099530182661624,31,31,28,25,0,0,"{""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 25}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,21,11.0,11.0,22.9139316113,3,2,deadline,vnf,3,19.93513431245001,31,29,27,25,0,0,"{""cpu"": 2, ""deadline"": 24, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,22,11.0,11.0,43.0184194024,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,25,12.0,12.0,32.2603895547,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,23,12.0,12.0,31.1036613125,3,3,schedule_conflict,vnf,2,18.90207196070012,31,27,26,22,0,0,"{""cpu"": 4, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,24,12.0,12.0,30.1047409424,3,3,schedule_conflict,destination,3,22.418771337402326,31,24,24,20,1,0,"{""bandwidth"": 1, ""cpu"": 7, ""hdd"": 4, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,26,13.0,13.0,34.0716941074,4,2,schedule_conflict,vnf,2,17.927451000912992,31,27,24,16,0,0,"{""cpu"": 4, ""hdd"": 8, ""ram"": 3, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,27,13.0,13.0,57.3512562533,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,29,14.0,14.0,47.4714065732,6,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,33,14.0,14.0,42.104425192,5,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,31,14.0,14.0,59.9201749036,8,6,schedule_conflict,vnf,3,23.76890477159013,31,28,25,18,0,0,"{""cpu"": 3, ""hdd"": 7, ""ram"": 3, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,28,14.0,14.0,46.1506832179,6,6,schedule_conflict,vnf,3,22.26947790635907,31,27,22,18,0,0,"{""bandwidth"": 8, ""cpu"": 4, ""hdd"": 4, ""ram"": 5, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,30,14.0,14.0,58.801663007,8,6,bandwidth,vnf,2,17.7335241685561,31,28,21,18,0,0,"{""bandwidth"": 10, ""cpu"": 3, ""hdd"": 3, ""ram"": 7, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,32,14.0,14.0,60.2792701984,8,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,35,15.0,15.0,25.345464828,2,4,deadline,destination,2,21.375123851529246,31,24,19,16,1,0,"{""cpu"": 7, ""deadline"": 16, ""hdd"": 3, ""ram"": 5}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,36,15.0,15.0,34.6094470092,4,4,schedule_conflict,vnf,2,20.510465428718973,31,25,21,18,0,0,"{""cpu"": 6, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,34,15.0,15.0,30.8861806498,3,4,schedule_conflict,vnf,2,20.731938098194426,31,27,22,18,0,0,"{""cpu"": 4, ""hdd"": 4, ""ram"": 5, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,37,15.0,15.0,60.4659277173,7,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,38,16.0,16.0,59.6559810816,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,40,17.0,17.0,25.9951627807,2,2,deadline,vnf,2,23.334761417821014,31,27,22,16,0,0,"{""bandwidth"": 1, ""cpu"": 4, ""deadline"": 15, ""hdd"": 6, ""ram"": 5}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,39,17.0,17.0,54.4557050986,8,2,schedule_conflict,vnf,3,24.746516221054463,31,26,21,16,0,0,"{""cpu"": 5, ""hdd"": 5, ""ram"": 5, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,41,18.0,18.0,29.902718824700003,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,42,19.0,19.0,48.1251968336,6,2,schedule_conflict,vnf,2,24.58414806808416,31,26,20,12,0,0,"{""cpu"": 5, ""hdd"": 8, ""ram"": 6, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,43,19.0,19.0,35.0143130839,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,44,20.0,20.0,61.7921464524,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,45,20.0,20.0,35.174002450399996,3,2,schedule_conflict,vnf,2,24.579201833343518,31,26,18,13,0,0,"{""bandwidth"": 1, ""cpu"": 5, ""hdd"": 5, ""ram"": 8, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,46,21.0,21.0,30.5174116656,2,1,deadline,vnf,2,26.429421214944274,31,21,14,11,0,0,"{""bandwidth"": 1, ""cpu"": 10, ""deadline"": 8, ""hdd"": 3, ""ram"": 7, ""schedule_conflict"": 2}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,47,23.0,23.0,56.4472563447,6,2,schedule_conflict,vnf,1,23.0,31,20,6,5,0,0,"{""cpu"": 11, ""hdd"": 1, ""ram"": 14, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,48,23.0,23.0,52.131007142,6,2,bandwidth,vnf,2,27.119814888840697,31,18,9,6,0,0,"{""bandwidth"": 5, ""cpu"": 13, ""hdd"": 3, ""ram"": 9, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,50,24.0,24.0,42.346499822300004,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,51,24.0,24.0,42.2541248693,3,3,schedule_conflict,vnf,1,24.0,31,20,7,5,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 13, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,49,24.0,24.0,63.5894647386,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,53,25.0,25.0,35.2559035034,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,54,25.0,25.0,62.5518849158,8,4,schedule_conflict,vnf,6,43.70936421968427,31,31,27,25,0,0,"{""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 25}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,52,25.0,25.0,69.9185986394,8,4,schedule_conflict,vnf,5,42.689845728042584,31,23,11,10,0,0,"{""cpu"": 8, ""hdd"": 1, ""ram"": 12, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,55,25.0,25.0,43.901567616,4,4,schedule_conflict,vnf,2,28.693992570013823,31,26,19,15,0,0,"{""cpu"": 5, ""hdd"": 4, ""ram"": 7, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,57,26.0,26.0,38.8121223937,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,56,26.0,26.0,59.5625112273,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,58,27.0,27.0,49.2489058571,4,1,bandwidth,vnf,1,27.0,31,18,12,9,0,0,"{""bandwidth"": 7, ""cpu"": 13, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 2}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,59,28.0,28.0,57.307047801500005,6,1,schedule_conflict,vnf,2,32.29389608739144,31,27,20,16,0,0,"{""bandwidth"": 6, ""cpu"": 4, ""hdd"": 4, ""ram"": 7, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,60,29.0,29.0,58.4104496632,6,1,schedule_conflict,vnf,2,33.72621579445834,31,19,8,7,0,0,"{""cpu"": 12, ""hdd"": 1, ""ram"": 11, ""schedule_conflict"": 7}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,61,30.0,30.0,65.6527819029,7,1,schedule_conflict,vnf,1,30.0,31,24,18,13,0,0,"{""cpu"": 7, ""hdd"": 5, ""ram"": 6, ""schedule_conflict"": 13}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,62,31.0,31.0,51.437418923500005,3,1,schedule_conflict,destination,3,40.29548580404622,31,30,24,21,6,0,"{""cpu"": 1, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 21}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,63,32.0,32.0,62.5535556367,6,1,schedule_conflict,vnf,5,50.98690035211693,31,30,29,28,0,0,"{""cpu"": 1, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 28}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,64,33.0,33.0,60.867750967700005,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,65,33.0,33.0,54.2999599216,4,2,schedule_conflict,vnf,3,41.564126019774285,31,26,21,20,0,0,"{""cpu"": 5, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,66,34.0,34.0,58.196504606000005,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,67,34.0,34.0,63.6344418789,5,2,schedule_conflict,vnf,2,38.81464854915167,31,24,22,15,0,0,"{""cpu"": 7, ""hdd"": 7, ""ram"": 2, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,70,35.0,35.0,61.6440447588,5,3,bandwidth,vnf,5,48.50617049684826,31,25,12,10,0,0,"{""bandwidth"": 9, ""cpu"": 6, ""hdd"": 2, ""ram"": 13, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,69,35.0,35.0,77.8366906566,8,3,schedule_conflict,vnf,5,51.207319368818006,31,30,25,25,0,0,"{""cpu"": 1, ""ram"": 5, ""schedule_conflict"": 25}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,68,35.0,35.0,59.144235918700005,5,3,schedule_conflict,vnf,3,44.314348141148976,31,27,23,21,0,0,"{""cpu"": 4, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 21}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,73,36.0,36.0,68.65395755610001,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,71,36.0,36.0,69.5333496238,6,3,schedule_conflict,vnf,3,44.42597635637196,31,26,22,20,0,0,"{""bandwidth"": 2, ""cpu"": 5, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,72,36.0,36.0,74.3442326385,6,3,schedule_conflict,vnf,3,44.466961480252394,31,31,24,22,0,0,"{""hdd"": 2, ""ram"": 7, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,74,37.0,37.0,79.1644307611,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,75,38.0,38.0,51.1406790665,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,76,39.0,39.0,61.3478313891,5,2,schedule_conflict,vnf,2,42.71592358793599,31,24,19,18,0,0,"{""cpu"": 7, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,77,39.0,39.0,49.4555298344,2,2,schedule_conflict,vnf,2,42.197540379111764,31,28,23,16,0,0,"{""cpu"": 3, ""hdd"": 7, ""ram"": 5, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,78,41.0,41.0,53.4627120953,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,79,41.0,41.0,53.4864453476,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,80,42.0,42.0,59.8955692436,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,81,42.0,42.0,77.275401504,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,82,43.0,43.0,81.85834472330001,7,2,schedule_conflict,vnf,1,43.0,31,28,20,16,0,0,"{""cpu"": 3, ""hdd"": 4, ""ram"": 8, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,83,43.0,43.0,85.9192608897,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,84,44.0,44.0,63.207592802,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,85,44.0,44.0,83.65798670609999,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,87,45.0,45.0,66.0838782382,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,88,45.0,45.0,65.5345247103,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,86,45.0,45.0,59.768629040600004,3,3,bandwidth,vnf,1,45.0,31,26,16,14,0,0,"{""bandwidth"": 13, ""cpu"": 5, ""hdd"": 2, ""ram"": 10, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,90,46.0,46.0,70.2286341671,4,2,bandwidth,vnf,1,46.0,31,27,16,13,0,0,"{""bandwidth"": 13, ""cpu"": 4, ""hdd"": 3, ""ram"": 11}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,89,46.0,46.0,67.6484428299,4,2,bandwidth,vnf,1,46.0,31,26,17,14,0,0,"{""bandwidth"": 14, ""cpu"": 5, ""hdd"": 3, ""ram"": 9}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,91,47.0,47.0,79.1072652583,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,93,48.0,48.0,78.1510086211,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,95,48.0,48.0,60.2800402543,2,4,bandwidth,vnf,1,48.0,31,21,10,10,0,0,"{""bandwidth"": 10, ""cpu"": 10, ""ram"": 11}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,94,48.0,48.0,70.158755171,4,4,bandwidth,vnf,1,48.0,31,26,14,10,0,0,"{""bandwidth"": 10, ""cpu"": 5, ""hdd"": 4, ""ram"": 12}"
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,92,48.0,48.0,91.1788583199,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,97,49.0,49.0,84.6492021568,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_02/val\episode_0002.json,96,49.0,49.0,69.2479056968,4,2,bandwidth,vnf,1,49.0,31,26,18,13,0,0,"{""bandwidth"": 13, ""cpu"": 5, ""hdd"": 5, ""ram"": 8}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,0,0.0,0.0,31.3865661361,5,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,1,2.0,2.0,41.5896319153,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,2,3.0,3.0,26.3589004237,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,4,3.0,3.0,27.6876890529,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,3,3.0,3.0,43.0179416419,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,7,4.0,4.0,23.1370741164,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,6,4.0,4.0,36.8857739548,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,5,4.0,4.0,33.4503295221,5,3,schedule_conflict,vnf,3,13.234015166319072,31,31,27,25,0,0,"{""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 25}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,8,5.0,5.0,36.476744936399996,6,1,schedule_conflict,vnf,4,17.314683958007258,31,29,28,25,0,0,"{""bandwidth"": 8, ""cpu"": 2, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,9,6.0,6.0,21.7874677214,3,1,deadline,vnf,3,16.937931589879465,31,30,27,26,0,0,"{""bandwidth"": 2, ""cpu"": 1, ""deadline"": 12, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,12,7.0,7.0,23.861450853,3,4,schedule_conflict,vnf,3,15.706603238384007,31,28,23,23,0,0,"{""cpu"": 3, ""ram"": 5, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,11,7.0,7.0,28.1711103236,4,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,13,7.0,7.0,57.5801015249,8,4,schedule_conflict,vnf,3,16.865766426430756,31,29,24,23,0,0,"{""cpu"": 2, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,10,7.0,7.0,23.5921847569,3,4,schedule_conflict,vnf,3,15.981393810585288,31,28,25,24,0,0,"{""bandwidth"": 2, ""cpu"": 3, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,14,10.0,10.0,39.509239912400005,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,15,10.0,10.0,32.184289722900004,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,16,11.0,11.0,25.006608483500003,3,1,schedule_conflict,vnf,2,17.09270138502473,31,28,26,22,0,0,"{""cpu"": 3, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,17,12.0,12.0,25.1027909922,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,18,13.0,13.0,58.4388431464,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,19,13.0,13.0,29.0398577908,3,2,schedule_conflict,vnf,2,17.125145861748656,31,24,7,6,0,0,"{""cpu"": 7, ""hdd"": 1, ""ram"": 17, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,21,14.0,14.0,48.063406058,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,20,14.0,14.0,37.4761455428,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,22,15.0,15.0,35.957806799400004,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,26,16.0,16.0,37.0698573092,4,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,25,16.0,16.0,33.483294729099995,3,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,24,16.0,16.0,52.2540470641,8,4,deadline,vnf,8,51.14224548977731,31,31,30,30,0,0,"{""deadline"": 30, ""ram"": 1}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,23,16.0,16.0,48.7146997051,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,27,17.0,17.0,50.3758258894,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,28,18.0,18.0,56.4415255772,7,2,schedule_conflict,vnf,4,29.645029157375138,31,28,26,23,0,0,"{""cpu"": 3, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,29,18.0,18.0,30.7001795773,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,31,19.0,19.0,31.172554666499998,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,30,19.0,19.0,36.5555638223,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,34,20.0,20.0,33.0489031038,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,35,20.0,20.0,33.2748475493,2,4,bandwidth,vnf,2,23.358756965747556,31,28,22,15,0,0,"{""bandwidth"": 12, ""cpu"": 3, ""hdd"": 7, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,32,20.0,20.0,47.7698014532,5,4,bandwidth,vnf,2,23.269031956451354,31,13,4,3,0,0,"{""bandwidth"": 3, ""cpu"": 18, ""hdd"": 1, ""ram"": 9}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,33,20.0,20.0,62.9426409966,8,4,schedule_conflict,vnf,1,20.0,31,19,12,11,0,0,"{""bandwidth"": 5, ""cpu"": 12, ""hdd"": 1, ""ram"": 7, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,37,22.0,22.0,50.558756571299995,5,2,schedule_conflict,vnf,2,26.54064197679677,31,20,8,6,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 12, ""schedule_conflict"": 6}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,36,22.0,22.0,46.3155904944,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,40,23.0,23.0,57.9800031724,7,3,schedule_conflict,vnf,2,27.66654506821277,31,28,24,12,0,0,"{""cpu"": 3, ""hdd"": 12, ""ram"": 4, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,38,23.0,23.0,33.6218653994,2,3,schedule_conflict,vnf,2,27.642630563581843,31,28,24,18,0,0,"{""cpu"": 3, ""deadline"": 1, ""hdd"": 6, ""ram"": 4, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,39,23.0,23.0,47.8133846693,5,3,schedule_conflict,vnf,4,37.96766193045429,31,28,26,24,0,0,"{""cpu"": 3, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,43,24.0,24.0,56.8681621547,6,5,schedule_conflict,vnf,2,28.08194937212996,31,26,17,15,0,0,"{""bandwidth"": 1, ""cpu"": 5, ""hdd"": 2, ""ram"": 9, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,41,24.0,24.0,50.117332338,5,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,44,24.0,24.0,36.993535615300004,2,5,bandwidth,vnf,1,24.0,31,26,14,11,0,0,"{""bandwidth"": 9, ""cpu"": 5, ""hdd"": 3, ""ram"": 12, ""schedule_conflict"": 2}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,45,24.0,24.0,55.6396415182,5,5,schedule_conflict,vnf,1,24.0,31,21,10,10,0,0,"{""cpu"": 10, ""ram"": 11, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,42,24.0,24.0,34.555201564,2,5,bandwidth,vnf,1,24.0,31,23,17,9,0,0,"{""bandwidth"": 9, ""cpu"": 8, ""hdd"": 8, ""ram"": 6}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,47,25.0,25.0,55.491856511600005,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,46,25.0,25.0,57.4395632248,6,2,schedule_conflict,vnf,2,29.651943446417068,31,25,21,19,0,0,"{""cpu"": 6, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,48,26.0,26.0,47.108092305,4,2,schedule_conflict,vnf,2,29.86517783862644,31,23,18,18,0,0,"{""cpu"": 8, ""ram"": 5, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,49,26.0,26.0,60.3783302932,7,2,schedule_conflict,vnf,2,30.36158419559647,31,27,20,19,0,0,"{""cpu"": 4, ""hdd"": 1, ""ram"": 7, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,50,27.0,27.0,37.0574876628,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,51,27.0,27.0,49.1173839395,4,2,schedule_conflict,vnf,3,35.963114473964765,31,31,24,21,0,0,"{""bandwidth"": 6, ""hdd"": 3, ""ram"": 7, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,52,28.0,28.0,38.9921491688,2,2,bandwidth,vnf,2,31.846408546925453,31,19,9,8,0,0,"{""bandwidth"": 6, ""cpu"": 12, ""hdd"": 1, ""ram"": 10, ""schedule_conflict"": 2}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,53,28.0,28.0,66.1196675025,7,2,schedule_conflict,vnf,3,38.56319677609058,31,30,27,25,0,0,"{""cpu"": 1, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 25}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,54,29.0,29.0,41.3097216891,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,56,30.0,30.0,51.4732249988,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,57,30.0,30.0,57.794747359,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,55,30.0,30.0,50.1033301625,4,3,schedule_conflict,vnf,2,34.72845449630315,31,30,21,16,0,0,"{""bandwidth"": 6, ""cpu"": 1, ""hdd"": 5, ""ram"": 9, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,58,31.0,31.0,65.837776272,6,1,bandwidth,vnf,1,31.0,31,27,20,17,0,0,"{""bandwidth"": 12, ""cpu"": 4, ""hdd"": 3, ""ram"": 7, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,60,32.0,32.0,45.0635186398,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,59,32.0,32.0,73.3831569859,8,2,schedule_conflict,vnf,2,38.88440862904045,31,30,27,22,0,0,"{""cpu"": 1, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,61,34.0,34.0,55.5110094987,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,63,35.0,35.0,67.1291603276,6,4,schedule_conflict,vnf,3,43.88182529791955,31,29,25,24,0,0,"{""cpu"": 2, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,62,35.0,35.0,59.3830787607,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,64,35.0,35.0,47.7046667897,2,4,bandwidth,vnf,1,35.0,31,18,8,6,0,0,"{""bandwidth"": 5, ""cpu"": 13, ""hdd"": 2, ""ram"": 10, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,65,35.0,35.0,72.8549134127,7,4,schedule_conflict,vnf,2,39.16261318235284,31,18,10,8,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 8, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,66,36.0,36.0,57.6172095795,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,67,36.0,36.0,65.3500544565,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,68,36.0,36.0,76.525041577,8,3,bandwidth,vnf,1,36.0,31,17,7,5,0,0,"{""bandwidth"": 4, ""cpu"": 14, ""hdd"": 2, ""ram"": 10, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,70,37.0,37.0,83.0781996165,8,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,71,37.0,37.0,77.4806206104,8,3,schedule_conflict,vnf,1,37.0,31,28,18,14,0,0,"{""cpu"": 3, ""hdd"": 4, ""ram"": 10, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,69,37.0,37.0,82.24159447470001,8,3,schedule_conflict,vnf,2,41.67349250272656,31,27,18,17,0,0,"{""cpu"": 4, ""hdd"": 1, ""ram"": 9, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,72,38.0,38.0,52.136936380099996,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,74,39.0,39.0,66.5537162863,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,75,39.0,39.0,76.0264592539,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,73,39.0,39.0,64.89676915769999,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,78,40.0,40.0,73.64578624340001,6,3,bandwidth,vnf,1,40.0,31,23,13,12,0,0,"{""bandwidth"": 12, ""cpu"": 8, ""hdd"": 1, ""ram"": 10}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,77,40.0,40.0,63.215707079699996,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,76,40.0,40.0,67.6570686555,6,3,schedule_conflict,vnf,3,47.6113590741033,31,22,19,17,0,0,"{""cpu"": 9, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,80,41.0,41.0,68.91811431549999,5,3,bandwidth,vnf,1,41.0,31,25,13,12,0,0,"{""bandwidth"": 12, ""cpu"": 6, ""hdd"": 1, ""ram"": 12}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,81,41.0,41.0,71.6325444574,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,79,41.0,41.0,75.4170585195,6,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,83,42.0,42.0,83.20450976320001,8,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,82,42.0,42.0,55.7700372287,3,3,bandwidth,vnf,1,42.0,31,23,16,11,0,0,"{""bandwidth"": 9, ""cpu"": 8, ""hdd"": 5, ""ram"": 7, ""schedule_conflict"": 2}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,84,42.0,42.0,88.1177588761,8,3,schedule_conflict,vnf,1,42.0,31,22,12,10,0,0,"{""cpu"": 9, ""hdd"": 2, ""ram"": 10, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,87,44.0,44.0,54.980703192600004,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,88,44.0,44.0,84.7196370629,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,86,44.0,44.0,88.92682483120001,8,4,schedule_conflict,vnf,1,44.0,31,16,11,10,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,85,44.0,44.0,76.6799864258,6,4,schedule_conflict,vnf,1,44.0,31,18,15,8,0,0,"{""bandwidth"": 3, ""cpu"": 13, ""hdd"": 7, ""ram"": 3, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,89,45.0,45.0,56.3980730321,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,90,45.0,45.0,86.3526779648,7,3,schedule_conflict,vnf,1,45.0,31,22,16,12,0,0,"{""bandwidth"": 4, ""cpu"": 9, ""hdd"": 4, ""ram"": 6, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,91,45.0,45.0,85.65467167130001,7,3,schedule_conflict,vnf,1,45.0,31,22,16,12,0,0,"{""bandwidth"": 4, ""cpu"": 9, ""hdd"": 4, ""ram"": 6, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,92,46.0,46.0,67.972964506,4,2,schedule_conflict,vnf,3,54.73811491358487,31,21,10,8,0,0,"{""cpu"": 10, ""hdd"": 2, ""ram"": 11, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,93,46.0,46.0,80.6752615613,6,2,schedule_conflict,vnf,3,55.15849805301687,31,28,24,21,0,0,"{""cpu"": 3, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 21}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,95,47.0,47.0,57.6048926554,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,94,47.0,47.0,60.807104155,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,96,47.0,47.0,85.6082219458,7,3,schedule_conflict,vnf,3,57.15735748838613,31,26,22,19,0,0,"{""cpu"": 5, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,100,48.0,48.0,59.6313264797,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,97,48.0,48.0,78.3728616378,6,4,schedule_conflict,vnf,2,52.92417519867919,31,20,16,14,0,0,"{""bandwidth"": 4, ""cpu"": 11, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,98,48.0,48.0,80.0895137743,6,4,schedule_conflict,vnf,3,57.277433577296094,31,30,24,20,0,0,"{""cpu"": 1, ""hdd"": 4, ""ram"": 6, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,99,48.0,48.0,87.67561827290001,7,4,schedule_conflict,vnf,2,52.958954280711794,31,27,18,15,0,0,"{""bandwidth"": 3, ""cpu"": 4, ""hdd"": 3, ""ram"": 9, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,102,49.0,49.0,73.51745977030001,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,104,49.0,49.0,86.1390649113,6,4,bandwidth,vnf,1,49.0,31,16,11,7,0,0,"{""bandwidth"": 7, ""cpu"": 15, ""hdd"": 4, ""ram"": 5}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,101,49.0,49.0,63.7798407284,3,4,bandwidth,vnf,1,49.0,31,21,11,8,0,0,"{""bandwidth"": 8, ""cpu"": 10, ""hdd"": 3, ""ram"": 10}"
+HRL-VGAE,evaluation,0,,4,data/experiment_02/val\episode_0003.json,103,49.0,49.0,89.2893188093,7,4,schedule_conflict,vnf,6,70.56892566902978,31,30,28,22,0,0,"{""cpu"": 1, ""hdd"": 6, ""ram"": 2, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,1,0.0,0.0,11.4238617486,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,0,0.0,0.0,30.1346311226,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,3,0.0,0.0,42.5457878423,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,2,0.0,0.0,39.8227275067,7,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,7,1.0,1.0,37.7649121653,7,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,5,1.0,1.0,22.6019342063,4,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,4,1.0,1.0,20.2665424824,3,5,bandwidth,destination,3,10.33132871151889,31,27,25,23,14,0,"{""bandwidth"": 21, ""cpu"": 4, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,6,1.0,1.0,12.834196829,2,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,8,1.0,1.0,30.4485238938,5,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,10,2.0,2.0,33.8670583138,6,3,schedule_conflict,vnf,4,18.439726596898897,31,28,25,24,0,0,"{""cpu"": 3, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,11,2.0,2.0,25.9481905299,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,9,2.0,2.0,23.8934571962,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,12,4.0,4.0,19.9751915283,3,2,deadline,vnf,3,15.618706633971545,31,28,24,21,0,0,"{""cpu"": 3, ""deadline"": 18, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,13,4.0,4.0,41.1992716,7,2,schedule_conflict,vnf,4,17.13376958330179,31,27,23,22,0,0,"{""bandwidth"": 3, ""cpu"": 4, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,14,7.0,7.0,19.675125800700002,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,16,8.0,8.0,31.3224532788,4,3,schedule_conflict,vnf,3,17.200750116364308,31,30,24,23,0,0,"{""cpu"": 1, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,17,8.0,8.0,26.2256713062,3,3,schedule_conflict,vnf,3,17.620071661545335,31,30,24,23,0,0,"{""cpu"": 1, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,15,8.0,8.0,52.0163590275,8,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,18,9.0,9.0,24.1496305304,3,3,schedule_conflict,vnf,2,15.179495941255377,31,30,23,22,0,0,"{""cpu"": 1, ""hdd"": 1, ""ram"": 7, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,20,9.0,9.0,42.908663882,7,3,schedule_conflict,vnf,3,17.498008639970916,31,30,23,22,0,0,"{""bandwidth"": 7, ""cpu"": 1, ""hdd"": 1, ""ram"": 7, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,19,9.0,9.0,39.7227211235,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,24,10.0,10.0,50.226324673,8,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,21,10.0,10.0,24.3034241037,3,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,26,10.0,10.0,34.2394596707,5,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,22,10.0,10.0,31.0431478783,4,6,schedule_conflict,vnf,2,15.724052581789241,31,30,21,18,0,0,"{""bandwidth"": 1, ""cpu"": 1, ""hdd"": 3, ""ram"": 9, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,23,10.0,10.0,40.9999792534,6,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,25,10.0,10.0,39.1027602291,5,6,schedule_conflict,vnf,3,17.52523592332792,31,23,16,16,0,0,"{""cpu"": 8, ""ram"": 7, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,27,12.0,12.0,37.4352035286,5,1,schedule_conflict,vnf,3,22.257480670271637,31,27,23,22,0,0,"{""cpu"": 4, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,28,13.0,13.0,30.2952834785,4,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,29,13.0,13.0,48.7281029711,7,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,31,13.0,13.0,46.1320815218,6,4,schedule_conflict,vnf,2,18.40347694092322,31,27,18,16,0,0,"{""cpu"": 4, ""hdd"": 2, ""ram"": 9, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,30,13.0,13.0,59.0576151435,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,33,14.0,14.0,46.2214830173,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,32,14.0,14.0,51.0927460794,7,2,schedule_conflict,vnf,4,26.872214369834285,31,27,22,19,0,0,"{""cpu"": 4, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,34,15.0,15.0,61.4834203613,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,35,15.0,15.0,37.3659953872,4,2,bandwidth,destination,4,28.161872570189836,31,20,9,8,1,0,"{""bandwidth"": 1, ""cpu"": 11, ""hdd"": 1, ""ram"": 11, ""schedule_conflict"": 7}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,37,16.0,16.0,36.187618053600005,4,2,schedule_conflict,vnf,4,29.130885314556846,31,28,23,20,0,0,"{""cpu"": 3, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,36,16.0,16.0,58.5476300695,8,2,schedule_conflict,vnf,2,19.926159168673404,31,28,18,16,0,0,"{""cpu"": 3, ""hdd"": 2, ""ram"": 10, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,40,17.0,17.0,39.966253388,4,3,schedule_conflict,vnf,2,22.412695633037842,31,25,18,17,0,0,"{""cpu"": 6, ""hdd"": 1, ""ram"": 7, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,39,17.0,17.0,44.2429763771,5,3,schedule_conflict,vnf,2,20.575496760286008,31,29,18,15,0,0,"{""cpu"": 2, ""hdd"": 3, ""ram"": 11, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,38,17.0,17.0,56.5384856102,8,3,schedule_conflict,vnf,3,26.712856599847818,31,20,8,8,0,0,"{""cpu"": 11, ""ram"": 12, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,41,18.0,18.0,30.2733733932,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,42,19.0,19.0,60.5387791177,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,45,20.0,20.0,34.236142596600004,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,43,20.0,20.0,31.827689985299997,2,3,schedule_conflict,vnf,2,24.47140483004019,31,18,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 11, ""schedule_conflict"": 4}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,44,20.0,20.0,32.355597981900004,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,46,22.0,22.0,44.4285002467,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,47,23.0,23.0,44.9879507753,5,1,schedule_conflict,vnf,1,23.0,31,18,14,12,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,48,26.0,26.0,48.4928201873,4,3,schedule_conflict,vnf,3,35.61834695378469,31,21,10,8,0,0,"{""cpu"": 10, ""hdd"": 2, ""ram"": 11, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,49,26.0,26.0,34.7546131851,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,50,26.0,26.0,42.1129036875,3,3,bandwidth,vnf,2,31.82589802351714,31,30,23,20,0,0,"{""bandwidth"": 10, ""cpu"": 1, ""hdd"": 3, ""ram"": 7, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,51,28.0,28.0,66.0566188292,7,1,bandwidth,vnf,2,31.75682545114418,31,26,21,20,0,0,"{""bandwidth"": 16, ""cpu"": 5, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 4}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,53,29.0,29.0,64.9203331528,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,52,29.0,29.0,46.0263228798,3,2,schedule_conflict,vnf,1,29.0,31,19,7,5,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 12, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,55,30.0,30.0,43.0448921959,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,54,30.0,30.0,77.4848576155,8,2,schedule_conflict,vnf,3,37.453045948981774,31,27,26,17,0,0,"{""cpu"": 4, ""hdd"": 9, ""ram"": 1, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,56,31.0,31.0,43.5526084936,2,1,schedule_conflict,vnf,2,34.934678601227574,31,23,18,18,0,0,"{""cpu"": 8, ""ram"": 5, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,57,33.0,33.0,47.4150727165,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,58,33.0,33.0,43.0406405565,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,59,33.0,33.0,74.63554395829999,8,3,schedule_conflict,vnf,2,36.47731305070299,31,28,23,19,0,0,"{""bandwidth"": 1, ""cpu"": 3, ""hdd"": 4, ""ram"": 5, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,60,34.0,34.0,82.7040056996,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,62,35.0,35.0,79.64640718390001,8,3,schedule_conflict,vnf,3,44.233154909447435,31,31,26,24,0,0,"{""hdd"": 2, ""ram"": 5, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,61,35.0,35.0,46.8900142679,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,63,35.0,35.0,54.6692034421,3,3,schedule_conflict,vnf,3,45.44743709256464,31,31,27,24,0,0,"{""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 24}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,65,36.0,36.0,67.3583609388,6,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,66,36.0,36.0,74.5252695034,7,3,schedule_conflict,vnf,3,44.70604944007314,31,30,26,23,0,0,"{""bandwidth"": 5, ""cpu"": 1, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 18}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,64,36.0,36.0,75.6941145406,7,3,schedule_conflict,vnf,3,45.60199573434116,31,30,26,23,0,0,"{""cpu"": 1, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,68,37.0,37.0,49.712729137400004,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,67,37.0,37.0,67.8412232448,6,2,schedule_conflict,vnf,3,45.91488164516644,31,30,25,22,0,0,"{""cpu"": 1, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 22}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,69,39.0,39.0,77.5194671486,8,4,schedule_conflict,vnf,7,63.0581514429677,31,30,29,29,0,0,"{""cpu"": 1, ""ram"": 1, ""schedule_conflict"": 29}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,72,39.0,39.0,71.38318752890001,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,71,39.0,39.0,70.7781220187,6,4,schedule_conflict,vnf,4,53.97982376198431,31,31,26,26,0,0,"{""ram"": 5, ""schedule_conflict"": 26}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,70,39.0,39.0,69.4273932939,7,4,deadline,vnf,7,68.65764762510663,31,30,29,29,0,0,"{""cpu"": 1, ""deadline"": 29, ""ram"": 1}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,73,40.0,40.0,80.91825562279999,8,1,schedule_conflict,vnf,2,44.686824007163445,31,30,25,22,0,0,"{""bandwidth"": 6, ""cpu"": 1, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,74,41.0,41.0,58.8772093968,3,1,schedule_conflict,vnf,2,45.55217156037814,31,29,23,20,0,0,"{""cpu"": 2, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,76,42.0,42.0,89.9543266959,8,2,schedule_conflict,vnf,2,46.239879736111604,31,21,9,8,0,0,"{""cpu"": 10, ""hdd"": 1, ""ram"": 12, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,75,42.0,42.0,65.6545547815,4,2,schedule_conflict,vnf,2,45.90520475091955,31,29,25,21,0,0,"{""cpu"": 2, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 21}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,79,43.0,43.0,78.8668849892,6,4,schedule_conflict,vnf,2,46.93419294172297,31,30,24,23,0,0,"{""cpu"": 1, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,77,43.0,43.0,58.757673708,3,4,schedule_conflict,vnf,2,46.221800583204924,31,21,9,8,0,0,"{""cpu"": 10, ""hdd"": 1, ""ram"": 12, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,80,43.0,43.0,75.1950714204,6,4,schedule_conflict,vnf,3,52.55799941158325,31,30,26,26,0,0,"{""cpu"": 1, ""ram"": 4, ""schedule_conflict"": 26}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,78,43.0,43.0,71.2213445996,5,4,schedule_conflict,vnf,4,54.4941627537448,31,29,27,21,0,0,"{""cpu"": 2, ""hdd"": 6, ""ram"": 2, ""schedule_conflict"": 21}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,81,44.0,44.0,64.1100431957,4,2,schedule_conflict,vnf,3,53.05784801370551,31,30,26,26,0,0,"{""cpu"": 1, ""ram"": 4, ""schedule_conflict"": 26}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,82,44.0,44.0,83.6625597745,6,2,schedule_conflict,vnf,3,51.77985304213532,31,24,15,13,0,0,"{""cpu"": 7, ""hdd"": 2, ""ram"": 9, ""schedule_conflict"": 13}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,83,45.0,45.0,65.7732608949,3,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,84,45.0,45.0,75.3149583467,6,4,schedule_conflict,vnf,3,53.75725022971655,31,31,25,25,0,0,"{""ram"": 6, ""schedule_conflict"": 25}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,85,45.0,45.0,60.2613023495,3,4,schedule_conflict,vnf,3,54.738425225694066,31,25,13,12,0,0,"{""cpu"": 6, ""deadline"": 1, ""hdd"": 1, ""ram"": 12, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,86,45.0,45.0,79.8241471991,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,87,46.0,46.0,89.6545549587,8,1,schedule_conflict,vnf,3,54.89215684133536,31,29,24,23,0,0,"{""cpu"": 2, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 23}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,88,47.0,47.0,61.7162156949,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,89,47.0,47.0,84.98759649440001,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,91,48.0,48.0,67.3205164247,4,3,schedule_conflict,vnf,2,52.16367747872713,31,25,20,20,0,0,"{""cpu"": 6, ""ram"": 5, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,92,48.0,48.0,62.5164336665,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,90,48.0,48.0,67.5493662768,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,94,49.0,49.0,63.5354520253,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_02/val\episode_0004.json,93,49.0,49.0,63.5040593233,2,2,schedule_conflict,vnf,2,54.20849991317053,31,30,21,19,0,0,"{""bandwidth"": 5, ""cpu"": 1, ""hdd"": 2, ""ram"": 9, ""schedule_conflict"": 14}"

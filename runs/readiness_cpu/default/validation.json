@@ -1,0 +1,14 @@
+[
+  {
+    "w_accept": 0.5930837817063798,
+    "w_cost": 0.40691621829362024,
+    "acc_ratio": 0.6607142857142857,
+    "deploy_cost": 643386.6323641677,
+    "avg_cost_per_accepted": 17388.82790173426,
+    "accepted": 37,
+    "rejected": 19,
+    "path": "data/cogent_uniform_hard/episode_0000.json",
+    "ablation": "HRL-VGAE",
+    "seed": 42
+  }
+]

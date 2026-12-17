@@ -1,0 +1,62 @@
+[
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.8596491228070176,
+    "deploy_cost": 769530.4933593781,
+    "avg_cost_per_accepted": 15704.703946109757,
+    "accepted": 49,
+    "rejected": 8,
+    "path": "data/experiment_06/val\\episode_0000.json",
+    "ablation": "GreedyFIFO",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.875,
+    "deploy_cost": 855928.3417426526,
+    "avg_cost_per_accepted": 15284.434673975938,
+    "accepted": 56,
+    "rejected": 8,
+    "path": "data/experiment_06/val\\episode_0001.json",
+    "ablation": "GreedyFIFO",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.7721518987341772,
+    "deploy_cost": 1028334.1948341789,
+    "avg_cost_per_accepted": 16857.937620232442,
+    "accepted": 61,
+    "rejected": 18,
+    "path": "data/experiment_06/val\\episode_0002.json",
+    "ablation": "GreedyFIFO",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.8227848101265823,
+    "deploy_cost": 1007248.8250307506,
+    "avg_cost_per_accepted": 15496.135769703855,
+    "accepted": 65,
+    "rejected": 14,
+    "path": "data/experiment_06/val\\episode_0003.json",
+    "ablation": "GreedyFIFO",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.8135593220338984,
+    "deploy_cost": 777092.2577871969,
+    "avg_cost_per_accepted": 16189.42203723327,
+    "accepted": 48,
+    "rejected": 11,
+    "path": "data/experiment_06/val\\episode_0004.json",
+    "ablation": "GreedyFIFO",
+    "seed": 42
+  }
+]

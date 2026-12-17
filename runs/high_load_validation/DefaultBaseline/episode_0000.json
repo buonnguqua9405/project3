@@ -1,0 +1,22 @@
+{
+  "model": "DefaultBaseline",
+  "scenario": "episode_0000",
+  "topology": "episode",
+  "requests": 221,
+  "accepted": 177,
+  "rejected": 44,
+  "ar": 0.8009049773755657,
+  "cost": 1025260.2222989255,
+  "avg_cost": 5792.430634457206,
+  "servers": 22,
+  "avg_length": 1.8868778280542986,
+  "single_vnf": 137,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "ed9711559de589884dc6c6ec987f16f57f3f2753233bd11568568d71a4643fdc",
+  "reasons": {
+    "deadline": 13,
+    "schedule_conflict": 27,
+    "bandwidth": 4
+  }
+}

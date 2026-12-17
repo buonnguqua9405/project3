@@ -1,0 +1,200 @@
+[
+  {
+    "file": "data/train/episode_0000.json",
+    "mode": "HRL-VGAE",
+    "n": 2602,
+    "accepted": 370,
+    "ar": 0.14219830899308225,
+    "cost": 1573313.9487634532,
+    "avg": 4252.199861522847
+  },
+  {
+    "file": "data/train/episode_0000.json",
+    "mode": "DefaultBaseline",
+    "n": 2602,
+    "accepted": 385,
+    "ar": 0.14796310530361262,
+    "cost": 1691924.9767131722,
+    "avg": 4394.610329125123
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0000.json",
+    "mode": "HRL-VGAE",
+    "n": 56,
+    "accepted": 38,
+    "ar": 0.6785714285714286,
+    "cost": 615753.9671378215,
+    "avg": 16204.051766784776
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0000.json",
+    "mode": "DefaultBaseline",
+    "n": 56,
+    "accepted": 34,
+    "ar": 0.6071428571428571,
+    "cost": 559207.2453194355,
+    "avg": 16447.271921159867
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0001.json",
+    "mode": "HRL-VGAE",
+    "n": 67,
+    "accepted": 38,
+    "ar": 0.5671641791044776,
+    "cost": 555127.3592788252,
+    "avg": 14608.614717863822
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0001.json",
+    "mode": "DefaultBaseline",
+    "n": 67,
+    "accepted": 39,
+    "ar": 0.582089552238806,
+    "cost": 581964.7644012561,
+    "avg": 14922.173446186054
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0002.json",
+    "mode": "HRL-VGAE",
+    "n": 64,
+    "accepted": 37,
+    "ar": 0.578125,
+    "cost": 654542.833865596,
+    "avg": 17690.346861232323
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0002.json",
+    "mode": "DefaultBaseline",
+    "n": 64,
+    "accepted": 34,
+    "ar": 0.53125,
+    "cost": 601324.3361248962,
+    "avg": 17686.009886026357
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0003.json",
+    "mode": "HRL-VGAE",
+    "n": 52,
+    "accepted": 29,
+    "ar": 0.5576923076923077,
+    "cost": 469487.0091671658,
+    "avg": 16189.20721266089
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0003.json",
+    "mode": "DefaultBaseline",
+    "n": 52,
+    "accepted": 25,
+    "ar": 0.4807692307692308,
+    "cost": 390029.3863015807,
+    "avg": 15601.175452063228
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0004.json",
+    "mode": "HRL-VGAE",
+    "n": 65,
+    "accepted": 37,
+    "ar": 0.5692307692307692,
+    "cost": 547907.4138547344,
+    "avg": 14808.30848256039
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0004.json",
+    "mode": "DefaultBaseline",
+    "n": 65,
+    "accepted": 34,
+    "ar": 0.5230769230769231,
+    "cost": 495937.64816973044,
+    "avg": 14586.401416756778
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0005.json",
+    "mode": "HRL-VGAE",
+    "n": 75,
+    "accepted": 42,
+    "ar": 0.56,
+    "cost": 684672.1066091005,
+    "avg": 16301.716824026202
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0005.json",
+    "mode": "DefaultBaseline",
+    "n": 75,
+    "accepted": 39,
+    "ar": 0.52,
+    "cost": 628467.8613154117,
+    "avg": 16114.560546549019
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0006.json",
+    "mode": "HRL-VGAE",
+    "n": 60,
+    "accepted": 33,
+    "ar": 0.55,
+    "cost": 577081.6588182002,
+    "avg": 17487.322994490914
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0006.json",
+    "mode": "DefaultBaseline",
+    "n": 60,
+    "accepted": 25,
+    "ar": 0.4166666666666667,
+    "cost": 417975.7818521646,
+    "avg": 16719.031274086585
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0007.json",
+    "mode": "HRL-VGAE",
+    "n": 66,
+    "accepted": 40,
+    "ar": 0.6060606060606061,
+    "cost": 735873.5133912505,
+    "avg": 18396.83783478126
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0007.json",
+    "mode": "DefaultBaseline",
+    "n": 66,
+    "accepted": 39,
+    "ar": 0.5909090909090909,
+    "cost": 727213.7716570129,
+    "avg": 18646.506965564433
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0008.json",
+    "mode": "HRL-VGAE",
+    "n": 69,
+    "accepted": 41,
+    "ar": 0.5942028985507246,
+    "cost": 675722.662344176,
+    "avg": 16481.0405449799
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0008.json",
+    "mode": "DefaultBaseline",
+    "n": 69,
+    "accepted": 40,
+    "ar": 0.5797101449275363,
+    "cost": 678600.1617025419,
+    "avg": 16965.004042563545
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0009.json",
+    "mode": "HRL-VGAE",
+    "n": 51,
+    "accepted": 29,
+    "ar": 0.5686274509803921,
+    "cost": 464302.3790529439,
+    "avg": 16010.426863894618
+  },
+  {
+    "file": "data/cogent_uniform_hard/episode_0009.json",
+    "mode": "DefaultBaseline",
+    "n": 51,
+    "accepted": 29,
+    "ar": 0.5686274509803921,
+    "cost": 480342.58639881766,
+    "avg": 16563.537462028195
+  }
+]

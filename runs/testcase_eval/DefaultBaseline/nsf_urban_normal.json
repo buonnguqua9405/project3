@@ -1,0 +1,22 @@
+{
+  "model": "DefaultBaseline",
+  "scenario": "nsf_urban_normal",
+  "topology": "nsf",
+  "requests": 2553,
+  "accepted": 2130,
+  "rejected": 423,
+  "ar": 0.8343125734430082,
+  "cost": 596754.9155088792,
+  "avg_cost": 280.1666269994738,
+  "servers": 4,
+  "avg_length": 1.4841363102232668,
+  "single_vnf": 1317,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "e8a0ca2d62cb3662e27837e5a880e590fbbf103817da31729b3a2ceca46ccb59",
+  "reasons": {
+    "deadline": 33,
+    "schedule_conflict": 248,
+    "bandwidth": 142
+  }
+}

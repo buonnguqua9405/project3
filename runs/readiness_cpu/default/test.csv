@@ -1,0 +1,2 @@
+episode,hl_reward,ll_reward,vgae_loss,hl_loss,ll_loss,accepted,rejected,acceptance_ratio,avg_hops,avg_link_util,avg_cpu_util,total_revenue,total_deploy_cost,epsilon,w_accept,w_cost
+1,-2129.3284,289.4456,5.194359,0.242381,0.223634,371,2231,0.1426,18.27,0.2773,0.4711,12.1768,1595099.2289,0.05,1.0,0.0

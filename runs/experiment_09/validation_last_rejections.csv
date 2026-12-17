@@ -1,0 +1,14 @@
+mode,split,epoch,scan_weight,group,value,total,accepted,rejected,cpu,ram,hdd,bandwidth,no_path,deadline,schedule_conflict,no_server,invalid_duration
+HRL-VGAE,validation,30,,all,all,338,281,57,0,0,0,0,0,20,37,0,0
+HRL-VGAE,validation,30,,arrivals_in_slot,1,95,83,12,0,0,0,0,0,5,7,0,0
+HRL-VGAE,validation,30,,arrivals_in_slot,2,138,113,25,0,0,0,0,0,9,16,0,0
+HRL-VGAE,validation,30,,arrivals_in_slot,3,60,52,8,0,0,0,0,0,2,6,0,0
+HRL-VGAE,validation,30,,arrivals_in_slot,4,20,17,3,0,0,0,0,0,2,1,0,0
+HRL-VGAE,validation,30,,arrivals_in_slot,5,25,16,9,0,0,0,0,0,2,7,0,0
+HRL-VGAE,validation,30,,length,2,61,52,9,0,0,0,0,0,5,4,0,0
+HRL-VGAE,validation,30,,length,3,47,35,12,0,0,0,0,0,2,10,0,0
+HRL-VGAE,validation,30,,length,4,60,54,6,0,0,0,0,0,4,2,0,0
+HRL-VGAE,validation,30,,length,5,38,30,8,0,0,0,0,0,2,6,0,0
+HRL-VGAE,validation,30,,length,6,43,36,7,0,0,0,0,0,4,3,0,0
+HRL-VGAE,validation,30,,length,7,46,38,8,0,0,0,0,0,2,6,0,0
+HRL-VGAE,validation,30,,length,8,43,36,7,0,0,0,0,0,1,6,0,0

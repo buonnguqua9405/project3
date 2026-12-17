@@ -1,0 +1,22 @@
+{
+  "model": "Finetune",
+  "scenario": "nsf_rural_easy",
+  "topology": "nsf",
+  "requests": 2421,
+  "accepted": 2360,
+  "rejected": 61,
+  "ar": 0.9748038000826105,
+  "cost": 411084.7322687753,
+  "avg_cost": 174.1884458765997,
+  "servers": 5,
+  "avg_length": 1.5018587360594795,
+  "single_vnf": 1206,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "3e4b203f9b94646fa4cb3989034cd6e231a6a135082c2f526b6a01921ad2e23a",
+  "reasons": {
+    "schedule_conflict": 23,
+    "deadline": 30,
+    "bandwidth": 8
+  }
+}

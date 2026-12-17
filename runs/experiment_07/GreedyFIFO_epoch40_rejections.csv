@@ -1,0 +1,14 @@
+mode,split,epoch,scan_weight,group,value,total,accepted,rejected,cpu,ram,hdd,bandwidth,no_path,deadline,schedule_conflict,no_server,invalid_duration
+GreedyFIFO,evaluation,0,,all,all,338,276,62,0,0,0,0,0,17,45,0,0
+GreedyFIFO,evaluation,0,,arrivals_in_slot,1,95,74,21,0,0,0,0,0,10,11,0,0
+GreedyFIFO,evaluation,0,,arrivals_in_slot,2,138,120,18,0,0,0,0,0,3,15,0,0
+GreedyFIFO,evaluation,0,,arrivals_in_slot,3,60,49,11,0,0,0,0,0,3,8,0,0
+GreedyFIFO,evaluation,0,,arrivals_in_slot,4,20,19,1,0,0,0,0,0,0,1,0,0
+GreedyFIFO,evaluation,0,,arrivals_in_slot,5,25,14,11,0,0,0,0,0,1,10,0,0
+GreedyFIFO,evaluation,0,,length,2,61,54,7,0,0,0,0,0,3,4,0,0
+GreedyFIFO,evaluation,0,,length,3,47,40,7,0,0,0,0,0,3,4,0,0
+GreedyFIFO,evaluation,0,,length,4,60,49,11,0,0,0,0,0,2,9,0,0
+GreedyFIFO,evaluation,0,,length,5,38,27,11,0,0,0,0,0,2,9,0,0
+GreedyFIFO,evaluation,0,,length,6,43,33,10,0,0,0,0,0,3,7,0,0
+GreedyFIFO,evaluation,0,,length,7,46,37,9,0,0,0,0,0,2,7,0,0
+GreedyFIFO,evaluation,0,,length,8,43,36,7,0,0,0,0,0,2,5,0,0

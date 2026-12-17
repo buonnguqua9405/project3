@@ -1,0 +1,22 @@
+{
+  "model": "Finetune",
+  "scenario": "nsf_centers_normal",
+  "topology": "nsf",
+  "requests": 2408,
+  "accepted": 1379,
+  "rejected": 1029,
+  "ar": 0.5726744186046512,
+  "cost": 129654.6014734264,
+  "avg_cost": 94.02074073489949,
+  "servers": 1,
+  "avg_length": 1,
+  "single_vnf": 2408,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "c21eb866acdd3055c31071c256db79dc2776d161842f5211f9f500da68f3d253",
+  "reasons": {
+    "deadline": 106,
+    "schedule_conflict": 760,
+    "bandwidth": 163
+  }
+}

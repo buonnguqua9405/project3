@@ -1,0 +1,22 @@
+{
+  "model": "Cogent",
+  "scenario": "nsf_rural_normal",
+  "topology": "nsf",
+  "requests": 2493,
+  "accepted": 2102,
+  "rejected": 391,
+  "ar": 0.843160850381067,
+  "cost": 704430.1529861272,
+  "avg_cost": 335.12376450339065,
+  "servers": 5,
+  "avg_length": 1,
+  "single_vnf": 2493,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "aaaaa4beb4d612d9b8682a5699a7124055ab9b0016bf4172f82903fd1318982b",
+  "reasons": {
+    "deadline": 57,
+    "schedule_conflict": 274,
+    "bandwidth": 60
+  }
+}

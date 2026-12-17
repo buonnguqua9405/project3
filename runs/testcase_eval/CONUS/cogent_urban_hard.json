@@ -1,0 +1,23 @@
+{
+  "model": "CONUS",
+  "scenario": "cogent_urban_hard",
+  "topology": "cogent",
+  "requests": 2491,
+  "accepted": 448,
+  "rejected": 2043,
+  "ar": 0.17984745082296266,
+  "cost": 1960629.2281808562,
+  "avg_cost": 4376.404527189411,
+  "servers": 31,
+  "avg_length": 1,
+  "single_vnf": 2491,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "67118abc825d147c0ff23f26cacf416cb45b3faa876731ef0675ea42fc56b02d",
+  "reasons": {
+    "schedule_conflict": 409,
+    "bandwidth": 531,
+    "deadline": 113,
+    "cpu": 990
+  }
+}

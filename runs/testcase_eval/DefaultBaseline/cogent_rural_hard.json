@@ -1,0 +1,24 @@
+{
+  "model": "DefaultBaseline",
+  "scenario": "cogent_rural_hard",
+  "topology": "cogent",
+  "requests": 2535,
+  "accepted": 397,
+  "rejected": 2138,
+  "ar": 0.15660749506903354,
+  "cost": 1877549.7282839157,
+  "avg_cost": 4729.344403737823,
+  "servers": 32,
+  "avg_length": 1,
+  "single_vnf": 2535,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "59f5994c6387ba5bfd5341657ff76411a1076bbbfc91761cc7176d79c18344bf",
+  "reasons": {
+    "bandwidth": 810,
+    "schedule_conflict": 646,
+    "deadline": 184,
+    "cpu": 468,
+    "ram": 30
+  }
+}

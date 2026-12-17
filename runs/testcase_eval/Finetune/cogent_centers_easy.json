@@ -1,0 +1,22 @@
+{
+  "model": "Finetune",
+  "scenario": "cogent_centers_easy",
+  "topology": "cogent",
+  "requests": 2502,
+  "accepted": 2273,
+  "rejected": 229,
+  "ar": 0.9084732214228617,
+  "cost": 751977.2076736725,
+  "avg_cost": 330.83027174380663,
+  "servers": 10,
+  "avg_length": 1,
+  "single_vnf": 2502,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "1263c82706771bf032b1db89697ee158e817d7f5e58cf681a57df5757b582947",
+  "reasons": {
+    "deadline": 38,
+    "schedule_conflict": 111,
+    "bandwidth": 80
+  }
+}

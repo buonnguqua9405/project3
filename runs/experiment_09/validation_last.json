@@ -1,0 +1,42 @@
+[
+  {
+    "path": "data\\experiment_06\\val\\episode_0000.json",
+    "epoch": 30,
+    "accepted": 45,
+    "rejected": 12,
+    "acc_ratio": 0.7894736842105263,
+    "deploy_cost": 683839.2120183738
+  },
+  {
+    "path": "data\\experiment_06\\val\\episode_0001.json",
+    "epoch": 30,
+    "accepted": 54,
+    "rejected": 10,
+    "acc_ratio": 0.84375,
+    "deploy_cost": 839622.1810162067
+  },
+  {
+    "path": "data\\experiment_06\\val\\episode_0002.json",
+    "epoch": 30,
+    "accepted": 64,
+    "rejected": 15,
+    "acc_ratio": 0.810126582278481,
+    "deploy_cost": 1018479.2994118527
+  },
+  {
+    "path": "data\\experiment_06\\val\\episode_0003.json",
+    "epoch": 30,
+    "accepted": 63,
+    "rejected": 16,
+    "acc_ratio": 0.7974683544303798,
+    "deploy_cost": 958810.7997994124
+  },
+  {
+    "path": "data\\experiment_06\\val\\episode_0004.json",
+    "epoch": 30,
+    "accepted": 55,
+    "rejected": 4,
+    "acc_ratio": 0.9322033898305084,
+    "deploy_cost": 888347.6733219629
+  }
+]

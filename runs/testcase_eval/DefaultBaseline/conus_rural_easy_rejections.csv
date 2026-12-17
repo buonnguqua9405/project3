@@ -1,0 +1,7 @@
+mode,split,epoch,scan_weight,group,value,total,accepted,rejected,cpu,ram,hdd,bandwidth,no_path,deadline,schedule_conflict,no_server,invalid_duration
+DefaultBaseline,testcase,0,,all,all,300,5,295,0,0,0,0,0,295,0,0,0
+DefaultBaseline,testcase,0,,arrivals_in_slot,1,300,5,295,0,0,0,0,0,295,0,0,0
+DefaultBaseline,testcase,0,,length,2,73,2,71,0,0,0,0,0,71,0,0,0
+DefaultBaseline,testcase,0,,length,3,71,2,69,0,0,0,0,0,69,0,0,0
+DefaultBaseline,testcase,0,,length,4,82,1,81,0,0,0,0,0,81,0,0,0
+DefaultBaseline,testcase,0,,length,5,74,0,74,0,0,0,0,0,74,0,0,0

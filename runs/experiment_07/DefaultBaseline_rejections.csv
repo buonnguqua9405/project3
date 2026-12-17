@@ -1,0 +1,14 @@
+mode,split,epoch,scan_weight,group,value,total,accepted,rejected,cpu,ram,hdd,bandwidth,no_path,deadline,schedule_conflict,no_server,invalid_duration
+DefaultBaseline,evaluation,0,,all,all,338,217,121,0,0,0,3,0,19,99,0,0
+DefaultBaseline,evaluation,0,,arrivals_in_slot,1,95,56,39,0,0,0,2,0,5,32,0,0
+DefaultBaseline,evaluation,0,,arrivals_in_slot,2,138,94,44,0,0,0,1,0,9,34,0,0
+DefaultBaseline,evaluation,0,,arrivals_in_slot,3,60,37,23,0,0,0,0,0,3,20,0,0
+DefaultBaseline,evaluation,0,,arrivals_in_slot,4,20,15,5,0,0,0,0,0,1,4,0,0
+DefaultBaseline,evaluation,0,,arrivals_in_slot,5,25,15,10,0,0,0,0,0,1,9,0,0
+DefaultBaseline,evaluation,0,,length,2,61,50,11,0,0,0,0,0,3,8,0,0
+DefaultBaseline,evaluation,0,,length,3,47,30,17,0,0,0,0,0,1,16,0,0
+DefaultBaseline,evaluation,0,,length,4,60,38,22,0,0,0,0,0,6,16,0,0
+DefaultBaseline,evaluation,0,,length,5,38,24,14,0,0,0,1,0,1,12,0,0
+DefaultBaseline,evaluation,0,,length,6,43,26,17,0,0,0,1,0,3,13,0,0
+DefaultBaseline,evaluation,0,,length,7,46,23,23,0,0,0,0,0,5,18,0,0
+DefaultBaseline,evaluation,0,,length,8,43,26,17,0,0,0,1,0,0,16,0,0

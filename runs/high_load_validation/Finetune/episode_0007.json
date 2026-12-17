@@ -1,0 +1,23 @@
+{
+  "model": "Finetune",
+  "scenario": "episode_0007",
+  "topology": "episode",
+  "requests": 2492,
+  "accepted": 240,
+  "rejected": 2252,
+  "ar": 0.09630818619582665,
+  "cost": 1411769.2516770037,
+  "avg_cost": 5882.371881987516,
+  "servers": 22,
+  "avg_length": 1.8824237560192616,
+  "single_vnf": 1527,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "e36729b2902f27a39da073706bfadf96ee50eefb97146da1ae18cb0bf772e2a7",
+  "reasons": {
+    "deadline": 179,
+    "schedule_conflict": 1768,
+    "bandwidth": 16,
+    "cpu": 289
+  }
+}

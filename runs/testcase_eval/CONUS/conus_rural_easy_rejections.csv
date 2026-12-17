@@ -1,0 +1,7 @@
+mode,split,epoch,scan_weight,group,value,total,accepted,rejected,cpu,ram,hdd,bandwidth,no_path,deadline,schedule_conflict,no_server,invalid_duration
+HRL-VGAE,testcase,25,,all,all,300,14,286,0,0,0,0,0,286,0,0,0
+HRL-VGAE,testcase,25,,arrivals_in_slot,1,300,14,286,0,0,0,0,0,286,0,0,0
+HRL-VGAE,testcase,25,,length,2,73,3,70,0,0,0,0,0,70,0,0,0
+HRL-VGAE,testcase,25,,length,3,71,5,66,0,0,0,0,0,66,0,0,0
+HRL-VGAE,testcase,25,,length,4,82,1,81,0,0,0,0,0,81,0,0,0
+HRL-VGAE,testcase,25,,length,5,74,5,69,0,0,0,0,0,69,0,0,0

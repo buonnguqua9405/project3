@@ -1,0 +1,222 @@
+mode,split,epoch,scan_weight,episode,file,sfc_id,arrival,decision_time,deadline,length,arrivals_in_slot,reason,stage,vnf_index,stage_start,servers,after_cpu,after_ram,after_hdd,after_stage,after_destination,candidate_failures
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,0,0.0,0.0,14.4720660781,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,3,0.0,0.0,8.1964928107,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,1,0.0,0.0,6.0395020531,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,2,0.0,0.0,7.9944296515,2,4,deadline,destination,2,4.965645808324331,22,22,22,22,1,0,"{""deadline"": 22}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,5,1.0,1.0,15.493088229,3,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,6,1.0,1.0,7.2712872925,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,4,1.0,1.0,8.230795493599999,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,7,1.0,1.0,6.8070084946,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,9,2.0,2.0,33.0905573909,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,8,2.0,2.0,13.807874026,1,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,10,3.0,3.0,13.8330679198,1,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,11,3.0,3.0,10.1725644255,1,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,12,4.0,4.0,16.340206156,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,16,4.0,4.0,22.2398679727,3,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,13,4.0,4.0,22.1938262255,3,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,14,4.0,4.0,9.761331692199999,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,17,4.0,4.0,10.7779707569,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,15,4.0,4.0,8.5883374079,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,18,5.0,5.0,11.0198774628,1,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,19,5.0,5.0,11.135098614,1,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,21,6.0,6.0,12.6064205757,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,20,6.0,6.0,13.3232173163,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,22,6.0,6.0,16.109463992000002,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,23,6.0,6.0,12.644788786,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,26,7.0,7.0,19.0881698437,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,25,7.0,7.0,13.1645101394,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,24,7.0,7.0,14.019545365599999,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,32,8.0,8.0,14.692170623900001,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,27,8.0,8.0,14.0873828281,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,29,8.0,8.0,14.9932334575,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,31,8.0,8.0,15.1705660305,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,28,8.0,8.0,14.4266957218,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,30,8.0,8.0,13.166033450899999,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,42,9.0,9.0,16.086858217299998,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,35,9.0,9.0,20.5066566033,2,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,37,9.0,9.0,22.5593115978,3,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,33,9.0,9.0,15.5395306929,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,34,9.0,9.0,13.739815418100001,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,39,9.0,9.0,15.4340711131,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,38,9.0,9.0,16.3364560062,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,41,9.0,9.0,13.969044478299999,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,40,9.0,9.0,17.6579083023,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,43,9.0,9.0,22.295942443599998,2,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,36,9.0,9.0,21.8473856586,2,11,schedule_conflict,vnf,1,9.0,22,6,6,4,0,0,"{""cpu"": 16, ""hdd"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,47,10.0,10.0,23.713526149899998,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,45,10.0,10.0,51.911551629,7,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,44,10.0,10.0,15.5870482476,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,46,10.0,10.0,16.2666919636,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,48,11.0,11.0,23.8798013255,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,49,12.0,12.0,21.8649222857,1,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,52,13.0,13.0,28.1924576804,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,51,13.0,13.0,20.4209027893,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,50,13.0,13.0,19.8579332283,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,57,14.0,14.0,24.7684605832,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,58,14.0,14.0,21.778638697399998,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,53,14.0,14.0,27.71195429,3,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,56,14.0,14.0,28.5225381375,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,54,14.0,14.0,30.4658083061,3,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,55,14.0,14.0,20.9034831096,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,62,15.0,15.0,25.531506193600002,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,60,15.0,15.0,33.2819835474,3,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,61,15.0,15.0,41.9284380554,6,4,deadline,destination,6,38.98907360960722,22,22,21,21,1,0,"{""deadline"": 21, ""ram"": 1}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,59,15.0,15.0,23.6010364491,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,63,16.0,16.0,31.9178037125,3,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,64,16.0,16.0,22.7369100907,1,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,67,16.0,16.0,50.4023539095,6,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,65,16.0,16.0,21.8494791259,1,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,66,16.0,16.0,20.357535983,1,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,72,17.0,17.0,35.0506876682,3,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,70,17.0,17.0,29.074138330300002,2,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,76,17.0,17.0,29.579211043100003,2,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,71,17.0,17.0,32.215306218,3,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,77,17.0,17.0,22.393918198199998,1,10,deadline,vnf,1,17.0,22,9,4,2,0,0,"{""cpu"": 13, ""deadline"": 2, ""hdd"": 2, ""ram"": 5}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,73,17.0,17.0,23.5328499305,1,10,schedule_conflict,vnf,1,17.0,22,9,6,3,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,68,17.0,17.0,22.7789607877,1,10,schedule_conflict,vnf,1,17.0,22,17,10,3,0,0,"{""cpu"": 5, ""hdd"": 7, ""ram"": 7, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,75,17.0,17.0,24.213364058899998,1,10,schedule_conflict,vnf,1,17.0,22,17,10,3,0,0,"{""cpu"": 5, ""hdd"": 7, ""ram"": 7, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,69,17.0,17.0,21.4125487881,1,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,74,17.0,17.0,50.3829243732,7,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,81,18.0,18.0,28.5324252723,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,83,18.0,18.0,35.734187830799996,3,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,82,18.0,18.0,25.4822916591,1,6,schedule_conflict,vnf,1,18.0,22,10,5,2,0,0,"{""cpu"": 12, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,79,18.0,18.0,23.293125748,1,6,schedule_conflict,vnf,1,18.0,22,14,10,3,0,0,"{""cpu"": 8, ""deadline"": 1, ""hdd"": 7, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,78,18.0,18.0,23.6923365123,1,6,schedule_conflict,vnf,1,18.0,22,14,10,3,0,0,"{""cpu"": 8, ""hdd"": 7, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,80,18.0,18.0,27.789772249400002,2,6,schedule_conflict,vnf,1,18.0,22,10,4,2,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,85,19.0,19.0,29.521675225,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,84,19.0,19.0,28.6413847264,2,4,schedule_conflict,vnf,1,19.0,22,10,8,7,0,0,"{""cpu"": 12, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 7}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,87,19.0,19.0,26.7506784401,1,4,schedule_conflict,vnf,1,19.0,22,15,8,5,0,0,"{""cpu"": 7, ""hdd"": 3, ""ram"": 7, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,86,19.0,19.0,26.356382651,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,89,20.0,20.0,30.386333413099997,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,90,20.0,20.0,23.9477511544,1,3,deadline,vnf,1,20.0,22,14,9,7,0,0,"{""cpu"": 8, ""deadline"": 7, ""hdd"": 2, ""ram"": 5}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,88,20.0,20.0,60.0877863257,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,92,21.0,21.0,33.2685471939,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,94,21.0,21.0,24.7308354059,1,4,deadline,destination,1,21.0,22,10,7,6,2,0,"{""cpu"": 12, ""deadline"": 6, ""hdd"": 1, ""ram"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,91,21.0,21.0,32.1599797116,2,4,deadline,destination,2,28.038241725927136,22,20,18,17,2,0,"{""cpu"": 2, ""deadline"": 17, ""hdd"": 1, ""ram"": 2}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,93,21.0,21.0,25.5457022241,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,95,22.0,22.0,44.796772083099995,3,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,98,22.0,22.0,27.7304637668,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,97,22.0,22.0,30.4573824806,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,96,22.0,22.0,30.3194342135,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,99,23.0,23.0,40.6865627775,3,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,101,23.0,23.0,37.8040102421,3,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,102,23.0,23.0,36.9701555009,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,103,23.0,23.0,28.7196881645,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,104,23.0,23.0,29.223732820400002,1,6,schedule_conflict,vnf,1,23.0,22,8,4,1,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,100,23.0,23.0,28.7986953755,1,6,schedule_conflict,vnf,1,23.0,22,8,4,1,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,106,24.0,24.0,29.1780238861,1,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,105,24.0,24.0,38.0436826154,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,109,25.0,25.0,30.6784390435,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,108,25.0,25.0,31.5116433259,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,107,25.0,25.0,31.6452016513,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,112,26.0,26.0,35.584357252000004,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,113,26.0,26.0,61.9270799264,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,111,26.0,26.0,32.7459892115,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,110,26.0,26.0,30.8349317449,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,120,27.0,27.0,70.11338956809999,8,8,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,119,27.0,27.0,41.357369763099996,3,8,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,116,27.0,27.0,33.1449421756,1,8,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,121,27.0,27.0,37.414172543999996,2,8,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,118,27.0,27.0,32.7428254303,1,8,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,115,27.0,27.0,35.3938381616,1,8,schedule_conflict,vnf,1,27.0,22,7,7,5,0,0,"{""cpu"": 15, ""hdd"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,117,27.0,27.0,33.2935883097,1,8,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,114,27.0,27.0,33.1603366282,1,8,deadline,destination,1,27.0,22,10,7,4,1,0,"{""cpu"": 12, ""deadline"": 1, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,124,28.0,28.0,41.3938227675,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,122,28.0,28.0,45.932315032999995,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,123,28.0,28.0,35.270223240199996,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,130,29.0,29.0,36.9958371185,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,127,29.0,29.0,36.5204915332,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,128,29.0,29.0,35.2255561049,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,125,29.0,29.0,34.8160964085,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,126,29.0,29.0,37.811038188,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,129,29.0,29.0,39.1470051705,2,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,131,29.0,29.0,36.5345178793,1,7,schedule_conflict,vnf,1,29.0,22,5,5,4,0,0,"{""cpu"": 17, ""hdd"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,132,30.0,30.0,41.8523968085,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,133,30.0,30.0,58.9099698328,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,134,31.0,31.0,51.4642313657,4,7,schedule_conflict,vnf,4,44.362694738275266,22,21,20,20,0,0,"{""cpu"": 1, ""ram"": 1, ""schedule_conflict"": 20}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,136,31.0,31.0,36.3414644612,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,137,31.0,31.0,39.5522668275,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,139,31.0,31.0,40.0384743468,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,138,31.0,31.0,77.50049060410001,8,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,140,31.0,31.0,39.2195579659,1,7,schedule_conflict,vnf,1,31.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,135,31.0,31.0,35.5309293433,1,7,deadline,vnf,1,31.0,22,8,6,4,0,0,"{""cpu"": 14, ""deadline"": 3, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,141,33.0,33.0,50.2377065374,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,143,33.0,33.0,39.4733132131,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,142,33.0,33.0,40.511690335,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,147,34.0,34.0,43.349493457,2,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,146,34.0,34.0,38.4120700341,1,9,deadline,vnf,1,34.0,22,10,7,7,0,0,"{""cpu"": 12, ""deadline"": 5, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,151,34.0,34.0,42.0606005828,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,149,34.0,34.0,41.4837307668,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,152,34.0,34.0,39.898143299,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,150,34.0,34.0,40.0800941037,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,145,34.0,34.0,72.3078976332,7,9,schedule_conflict,vnf,1,34.0,22,5,5,5,0,0,"{""cpu"": 17, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,144,34.0,34.0,42.2473454821,1,9,schedule_conflict,vnf,1,34.0,22,6,5,5,0,0,"{""cpu"": 16, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,148,34.0,34.0,46.660177412799996,3,9,schedule_conflict,vnf,1,34.0,22,6,5,5,0,0,"{""cpu"": 16, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,155,35.0,35.0,41.906521924,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,153,35.0,35.0,45.4689353583,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,156,35.0,35.0,43.1043954872,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,154,35.0,35.0,41.5131579969,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,157,35.0,35.0,48.1820948187,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,158,35.0,35.0,66.9119282327,6,6,schedule_conflict,vnf,3,44.96758404684086,22,20,20,18,0,0,"{""cpu"": 2, ""hdd"": 2, ""schedule_conflict"": 18}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,162,36.0,36.0,42.3192105867,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,161,36.0,36.0,76.11321337780001,8,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,165,36.0,36.0,41.099970341,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,163,36.0,36.0,52.9457254901,3,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,164,36.0,36.0,43.5344945763,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,159,36.0,36.0,42.3240106004,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,160,36.0,36.0,42.218160497599996,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,169,37.0,37.0,43.3682761254,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,168,37.0,37.0,43.8252788176,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,166,37.0,37.0,44.7784728868,1,4,schedule_conflict,vnf,1,37.0,22,12,7,3,0,0,"{""cpu"": 10, ""hdd"": 4, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,167,37.0,37.0,51.846901457,3,4,schedule_conflict,vnf,1,37.0,22,7,5,3,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,170,38.0,38.0,46.436606221299996,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,171,38.0,38.0,44.2466901942,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,172,38.0,38.0,42.43766763,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,176,39.0,39.0,45.2986483589,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,180,39.0,39.0,50.2301500187,2,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,178,39.0,39.0,46.8233985624,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,174,39.0,39.0,52.2367751345,2,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,181,39.0,39.0,69.8482536444,6,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,179,39.0,39.0,44.4760211964,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,173,39.0,39.0,43.9451644327,1,9,schedule_conflict,vnf,1,39.0,22,9,7,3,0,0,"{""cpu"": 13, ""deadline"": 1, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,175,39.0,39.0,43.1887913805,1,9,deadline,destination,1,39.0,22,8,7,5,1,0,"{""cpu"": 14, ""deadline"": 5, ""hdd"": 2, ""ram"": 1}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,177,39.0,39.0,43.5717137469,1,9,deadline,vnf,1,39.0,22,7,5,3,0,0,"{""cpu"": 15, ""deadline"": 2, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,182,40.0,40.0,46.6466841731,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,183,40.0,40.0,45.8426455904,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,184,40.0,40.0,45.4161096036,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,185,40.0,40.0,59.289575849900004,3,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,186,41.0,41.0,46.3287509703,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,187,41.0,41.0,46.5420215623,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,188,41.0,41.0,67.4493182436,4,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,189,41.0,41.0,46.7814836594,1,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,190,42.0,42.0,52.6911149517,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,192,42.0,42.0,47.2682522708,1,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,191,42.0,42.0,46.9726687993,1,3,deadline,vnf,1,42.0,22,9,7,5,0,0,"{""cpu"": 13, ""deadline"": 4, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,194,43.0,43.0,82.9259936337,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,193,43.0,43.0,81.2694529683,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,196,44.0,44.0,51.053709921,1,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,195,44.0,44.0,67.2236751499,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,197,45.0,45.0,57.9017239222,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,200,45.0,45.0,52.0411501831,1,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,202,45.0,45.0,55.409190921000004,2,6,schedule_conflict,destination,2,49.757967775197564,22,15,14,13,5,0,"{""cpu"": 7, ""deadline"": 1, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 12}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,201,45.0,45.0,65.6968829895,3,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,198,45.0,45.0,59.3686729025,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,199,45.0,45.0,57.0110640499,2,6,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,209,46.0,46.0,54.2964609553,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,204,46.0,46.0,53.165889899,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,208,46.0,46.0,52.4969184327,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,206,46.0,46.0,62.8878593445,3,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,205,46.0,46.0,51.6493335627,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,207,46.0,46.0,63.0801672412,3,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,203,46.0,46.0,51.3815917907,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,216,47.0,47.0,59.1936075956,2,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,212,47.0,47.0,73.12140412549999,5,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,210,47.0,47.0,52.380476946,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,215,47.0,47.0,53.8914252518,1,7,schedule_conflict,vnf,1,47.0,22,6,3,3,0,0,"{""cpu"": 16, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,214,47.0,47.0,54.0961925841,1,7,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,213,47.0,47.0,54.8368944053,1,7,schedule_conflict,vnf,1,47.0,22,7,6,5,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,211,47.0,47.0,53.2457814383,1,7,schedule_conflict,vnf,1,47.0,22,7,4,4,0,0,"{""cpu"": 15, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,219,48.0,48.0,74.9520815687,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,218,48.0,48.0,53.5894057453,1,3,schedule_conflict,vnf,1,48.0,22,6,5,5,0,0,"{""cpu"": 16, ""deadline"": 1, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,217,48.0,48.0,54.8896923302,1,3,schedule_conflict,vnf,1,48.0,22,10,5,3,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,40,,1,data\conus_high_load\val\episode_0000.json,220,49.0,49.0,53.7232373544,1,1,accepted,commit,,,,,,,,,{}

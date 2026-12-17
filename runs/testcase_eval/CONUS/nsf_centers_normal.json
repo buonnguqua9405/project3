@@ -1,0 +1,22 @@
+{
+  "model": "CONUS",
+  "scenario": "nsf_centers_normal",
+  "topology": "nsf",
+  "requests": 2408,
+  "accepted": 1332,
+  "rejected": 1076,
+  "ar": 0.553156146179402,
+  "cost": 126225.44452697459,
+  "avg_cost": 94.76384724247342,
+  "servers": 1,
+  "avg_length": 1,
+  "single_vnf": 2408,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "c21eb866acdd3055c31071c256db79dc2776d161842f5211f9f500da68f3d253",
+  "reasons": {
+    "schedule_conflict": 728,
+    "deadline": 151,
+    "bandwidth": 197
+  }
+}

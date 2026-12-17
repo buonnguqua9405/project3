@@ -1,0 +1,766 @@
+mode,split,epoch,scan_weight,episode,file,sfc_id,arrival,decision_time,deadline,length,arrivals_in_slot,reason,stage,vnf_index,stage_start,servers,after_cpu,after_ram,after_hdd,after_stage,after_destination,candidate_failures
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,2,0.0,0.0,5.0578390661,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,10,0.0,0.0,7.9745109421,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,12,0.0,0.0,7.781056301,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,4,0.0,0.0,6.7040345976,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,11,0.0,0.0,6.3382449267,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,9,0.0,0.0,6.5552156969,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,18,0.0,0.0,7.1059708816,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,8,0.0,0.0,13.5017742675,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,1,0.0,0.0,7.0294397501,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,19,0.0,0.0,12.8884855899,2,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,0,0.0,0.0,9.6268739776,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,16,0.0,0.0,14.5434537008,2,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,3,0.0,0.0,11.5977057075,2,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,6,0.0,0.0,4.3465503952,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,7,0.0,0.0,6.4558959728,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,15,0.0,0.0,4.7238812163,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,14,0.0,0.0,16.3807021887,3,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,13,0.0,0.0,5.0377252247,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,17,0.0,0.0,5.067276959,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,5,0.0,0.0,17.0619981168,3,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,27,1.0,1.0,8.0910020739,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,24,1.0,1.0,12.1080729507,2,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,30,1.0,1.0,8.7504551632,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,31,1.0,1.0,11.7284448134,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,28,1.0,1.0,15.0262335026,2,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,34,1.0,1.0,9.3182236435,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,21,1.0,1.0,14.5012323044,2,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,33,1.0,1.0,7.0500704297,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,35,1.0,1.0,6.5211365759,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,23,1.0,1.0,6.2946306193,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,36,1.0,1.0,11.3341387967,2,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,22,1.0,1.0,6.8317571455,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,26,1.0,1.0,7.4950589707,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,29,1.0,1.0,7.0454250807,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,20,1.0,1.0,6.3607675518,1,17,deadline,destination,1,1.0,22,6,3,1,1,0,"{""cpu"": 16, ""deadline"": 1, ""hdd"": 2, ""ram"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,32,1.0,1.0,39.8154160334,7,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,25,1.0,1.0,30.1774893194,6,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,38,2.0,2.0,24.9471585333,4,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,37,2.0,2.0,13.2207118727,2,16,cpu,vnf,1,2.0,22,4,2,0,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,39,2.0,2.0,13.6714791001,2,16,cpu,vnf,1,2.0,22,5,2,0,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,49,2.0,2.0,11.0379221545,2,16,cpu,vnf,1,2.0,22,8,6,0,0,0,"{""cpu"": 14, ""hdd"": 6, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,46,2.0,2.0,30.173546541,5,16,cpu,vnf,1,2.0,22,4,3,0,0,0,"{""cpu"": 18, ""hdd"": 3, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,44,2.0,2.0,7.5988776038,1,16,cpu,vnf,1,2.0,22,7,3,0,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,45,2.0,2.0,7.1726303069,1,16,cpu,vnf,1,2.0,22,5,2,0,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,43,2.0,2.0,11.2911328106,2,16,cpu,vnf,1,2.0,22,4,3,0,0,0,"{""cpu"": 18, ""hdd"": 3, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,42,2.0,2.0,8.3536513271,1,16,cpu,vnf,1,2.0,22,8,6,0,0,0,"{""cpu"": 14, ""hdd"": 6, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,47,2.0,2.0,15.2427101084,2,16,cpu,vnf,1,2.0,22,5,2,0,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,48,2.0,2.0,7.6040973368,1,16,cpu,vnf,1,2.0,22,8,6,0,0,0,"{""cpu"": 14, ""hdd"": 6, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,51,2.0,2.0,13.9005629477,2,16,cpu,vnf,1,2.0,22,4,2,0,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,40,2.0,2.0,6.9461185749,1,16,cpu,vnf,1,2.0,22,7,3,0,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,50,2.0,2.0,16.8096220448,2,16,cpu,vnf,1,2.0,22,4,2,0,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,41,2.0,2.0,38.5901809806,8,16,cpu,vnf,1,2.0,22,7,3,0,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,52,2.0,2.0,8.286628288300001,1,16,cpu,vnf,1,2.0,22,4,3,0,0,0,"{""cpu"": 18, ""hdd"": 3, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,63,3.0,3.0,18.912122930800003,2,16,cpu,vnf,1,3.0,22,7,3,0,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,56,3.0,3.0,9.810148551000001,1,16,cpu,vnf,1,3.0,22,4,2,0,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,61,3.0,3.0,20.4576781028,2,16,cpu,vnf,1,3.0,22,4,2,0,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,57,3.0,3.0,18.553928187700002,2,16,cpu,vnf,1,3.0,22,8,6,0,0,0,"{""cpu"": 14, ""hdd"": 6, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,59,3.0,3.0,16.149439220799998,2,16,cpu,vnf,1,3.0,22,8,6,0,0,0,"{""cpu"": 14, ""hdd"": 6, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,66,3.0,3.0,10.7588800782,1,16,cpu,vnf,1,3.0,22,5,2,0,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,64,3.0,3.0,9.2249578659,1,16,cpu,vnf,1,3.0,22,4,3,0,0,0,"{""cpu"": 18, ""hdd"": 3, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,68,3.0,3.0,9.4154814416,1,16,cpu,vnf,1,3.0,22,5,2,0,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,62,3.0,3.0,10.4094789393,1,16,cpu,vnf,1,3.0,22,4,2,0,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,67,3.0,3.0,9.4556626218,1,16,cpu,vnf,1,3.0,22,4,2,0,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,53,3.0,3.0,14.7595412695,2,16,cpu,vnf,1,3.0,22,4,3,0,0,0,"{""cpu"": 18, ""hdd"": 3, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,60,3.0,3.0,20.0715482364,3,16,cpu,vnf,1,3.0,22,7,3,0,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,55,3.0,3.0,9.2026184492,1,16,cpu,vnf,1,3.0,22,4,2,0,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,58,3.0,3.0,14.8388255912,2,16,cpu,vnf,1,3.0,22,5,2,0,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,54,3.0,3.0,9.5500696317,1,16,cpu,vnf,1,3.0,22,5,2,0,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,65,3.0,3.0,39.1215311994,7,16,cpu,vnf,1,3.0,22,8,6,0,0,0,"{""cpu"": 14, ""hdd"": 6, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,80,4.0,4.0,10.589901469499999,1,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,78,4.0,4.0,10.1589044662,1,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,72,4.0,4.0,11.0853019507,1,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,70,4.0,4.0,9.1920078551,1,12,schedule_conflict,vnf,1,4.0,22,6,4,2,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,71,4.0,4.0,10.9294419531,1,12,schedule_conflict,vnf,1,4.0,22,10,5,1,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 5, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,77,4.0,4.0,18.220340223199997,2,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,74,4.0,4.0,11.6435696349,1,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,73,4.0,4.0,24.2883779036,4,12,schedule_conflict,vnf,1,4.0,22,5,3,2,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,75,4.0,4.0,11.1952185833,1,12,schedule_conflict,vnf,1,4.0,22,5,3,2,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,76,4.0,4.0,18.3002622831,3,12,schedule_conflict,vnf,1,4.0,22,5,3,2,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,79,4.0,4.0,12.4937842424,1,12,schedule_conflict,vnf,1,4.0,22,6,3,2,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,69,4.0,4.0,8.411263914500001,1,12,deadline,vnf,1,4.0,22,6,3,2,0,0,"{""cpu"": 16, ""deadline"": 1, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,95,5.0,5.0,20.968461547300002,3,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,82,5.0,5.0,22.2771263242,3,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,86,5.0,5.0,14.6755095633,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,93,5.0,5.0,17.1253876816,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,94,5.0,5.0,11.4834791247,1,19,schedule_conflict,vnf,1,5.0,22,8,6,5,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,91,5.0,5.0,13.3502340573,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,99,5.0,5.0,13.3045071876,1,19,schedule_conflict,vnf,1,5.0,22,11,8,4,0,0,"{""cpu"": 11, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,87,5.0,5.0,8.9590239883,1,19,deadline,vnf,1,5.0,22,10,6,4,0,0,"{""cpu"": 12, ""deadline"": 3, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,97,5.0,5.0,11.5882107808,1,19,schedule_conflict,vnf,1,5.0,22,10,6,4,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,83,5.0,5.0,34.350900887,5,19,schedule_conflict,vnf,1,5.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,92,5.0,5.0,10.461712847400001,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,98,5.0,5.0,13.5727406328,1,19,schedule_conflict,vnf,1,5.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,96,5.0,5.0,12.1204102666,1,19,schedule_conflict,vnf,1,5.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,85,5.0,5.0,14.2266879919,2,19,schedule_conflict,vnf,1,5.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,90,5.0,5.0,16.5172474841,2,19,schedule_conflict,vnf,1,5.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,81,5.0,5.0,9.171387106800001,1,19,schedule_conflict,vnf,1,5.0,22,6,4,3,0,0,"{""cpu"": 16, ""deadline"": 1, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,84,5.0,5.0,37.0634645323,6,19,schedule_conflict,vnf,1,5.0,22,9,5,3,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,88,5.0,5.0,22.2538207557,3,19,schedule_conflict,vnf,1,5.0,22,10,7,3,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,89,5.0,5.0,9.6575929948,1,19,deadline,vnf,1,5.0,22,6,4,3,0,0,"{""cpu"": 16, ""deadline"": 2, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,117,6.0,6.0,14.4290154081,2,19,deadline,vnf,2,10.190204231494741,22,17,17,15,0,0,"{""cpu"": 5, ""deadline"": 15, ""hdd"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,100,6.0,6.0,15.9226970588,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,116,6.0,6.0,11.3880782695,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,111,6.0,6.0,25.4900658314,3,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,115,6.0,6.0,16.8359292736,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,102,6.0,6.0,18.8317816996,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,108,6.0,6.0,12.542259383000001,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,105,6.0,6.0,11.773071844899999,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,101,6.0,6.0,11.7229553556,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,106,6.0,6.0,12.8916092407,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,113,6.0,6.0,11.9148360995,1,19,schedule_conflict,vnf,1,6.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,109,6.0,6.0,21.5214775619,3,19,schedule_conflict,vnf,1,6.0,22,8,6,4,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,114,6.0,6.0,13.8369548525,2,19,schedule_conflict,vnf,1,6.0,22,8,6,4,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,104,6.0,6.0,19.1488562041,2,19,schedule_conflict,vnf,1,6.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,112,6.0,6.0,13.0426107764,1,19,schedule_conflict,vnf,1,6.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,110,6.0,6.0,12.6429849673,1,19,schedule_conflict,vnf,1,6.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,118,6.0,6.0,13.622530022300001,1,19,schedule_conflict,vnf,1,6.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,103,6.0,6.0,21.7363384725,3,19,schedule_conflict,vnf,1,6.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,107,6.0,6.0,10.7860135942,1,19,schedule_conflict,vnf,1,6.0,22,7,4,3,0,0,"{""cpu"": 15, ""deadline"": 1, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,120,7.0,7.0,14.9941875279,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,125,7.0,7.0,15.0545268351,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,126,7.0,7.0,19.374865548800003,2,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,123,7.0,7.0,13.8198345098,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,128,7.0,7.0,19.127711459300002,2,11,schedule_conflict,vnf,1,7.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,129,7.0,7.0,17.2116784103,2,11,schedule_conflict,vnf,1,7.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,122,7.0,7.0,11.812957125299999,1,11,deadline,vnf,1,7.0,22,6,4,4,0,0,"{""cpu"": 16, ""deadline"": 4, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,124,7.0,7.0,20.4899061792,3,11,schedule_conflict,vnf,1,7.0,22,6,3,3,0,0,"{""cpu"": 16, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,119,7.0,7.0,13.481326960699999,1,11,schedule_conflict,vnf,1,7.0,22,6,3,3,0,0,"{""cpu"": 16, ""deadline"": 1, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,127,7.0,7.0,13.375033155499999,1,11,schedule_conflict,vnf,1,7.0,22,6,3,3,0,0,"{""cpu"": 16, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,121,7.0,7.0,14.1322219352,1,11,schedule_conflict,vnf,1,7.0,22,6,3,3,0,0,"{""cpu"": 16, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,136,8.0,8.0,13.329594694099999,1,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,130,8.0,8.0,21.5335845627,2,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,135,8.0,8.0,21.419180130599997,2,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,138,8.0,8.0,15.093527761699999,1,10,schedule_conflict,vnf,1,8.0,22,6,3,2,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,131,8.0,8.0,17.6798629547,1,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,139,8.0,8.0,19.308537122700002,2,10,schedule_conflict,vnf,1,8.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,132,8.0,8.0,12.9928214859,1,10,schedule_conflict,vnf,1,8.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,137,8.0,8.0,13.2411737974,1,10,deadline,vnf,1,8.0,22,9,5,2,0,0,"{""cpu"": 13, ""deadline"": 1, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,134,8.0,8.0,15.5790286804,1,10,schedule_conflict,vnf,1,8.0,22,9,6,3,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,133,8.0,8.0,18.2052905626,2,10,schedule_conflict,vnf,1,8.0,22,6,5,3,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,152,9.0,9.0,32.2235377258,3,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,153,9.0,9.0,49.1754543093,7,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,146,9.0,9.0,17.0719063468,1,14,schedule_conflict,vnf,1,9.0,22,4,3,2,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,142,9.0,9.0,25.0505768981,3,14,schedule_conflict,vnf,1,9.0,22,8,5,2,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,149,9.0,9.0,15.1512362327,1,14,schedule_conflict,vnf,1,9.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,145,9.0,9.0,14.4933806898,1,14,schedule_conflict,vnf,1,9.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,141,9.0,9.0,15.8707133355,1,14,schedule_conflict,vnf,1,9.0,22,8,4,1,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,143,9.0,9.0,23.175275299,2,14,schedule_conflict,vnf,1,9.0,22,8,4,1,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,140,9.0,9.0,14.3663120444,1,14,schedule_conflict,vnf,1,9.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,151,9.0,9.0,18.157139249300002,2,14,schedule_conflict,vnf,1,9.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,148,9.0,9.0,21.954805961799998,2,14,schedule_conflict,vnf,1,9.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,144,9.0,9.0,17.2636837843,1,14,schedule_conflict,vnf,1,9.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,150,9.0,9.0,19.600656916,2,14,schedule_conflict,vnf,1,9.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,147,9.0,9.0,16.746372566399998,1,14,schedule_conflict,vnf,1,9.0,22,4,3,2,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,161,10.0,10.0,17.565612212399998,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,165,10.0,10.0,26.2648018201,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,169,10.0,10.0,16.3950219672,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,156,10.0,10.0,24.560219264,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,172,10.0,10.0,20.6832670167,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,158,10.0,10.0,18.7041067447,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,164,10.0,10.0,17.2372062676,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,166,10.0,10.0,17.7551757582,1,19,schedule_conflict,vnf,1,10.0,22,10,7,1,0,0,"{""cpu"": 12, ""hdd"": 6, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,154,10.0,10.0,16.6174914066,1,19,schedule_conflict,vnf,1,10.0,22,6,4,1,0,0,"{""cpu"": 16, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,163,10.0,10.0,15.1618469616,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,170,10.0,10.0,27.055991616,3,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,159,10.0,10.0,14.8075922378,1,19,deadline,vnf,1,10.0,22,4,4,2,0,0,"{""cpu"": 18, ""deadline"": 2, ""hdd"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,155,10.0,10.0,18.160511759000002,1,19,schedule_conflict,vnf,1,10.0,22,4,4,2,0,0,"{""cpu"": 18, ""hdd"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,157,10.0,10.0,15.6355030013,1,19,schedule_conflict,vnf,1,10.0,22,4,4,2,0,0,"{""cpu"": 18, ""hdd"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,167,10.0,10.0,38.9747327933,5,19,schedule_conflict,vnf,1,10.0,22,4,4,3,0,0,"{""cpu"": 18, ""hdd"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,171,10.0,10.0,14.88744681,1,19,deadline,vnf,1,10.0,22,4,4,2,0,0,"{""cpu"": 18, ""deadline"": 1, ""hdd"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,160,10.0,10.0,25.7439921707,3,19,schedule_conflict,vnf,1,10.0,22,4,3,1,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,162,10.0,10.0,16.0734459392,1,19,schedule_conflict,vnf,1,10.0,22,4,4,3,0,0,"{""cpu"": 18, ""hdd"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,168,10.0,10.0,48.5564775031,8,19,schedule_conflict,vnf,1,10.0,22,4,4,3,0,0,"{""cpu"": 18, ""hdd"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,176,11.0,11.0,22.9251160551,2,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,178,11.0,11.0,16.2714524259,1,11,schedule_conflict,vnf,1,11.0,22,8,6,5,0,0,"{""cpu"": 14, ""deadline"": 2, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,179,11.0,11.0,42.3328807033,6,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,180,11.0,11.0,21.9262247754,2,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,174,11.0,11.0,18.0801683605,1,11,schedule_conflict,vnf,1,11.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,182,11.0,11.0,23.6797942233,2,11,schedule_conflict,vnf,1,11.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,181,11.0,11.0,20.1594876749,2,11,deadline,vnf,2,17.019235735064118,22,18,13,12,0,0,"{""cpu"": 4, ""deadline"": 12, ""hdd"": 1, ""ram"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,177,11.0,11.0,27.7759352909,3,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,175,11.0,11.0,18.133865553299998,1,11,schedule_conflict,vnf,1,11.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,173,11.0,11.0,23.207301749899997,2,11,schedule_conflict,vnf,1,11.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,183,11.0,11.0,19.6978191685,1,11,schedule_conflict,vnf,1,11.0,22,4,4,3,0,0,"{""cpu"": 18, ""hdd"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,190,12.0,12.0,28.2860031957,3,15,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,188,12.0,12.0,19.8157946517,1,15,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,192,12.0,12.0,22.4285568132,2,15,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,194,12.0,12.0,25.618787188600002,2,15,schedule_conflict,vnf,1,12.0,22,6,5,4,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,191,12.0,12.0,30.8635117394,3,15,schedule_conflict,vnf,1,12.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,193,12.0,12.0,16.799189002200002,1,15,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,186,12.0,12.0,20.076628212499998,1,15,schedule_conflict,vnf,1,12.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,185,12.0,12.0,18.665347484199998,1,15,schedule_conflict,vnf,1,12.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,197,12.0,12.0,18.3995355353,1,15,schedule_conflict,vnf,1,12.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,184,12.0,12.0,58.4901899656,8,15,schedule_conflict,vnf,1,12.0,22,6,5,4,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,198,12.0,12.0,17.9054488202,1,15,schedule_conflict,vnf,1,12.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,195,12.0,12.0,20.2422975052,2,15,schedule_conflict,vnf,1,12.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,187,12.0,12.0,16.1621172086,1,15,deadline,vnf,1,12.0,22,5,5,4,0,0,"{""cpu"": 17, ""deadline"": 3, ""hdd"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,189,12.0,12.0,31.821076663,3,15,schedule_conflict,vnf,1,12.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,196,12.0,12.0,27.6449344826,3,15,schedule_conflict,vnf,1,12.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,204,13.0,13.0,20.7056537283,1,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,206,13.0,13.0,19.8099559477,1,13,schedule_conflict,vnf,1,13.0,22,5,4,2,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,207,13.0,13.0,25.8886524368,2,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,205,13.0,13.0,19.1933676091,1,13,schedule_conflict,vnf,1,13.0,22,9,5,1,0,0,"{""cpu"": 13, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,201,13.0,13.0,28.1105036263,3,13,schedule_conflict,vnf,1,13.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,200,13.0,13.0,23.9368991156,2,13,schedule_conflict,vnf,1,13.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,210,13.0,13.0,21.7063390763,1,13,schedule_conflict,vnf,1,13.0,22,4,3,1,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,208,13.0,13.0,29.3345499808,3,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,199,13.0,13.0,53.6194929761,8,13,schedule_conflict,vnf,1,13.0,22,8,5,1,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,202,13.0,13.0,18.170173365,1,13,deadline,vnf,1,13.0,22,3,3,2,0,0,"{""cpu"": 19, ""deadline"": 2, ""hdd"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,211,13.0,13.0,24.6571330387,2,13,schedule_conflict,vnf,1,13.0,22,8,5,1,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,203,13.0,13.0,37.4621767617,5,13,schedule_conflict,vnf,1,13.0,22,3,3,1,0,0,"{""cpu"": 19, ""hdd"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,209,13.0,13.0,41.1648603645,5,13,schedule_conflict,vnf,1,13.0,22,3,3,1,0,0,"{""cpu"": 19, ""hdd"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,219,14.0,14.0,21.9206300402,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,214,14.0,14.0,22.152534618,1,9,schedule_conflict,vnf,1,14.0,22,5,5,3,0,0,"{""cpu"": 17, ""hdd"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,216,14.0,14.0,19.3851595046,1,9,schedule_conflict,vnf,1,14.0,22,10,8,3,0,0,"{""cpu"": 12, ""hdd"": 5, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,217,14.0,14.0,23.8265733298,2,9,schedule_conflict,vnf,1,14.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,220,14.0,14.0,19.3635856441,1,9,deadline,vnf,1,14.0,22,5,4,3,0,0,"{""cpu"": 17, ""deadline"": 2, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,213,14.0,14.0,27.041230366100002,2,9,schedule_conflict,vnf,1,14.0,22,6,5,4,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,218,14.0,14.0,21.7948608539,1,9,schedule_conflict,vnf,1,14.0,22,6,6,4,0,0,"{""cpu"": 16, ""hdd"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,215,14.0,14.0,25.0761827641,2,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,212,14.0,14.0,19.1644139001,1,9,schedule_conflict,vnf,1,14.0,22,5,5,4,0,0,"{""cpu"": 17, ""hdd"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,240,15.0,15.0,27.1124666971,2,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,230,15.0,15.0,21.0590718591,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,221,15.0,15.0,27.318809954400002,2,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,224,15.0,15.0,25.087348366,2,20,schedule_conflict,vnf,1,15.0,22,8,5,4,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,233,15.0,15.0,22.1739644297,1,20,schedule_conflict,vnf,1,15.0,22,8,5,4,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,228,15.0,15.0,22.5986155878,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,223,15.0,15.0,26.0904542553,2,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,229,15.0,15.0,24.4014022376,2,20,schedule_conflict,vnf,1,15.0,22,8,6,3,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,227,15.0,15.0,21.5302425319,1,20,schedule_conflict,vnf,1,15.0,22,5,3,1,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,236,15.0,15.0,20.6681059408,1,20,schedule_conflict,vnf,1,15.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,237,15.0,15.0,21.7899685504,1,20,schedule_conflict,vnf,1,15.0,22,5,4,2,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,234,15.0,15.0,22.6732084434,1,20,schedule_conflict,vnf,1,15.0,22,7,4,1,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,238,15.0,15.0,19.9266958972,1,20,schedule_conflict,vnf,1,15.0,22,5,3,1,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,239,15.0,15.0,26.6595203004,2,20,schedule_conflict,vnf,1,15.0,22,5,4,2,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,226,15.0,15.0,27.522996039,2,20,schedule_conflict,vnf,1,15.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,232,15.0,15.0,20.4264135064,1,20,schedule_conflict,vnf,1,15.0,22,5,4,2,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,222,15.0,15.0,23.6318136364,2,20,schedule_conflict,vnf,1,15.0,22,5,4,2,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,231,15.0,15.0,21.9591627875,1,20,schedule_conflict,vnf,1,15.0,22,5,4,2,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,235,15.0,15.0,33.2544587524,3,20,schedule_conflict,vnf,1,15.0,22,5,4,2,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,225,15.0,15.0,20.5270563226,1,20,schedule_conflict,vnf,1,15.0,22,6,4,3,0,0,"{""cpu"": 16, ""deadline"": 1, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,244,16.0,16.0,22.928364316699998,1,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,242,16.0,16.0,29.0503425049,2,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,253,16.0,16.0,33.484468232,3,13,schedule_conflict,vnf,1,16.0,22,10,8,6,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 6}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,250,16.0,16.0,21.8347452655,1,13,schedule_conflict,vnf,1,16.0,22,7,5,5,0,0,"{""cpu"": 15, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,243,16.0,16.0,28.173880789400002,2,13,schedule_conflict,vnf,1,16.0,22,10,8,6,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 6}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,252,16.0,16.0,22.2078919103,1,13,schedule_conflict,vnf,1,16.0,22,7,5,5,0,0,"{""cpu"": 15, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,247,16.0,16.0,22.449254039,1,13,schedule_conflict,vnf,1,16.0,22,7,5,5,0,0,"{""cpu"": 15, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,246,16.0,16.0,27.1479649951,2,13,schedule_conflict,vnf,1,16.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,245,16.0,16.0,21.9968302512,1,13,schedule_conflict,vnf,1,16.0,22,9,6,4,0,0,"{""cpu"": 13, ""deadline"": 1, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,248,16.0,16.0,25.5385521398,2,13,schedule_conflict,vnf,1,16.0,22,10,7,2,0,0,"{""cpu"": 12, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,251,16.0,16.0,45.7368283598,5,13,schedule_conflict,vnf,1,16.0,22,10,7,2,0,0,"{""cpu"": 12, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,249,16.0,16.0,29.773157132999998,3,13,schedule_conflict,vnf,1,16.0,22,7,5,5,0,0,"{""cpu"": 15, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,241,16.0,16.0,26.563896339499998,2,13,schedule_conflict,vnf,1,16.0,22,7,6,4,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,263,17.0,17.0,29.7450553742,2,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,260,17.0,17.0,24.3046915234,1,18,schedule_conflict,vnf,1,17.0,22,11,8,2,0,0,"{""cpu"": 11, ""hdd"": 6, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,255,17.0,17.0,23.7990810576,1,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,262,17.0,17.0,33.467639219199995,3,18,schedule_conflict,vnf,1,17.0,22,10,8,4,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,268,17.0,17.0,22.2032059467,1,18,deadline,vnf,1,17.0,22,5,3,2,0,0,"{""cpu"": 17, ""deadline"": 1, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,270,17.0,17.0,24.8619304015,1,18,schedule_conflict,vnf,1,17.0,22,5,3,3,0,0,"{""cpu"": 17, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,271,17.0,17.0,23.4565513537,1,18,schedule_conflict,vnf,1,17.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,258,17.0,17.0,25.071359723,1,18,schedule_conflict,vnf,1,17.0,22,7,4,2,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,266,17.0,17.0,25.466211746,1,18,schedule_conflict,vnf,1,17.0,22,10,7,2,0,0,"{""cpu"": 12, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,264,17.0,17.0,23.3707697221,1,18,schedule_conflict,vnf,1,17.0,22,5,3,2,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,257,17.0,17.0,22.1217092355,1,18,schedule_conflict,vnf,1,17.0,22,10,7,2,0,0,"{""cpu"": 12, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,254,17.0,17.0,32.893803170300004,3,18,schedule_conflict,vnf,1,17.0,22,5,4,2,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,265,17.0,17.0,23.6043960841,1,18,schedule_conflict,vnf,1,17.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,256,17.0,17.0,21.9937675833,1,18,deadline,vnf,1,17.0,22,5,4,2,0,0,"{""cpu"": 17, ""deadline"": 1, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,259,17.0,17.0,42.132459030700005,5,18,schedule_conflict,vnf,1,17.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,269,17.0,17.0,22.4608082227,1,18,deadline,vnf,1,17.0,22,7,4,2,0,0,"{""cpu"": 15, ""deadline"": 1, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,261,17.0,17.0,38.8361387939,5,18,schedule_conflict,vnf,1,17.0,22,5,3,3,0,0,"{""cpu"": 17, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,267,17.0,17.0,33.8310732606,4,18,schedule_conflict,vnf,1,17.0,22,10,7,2,0,0,"{""cpu"": 12, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,277,18.0,18.0,26.490487752900002,1,15,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,275,18.0,18.0,26.481396265100003,1,15,schedule_conflict,vnf,1,18.0,22,4,3,1,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,279,18.0,18.0,28.4627859303,1,15,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,272,18.0,18.0,28.2537306133,2,15,schedule_conflict,vnf,1,18.0,22,4,3,1,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,276,18.0,18.0,27.1019842146,2,15,schedule_conflict,vnf,1,18.0,22,4,2,1,0,0,"{""cpu"": 18, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,282,18.0,18.0,24.0120221903,1,15,schedule_conflict,vnf,1,18.0,22,5,3,3,0,0,"{""cpu"": 17, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,284,18.0,18.0,28.2458473634,1,15,schedule_conflict,vnf,1,18.0,22,7,4,2,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,273,18.0,18.0,61.6408564525,8,15,schedule_conflict,vnf,1,18.0,22,7,4,2,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,280,18.0,18.0,22.9655192707,1,15,schedule_conflict,vnf,1,18.0,22,4,3,1,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,278,18.0,18.0,29.662524173,2,15,schedule_conflict,vnf,1,18.0,22,9,5,2,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,285,18.0,18.0,26.551897612799998,1,15,schedule_conflict,vnf,1,18.0,22,10,8,4,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,286,18.0,18.0,23.6500792587,1,15,schedule_conflict,vnf,1,18.0,22,10,8,4,0,0,"{""cpu"": 12, ""deadline"": 1, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,283,18.0,18.0,50.6036476252,6,15,schedule_conflict,vnf,1,18.0,22,10,7,2,0,0,"{""cpu"": 12, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,274,18.0,18.0,23.302345272700002,1,15,deadline,vnf,1,18.0,22,4,2,1,0,0,"{""cpu"": 18, ""deadline"": 1, ""hdd"": 1, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,281,18.0,18.0,23.984237924,1,15,schedule_conflict,vnf,1,18.0,22,10,7,2,0,0,"{""cpu"": 12, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,303,19.0,19.0,31.7054207276,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,292,19.0,19.0,47.8148738278,5,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,294,19.0,19.0,27.8318745662,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,288,19.0,19.0,27.0526519808,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,297,19.0,19.0,23.625779839,1,19,deadline,vnf,1,19.0,22,9,8,3,0,0,"{""cpu"": 13, ""deadline"": 2, ""hdd"": 5, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,289,19.0,19.0,26.7872368269,1,19,schedule_conflict,vnf,1,19.0,22,9,8,3,0,0,"{""cpu"": 13, ""hdd"": 5, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,296,19.0,19.0,27.0528491675,1,19,schedule_conflict,vnf,1,19.0,22,6,4,4,0,0,"{""cpu"": 16, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,304,19.0,19.0,26.7511016963,1,19,schedule_conflict,vnf,1,19.0,22,7,6,4,0,0,"{""bandwidth"": 1, ""cpu"": 15, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,298,19.0,19.0,30.1735324102,2,19,schedule_conflict,vnf,1,19.0,22,6,5,5,0,0,"{""cpu"": 16, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,291,19.0,19.0,57.6753377448,8,19,schedule_conflict,vnf,1,19.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,293,19.0,19.0,31.0894978819,2,19,schedule_conflict,vnf,1,19.0,22,7,6,5,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,287,19.0,19.0,28.990846408099998,2,19,schedule_conflict,vnf,1,19.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,300,19.0,19.0,24.5168525087,1,19,schedule_conflict,vnf,1,19.0,22,7,6,4,0,0,"{""bandwidth"": 1, ""cpu"": 15, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,295,19.0,19.0,23.5251691619,1,19,schedule_conflict,vnf,1,19.0,22,7,5,4,0,0,"{""cpu"": 15, ""deadline"": 1, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,299,19.0,19.0,27.4827209165,2,19,schedule_conflict,vnf,1,19.0,22,9,8,5,0,0,"{""bandwidth"": 1, ""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,301,19.0,19.0,27.5103533284,1,19,schedule_conflict,vnf,1,19.0,22,6,5,5,0,0,"{""bandwidth"": 1, ""cpu"": 16, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,290,19.0,19.0,24.5412096946,1,19,schedule_conflict,vnf,1,19.0,22,7,5,4,0,0,"{""cpu"": 15, ""deadline"": 1, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,305,19.0,19.0,27.4929776272,1,19,schedule_conflict,vnf,1,19.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,302,19.0,19.0,29.0399866256,2,19,schedule_conflict,vnf,1,19.0,22,9,6,3,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,320,20.0,20.0,65.532166229,8,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,321,20.0,20.0,27.731081236,1,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,319,20.0,20.0,26.6941877147,1,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,317,20.0,20.0,25.8794155649,1,16,schedule_conflict,vnf,1,20.0,22,8,4,3,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,310,20.0,20.0,26.156058744,1,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,306,20.0,20.0,33.6453188057,2,16,schedule_conflict,vnf,1,20.0,22,9,5,3,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,307,20.0,20.0,54.6834581982,7,16,schedule_conflict,vnf,1,20.0,22,9,7,3,0,0,"{""cpu"": 13, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,314,20.0,20.0,24.9145324885,1,16,schedule_conflict,vnf,1,20.0,22,7,4,3,0,0,"{""cpu"": 15, ""deadline"": 1, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,316,20.0,20.0,57.4088051011,7,16,schedule_conflict,vnf,1,20.0,22,9,7,3,0,0,"{""cpu"": 13, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,315,20.0,20.0,25.194039041,1,16,schedule_conflict,vnf,1,20.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,318,20.0,20.0,27.8212730631,1,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,312,20.0,20.0,26.9709927957,1,16,schedule_conflict,vnf,1,20.0,22,8,6,3,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,311,20.0,20.0,24.6706715989,1,16,deadline,vnf,1,20.0,22,8,6,3,0,0,"{""cpu"": 14, ""deadline"": 2, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,309,20.0,20.0,26.5381089825,1,16,schedule_conflict,vnf,1,20.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,313,20.0,20.0,26.3202904417,1,16,schedule_conflict,vnf,1,20.0,22,8,6,3,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,308,20.0,20.0,28.9077208462,2,16,schedule_conflict,vnf,1,20.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,336,21.0,21.0,28.7318812119,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,326,21.0,21.0,27.465841799099998,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,334,21.0,21.0,26.2375797905,1,17,schedule_conflict,vnf,1,21.0,22,8,6,3,0,0,"{""cpu"": 14, ""deadline"": 1, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,335,21.0,21.0,27.4723528827,1,17,schedule_conflict,vnf,1,21.0,22,11,9,4,0,0,"{""cpu"": 11, ""hdd"": 5, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,332,21.0,21.0,35.3344248871,2,17,schedule_conflict,vnf,1,21.0,22,11,9,4,0,0,"{""cpu"": 11, ""hdd"": 5, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,338,21.0,21.0,30.3753086301,1,17,schedule_conflict,vnf,1,21.0,22,11,7,4,0,0,"{""cpu"": 11, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,325,21.0,21.0,33.317035995,2,17,schedule_conflict,vnf,1,21.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,322,21.0,21.0,27.3974160235,1,17,schedule_conflict,vnf,1,21.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,330,21.0,21.0,28.9868230133,1,17,schedule_conflict,vnf,1,21.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,331,21.0,21.0,25.1563851565,1,17,deadline,vnf,1,21.0,22,11,7,4,0,0,"{""cpu"": 11, ""deadline"": 2, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,328,21.0,21.0,35.4920196315,2,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,329,21.0,21.0,28.1031910114,1,17,schedule_conflict,vnf,1,21.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,337,21.0,21.0,50.743911562099996,6,17,schedule_conflict,vnf,1,21.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,324,21.0,21.0,39.4832210447,3,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,327,21.0,21.0,27.9359838042,1,17,schedule_conflict,vnf,1,21.0,22,4,4,3,0,0,"{""cpu"": 18, ""hdd"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,323,21.0,21.0,26.9662745033,1,17,schedule_conflict,vnf,1,21.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,333,21.0,21.0,28.157542264299998,1,17,schedule_conflict,vnf,1,21.0,22,7,5,3,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,343,22.0,22.0,29.7798986336,1,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,340,22.0,22.0,31.9019359957,1,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,346,22.0,22.0,29.532985196,1,12,schedule_conflict,vnf,1,22.0,22,12,6,4,0,0,"{""cpu"": 10, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,345,22.0,22.0,28.6697479148,1,12,schedule_conflict,vnf,1,22.0,22,7,6,5,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,339,22.0,22.0,28.871707595300002,1,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,347,22.0,22.0,27.5889334975,1,12,schedule_conflict,vnf,1,22.0,22,11,10,4,0,0,"{""cpu"": 11, ""hdd"": 6, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,342,22.0,22.0,39.7631242507,3,12,schedule_conflict,vnf,1,22.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,349,22.0,22.0,51.5430215387,5,12,schedule_conflict,vnf,1,22.0,22,11,6,4,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 5, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,344,22.0,22.0,28.3859988344,1,12,schedule_conflict,vnf,1,22.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,348,22.0,22.0,29.5970823561,1,12,schedule_conflict,vnf,1,22.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,350,22.0,22.0,27.8639135042,1,12,schedule_conflict,vnf,1,22.0,22,7,6,5,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,341,22.0,22.0,61.7197618121,8,12,schedule_conflict,vnf,1,22.0,22,7,6,5,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,354,23.0,23.0,31.987111047699997,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,368,23.0,23.0,35.1691924442,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,356,23.0,23.0,31.6370261792,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,367,23.0,23.0,37.3601627227,2,19,schedule_conflict,vnf,1,23.0,22,6,6,5,0,0,"{""cpu"": 16, ""hdd"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,363,23.0,23.0,36.5432322311,2,19,schedule_conflict,vnf,1,23.0,22,10,9,3,0,0,"{""cpu"": 12, ""hdd"": 6, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,366,23.0,23.0,32.0849402168,1,19,schedule_conflict,vnf,1,23.0,22,7,6,5,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,358,23.0,23.0,29.1812754022,1,19,schedule_conflict,vnf,1,23.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,355,23.0,23.0,46.762795658900004,4,19,schedule_conflict,vnf,1,23.0,22,7,6,5,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,361,23.0,23.0,39.2825587468,3,19,schedule_conflict,vnf,1,23.0,22,10,9,3,0,0,"{""cpu"": 12, ""hdd"": 6, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,369,23.0,23.0,28.9290968705,1,19,schedule_conflict,vnf,1,23.0,22,10,9,3,0,0,"{""cpu"": 12, ""hdd"": 6, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,360,23.0,23.0,27.6550659978,1,19,deadline,vnf,1,23.0,22,6,6,5,0,0,"{""cpu"": 16, ""deadline"": 5, ""hdd"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,364,23.0,23.0,35.2887772039,2,19,schedule_conflict,vnf,1,23.0,22,10,9,5,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,352,23.0,23.0,27.9427443721,1,19,deadline,vnf,1,23.0,22,7,5,4,0,0,"{""cpu"": 15, ""deadline"": 3, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,353,23.0,23.0,29.5643178502,1,19,schedule_conflict,vnf,1,23.0,22,7,6,5,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,362,23.0,23.0,35.119586863,2,19,schedule_conflict,vnf,1,23.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,365,23.0,23.0,33.4889339085,1,19,schedule_conflict,vnf,1,23.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,357,23.0,23.0,30.555602584,1,19,schedule_conflict,vnf,1,23.0,22,10,6,4,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,351,23.0,23.0,64.7500192983,7,19,schedule_conflict,vnf,1,23.0,22,10,6,4,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,359,23.0,23.0,32.8614361564,2,19,schedule_conflict,vnf,1,23.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,371,24.0,24.0,31.1574672596,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,370,24.0,24.0,31.2538910035,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,373,24.0,24.0,28.776188589,1,9,deadline,vnf,1,24.0,22,6,6,5,0,0,"{""cpu"": 16, ""deadline"": 5, ""hdd"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,378,24.0,24.0,31.9836160574,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,377,24.0,24.0,31.3311207697,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,374,24.0,24.0,37.0379326953,2,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,376,24.0,24.0,31.8699484134,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,372,24.0,24.0,29.1070040223,1,9,deadline,vnf,1,24.0,22,4,3,2,0,0,"{""cpu"": 18, ""deadline"": 2, ""hdd"": 1, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,375,24.0,24.0,57.7113530342,6,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,380,25.0,25.0,37.6381399966,2,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,384,25.0,25.0,32.3081894376,1,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,388,25.0,25.0,31.4722567881,1,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,383,25.0,25.0,35.1738933252,2,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,390,25.0,25.0,31.9039413749,1,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,391,25.0,25.0,31.449861778,1,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,389,25.0,25.0,36.3059920764,2,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,379,25.0,25.0,30.2606850068,1,13,schedule_conflict,vnf,1,25.0,22,8,4,1,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,387,25.0,25.0,38.749444113799996,2,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,385,25.0,25.0,28.9577854211,1,13,deadline,destination,1,25.0,22,5,5,3,1,0,"{""cpu"": 17, ""deadline"": 3, ""hdd"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,386,25.0,25.0,35.0321005651,2,13,schedule_conflict,vnf,1,25.0,22,4,3,1,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,381,25.0,25.0,46.2372368503,4,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,382,25.0,25.0,30.2697298655,1,13,schedule_conflict,vnf,1,25.0,22,7,4,1,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,395,26.0,26.0,31.0311716887,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,404,26.0,26.0,32.2969972888,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,394,26.0,26.0,44.4688494224,3,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,397,26.0,26.0,68.8782729302,8,14,schedule_conflict,vnf,1,26.0,22,12,6,3,0,0,"{""cpu"": 10, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,393,26.0,26.0,42.0604734562,3,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,402,26.0,26.0,31.8968487405,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,398,26.0,26.0,31.6608387557,1,14,deadline,vnf,1,26.0,22,7,6,3,0,0,"{""cpu"": 15, ""deadline"": 2, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,399,26.0,26.0,32.891000722,1,14,schedule_conflict,vnf,1,26.0,22,8,4,2,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,405,26.0,26.0,44.8520940915,3,14,schedule_conflict,vnf,1,26.0,22,7,4,2,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,401,26.0,26.0,33.3313789119,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,392,26.0,26.0,32.1307415256,1,14,deadline,destination,1,26.0,22,6,5,2,1,0,"{""cpu"": 16, ""deadline"": 1, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,400,26.0,26.0,61.1348940485,6,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,403,26.0,26.0,34.369343712,1,14,schedule_conflict,vnf,1,26.0,22,6,4,2,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,396,26.0,26.0,34.6421642239,1,14,schedule_conflict,vnf,1,26.0,22,6,4,2,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,417,27.0,27.0,37.6079159297,2,14,deadline,destination,2,33.65868325338412,22,18,17,15,1,0,"{""cpu"": 4, ""deadline"": 15, ""hdd"": 2, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,409,27.0,27.0,34.2094982249,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,406,27.0,27.0,32.6676198879,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,413,27.0,27.0,69.2062607893,7,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,408,27.0,27.0,40.6460728992,3,14,schedule_conflict,vnf,1,27.0,22,6,4,2,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,407,27.0,27.0,32.3935078343,1,14,deadline,vnf,1,27.0,22,6,5,2,0,0,"{""cpu"": 16, ""deadline"": 1, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,410,27.0,27.0,37.9572693902,2,14,schedule_conflict,vnf,1,27.0,22,6,4,2,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,411,27.0,27.0,34.2407573496,1,14,schedule_conflict,vnf,1,27.0,22,6,4,2,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,412,27.0,27.0,33.1801001795,1,14,schedule_conflict,vnf,1,27.0,22,8,5,2,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,414,27.0,27.0,35.0951150852,2,14,schedule_conflict,vnf,1,27.0,22,6,4,2,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,418,27.0,27.0,36.6159096133,2,14,schedule_conflict,vnf,1,27.0,22,6,5,2,0,0,"{""cpu"": 16, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,415,27.0,27.0,44.7226632562,3,14,schedule_conflict,vnf,1,27.0,22,6,4,2,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,419,27.0,27.0,43.9238717035,3,14,schedule_conflict,vnf,1,27.0,22,8,5,2,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,416,27.0,27.0,56.4531163744,6,14,schedule_conflict,vnf,1,27.0,22,6,4,2,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,420,28.0,28.0,39.9626265564,2,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,427,28.0,28.0,34.8646254964,1,12,schedule_conflict,vnf,1,28.0,22,8,6,2,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,421,28.0,28.0,35.361165642399996,1,12,schedule_conflict,vnf,1,28.0,22,8,4,1,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,430,28.0,28.0,33.3569185812,1,12,deadline,vnf,1,28.0,22,7,6,3,0,0,"{""cpu"": 15, ""deadline"": 2, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,426,28.0,28.0,34.2273016944,1,12,schedule_conflict,vnf,1,28.0,22,7,5,3,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,424,28.0,28.0,34.3555068214,1,12,schedule_conflict,vnf,1,28.0,22,7,6,3,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,431,28.0,28.0,39.2130566645,2,12,schedule_conflict,vnf,1,28.0,22,8,6,2,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,423,28.0,28.0,33.8148980121,1,12,schedule_conflict,vnf,1,28.0,22,7,4,2,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,425,28.0,28.0,34.1576137878,1,12,schedule_conflict,vnf,1,28.0,22,8,7,3,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,428,28.0,28.0,70.9578322474,8,12,schedule_conflict,vnf,1,28.0,22,8,4,1,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,422,28.0,28.0,37.6918522588,1,12,schedule_conflict,vnf,1,28.0,22,7,6,3,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,429,28.0,28.0,36.4816552178,1,12,schedule_conflict,vnf,1,28.0,22,8,7,3,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,436,29.0,29.0,35.7918967576,1,21,schedule_conflict,vnf,1,29.0,22,11,7,4,0,0,"{""cpu"": 11, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,448,29.0,29.0,40.6512683632,2,21,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,449,29.0,29.0,36.8740298291,1,21,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,434,29.0,29.0,39.4195902292,2,21,schedule_conflict,vnf,1,29.0,22,11,6,4,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 5, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,443,29.0,29.0,39.9735386721,2,21,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,440,29.0,29.0,41.6470896616,2,21,schedule_conflict,vnf,1,29.0,22,9,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,435,29.0,29.0,35.5721861407,1,21,schedule_conflict,vnf,1,29.0,22,9,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,444,29.0,29.0,46.5748546185,3,21,schedule_conflict,vnf,1,29.0,22,7,6,4,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,451,29.0,29.0,37.2178108491,1,21,schedule_conflict,vnf,1,29.0,22,10,8,5,0,0,"{""cpu"": 12, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,446,29.0,29.0,35.3339513507,1,21,schedule_conflict,vnf,1,29.0,22,11,6,3,0,0,"{""cpu"": 11, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,442,29.0,29.0,34.8345894209,1,21,schedule_conflict,vnf,1,29.0,22,9,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,432,29.0,29.0,45.7325036792,3,21,schedule_conflict,vnf,1,29.0,22,10,8,5,0,0,"{""cpu"": 12, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,438,29.0,29.0,33.8682245703,1,21,schedule_conflict,vnf,1,29.0,22,12,9,5,0,0,"{""cpu"": 10, ""deadline"": 1, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,441,29.0,29.0,40.4202834087,2,21,schedule_conflict,vnf,1,29.0,22,10,6,4,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,447,29.0,29.0,40.4097842211,2,21,schedule_conflict,vnf,1,29.0,22,9,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,439,29.0,29.0,35.9308824583,1,21,schedule_conflict,vnf,1,29.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,452,29.0,29.0,43.7410033949,2,21,schedule_conflict,vnf,1,29.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,437,29.0,29.0,35.1480827308,1,21,schedule_conflict,vnf,1,29.0,22,9,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,433,29.0,29.0,69.4196441215,8,21,schedule_conflict,vnf,1,29.0,22,12,8,2,0,0,"{""cpu"": 10, ""hdd"": 6, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,445,29.0,29.0,33.8805206304,1,21,deadline,vnf,1,29.0,22,12,8,2,0,0,"{""cpu"": 10, ""deadline"": 1, ""hdd"": 6, ""ram"": 4, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,450,29.0,29.0,36.3548157111,1,21,schedule_conflict,vnf,1,29.0,22,12,8,2,0,0,"{""cpu"": 10, ""hdd"": 6, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,462,30.0,30.0,38.8949144599,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,461,30.0,30.0,41.2860960636,2,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,467,30.0,30.0,36.7528237296,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,458,30.0,30.0,35.8290505615,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,459,30.0,30.0,39.8459821519,2,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,464,30.0,30.0,66.2677408028,7,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,465,30.0,30.0,40.6756368457,2,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,471,30.0,30.0,37.5573947316,1,20,bandwidth,vnf,1,30.0,22,11,8,4,0,0,"{""bandwidth"": 2, ""cpu"": 11, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,470,30.0,30.0,35.958374277,1,20,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,455,30.0,30.0,45.2584687214,2,20,schedule_conflict,vnf,1,30.0,22,10,8,4,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,457,30.0,30.0,38.0633639813,1,20,bandwidth,vnf,1,30.0,22,7,6,3,0,0,"{""bandwidth"": 2, ""cpu"": 15, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,469,30.0,30.0,37.9602466483,1,20,schedule_conflict,vnf,1,30.0,22,11,5,2,0,0,"{""cpu"": 11, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,456,30.0,30.0,37.3289327027,1,20,schedule_conflict,vnf,1,30.0,22,7,6,3,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,453,30.0,30.0,33.4591910937,1,20,deadline,vnf,1,30.0,22,7,6,3,0,0,"{""cpu"": 15, ""deadline"": 3, ""hdd"": 3, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,460,30.0,30.0,45.335783275,3,20,schedule_conflict,vnf,1,30.0,22,9,4,2,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 5, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,466,30.0,30.0,36.2641716197,1,20,schedule_conflict,vnf,1,30.0,22,7,6,3,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,472,30.0,30.0,41.800522040800004,2,20,bandwidth,vnf,1,30.0,22,10,8,4,0,0,"{""bandwidth"": 2, ""cpu"": 12, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,468,30.0,30.0,38.6953030186,1,20,schedule_conflict,vnf,1,30.0,22,7,3,2,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,463,30.0,30.0,38.6062215372,2,20,bandwidth,vnf,1,30.0,22,11,5,2,0,0,"{""bandwidth"": 1, ""cpu"": 11, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,454,30.0,30.0,55.2784750619,5,20,schedule_conflict,vnf,1,30.0,22,11,5,2,0,0,"{""cpu"": 11, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,474,31.0,31.0,45.741821933,3,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,476,31.0,31.0,36.9543418038,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,485,31.0,31.0,41.0705641948,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,477,31.0,31.0,39.8925231914,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,478,31.0,31.0,36.3909197401,1,14,schedule_conflict,vnf,1,31.0,22,10,8,3,0,0,"{""cpu"": 12, ""deadline"": 1, ""hdd"": 5, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,486,31.0,31.0,35.2798397714,1,14,schedule_conflict,vnf,1,31.0,22,8,6,2,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,479,31.0,31.0,45.0080705206,2,14,schedule_conflict,vnf,1,31.0,22,5,4,2,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,483,31.0,31.0,36.3773264684,1,14,schedule_conflict,vnf,1,31.0,22,8,3,2,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,484,31.0,31.0,39.9473448527,2,14,schedule_conflict,vnf,1,31.0,22,6,3,2,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,473,31.0,31.0,38.0845052175,1,14,schedule_conflict,vnf,1,31.0,22,6,3,2,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,482,31.0,31.0,62.3527749402,7,14,schedule_conflict,vnf,1,31.0,22,8,6,2,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,475,31.0,31.0,58.9169717686,6,14,schedule_conflict,vnf,1,31.0,22,8,6,2,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,481,31.0,31.0,35.6091109622,1,14,deadline,vnf,1,31.0,22,8,5,2,0,0,"{""cpu"": 14, ""deadline"": 2, ""hdd"": 3, ""ram"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,480,31.0,31.0,67.2858421751,8,14,schedule_conflict,vnf,1,31.0,22,5,2,2,0,0,"{""cpu"": 17, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,496,32.0,32.0,41.8848687116,2,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,497,32.0,32.0,39.2168021121,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,498,32.0,32.0,47.2900005175,3,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,503,32.0,32.0,37.7868870664,1,17,schedule_conflict,vnf,1,32.0,22,7,5,3,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,502,32.0,32.0,38.4019699645,1,17,schedule_conflict,vnf,1,32.0,22,7,6,3,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,499,32.0,32.0,38.1101599712,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,492,32.0,32.0,45.345373114699996,2,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,500,32.0,32.0,46.5609458761,2,17,schedule_conflict,vnf,1,32.0,22,7,6,3,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,487,32.0,32.0,40.5372786083,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,501,32.0,32.0,51.6639503956,3,17,schedule_conflict,vnf,1,32.0,22,10,7,3,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,494,32.0,32.0,51.9269089609,4,17,schedule_conflict,vnf,1,32.0,22,6,2,2,0,0,"{""cpu"": 16, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,488,32.0,32.0,37.810040777,1,17,schedule_conflict,vnf,1,32.0,22,10,8,4,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,495,32.0,32.0,77.34964090790001,8,17,schedule_conflict,vnf,1,32.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,491,32.0,32.0,39.4358319576,1,17,schedule_conflict,vnf,1,32.0,22,8,3,3,0,0,"{""cpu"": 14, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,489,32.0,32.0,40.837629703299996,1,17,schedule_conflict,vnf,1,32.0,22,10,7,3,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,493,32.0,32.0,37.5197102993,1,17,deadline,vnf,1,32.0,22,10,4,3,0,0,"{""cpu"": 12, ""deadline"": 2, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,490,32.0,32.0,36.2749502553,1,17,deadline,vnf,1,32.0,22,10,7,3,0,0,"{""cpu"": 12, ""deadline"": 2, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,510,33.0,33.0,40.9745305058,1,19,schedule_conflict,vnf,1,33.0,22,6,5,3,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,522,33.0,33.0,45.0276054719,2,19,schedule_conflict,vnf,1,33.0,22,8,3,3,0,0,"{""cpu"": 14, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,513,33.0,33.0,41.7301190319,1,19,schedule_conflict,vnf,1,33.0,22,6,5,3,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,511,33.0,33.0,40.8776461267,1,19,schedule_conflict,vnf,1,33.0,22,6,3,3,0,0,"{""cpu"": 16, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,506,33.0,33.0,39.985998691,1,19,schedule_conflict,vnf,1,33.0,22,10,7,3,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,509,33.0,33.0,41.6295042375,1,19,schedule_conflict,vnf,1,33.0,22,6,3,3,0,0,"{""cpu"": 16, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,505,33.0,33.0,39.7561934257,1,19,schedule_conflict,vnf,1,33.0,22,8,3,3,0,0,"{""cpu"": 14, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,516,33.0,33.0,41.7802729284,1,19,schedule_conflict,vnf,1,33.0,22,8,3,3,0,0,"{""cpu"": 14, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,507,33.0,33.0,39.606540764,1,19,schedule_conflict,vnf,1,33.0,22,10,4,3,0,0,"{""cpu"": 12, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,521,33.0,33.0,44.8725575732,2,19,schedule_conflict,vnf,1,33.0,22,8,6,3,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,517,33.0,33.0,43.7786166155,2,19,schedule_conflict,vnf,1,33.0,22,8,6,3,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,512,33.0,33.0,37.4987621017,1,19,deadline,vnf,1,33.0,22,10,4,3,0,0,"{""cpu"": 12, ""deadline"": 3, ""hdd"": 1, ""ram"": 6}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,504,33.0,33.0,39.5311722278,1,19,schedule_conflict,vnf,1,33.0,22,8,3,3,0,0,"{""cpu"": 14, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,515,33.0,33.0,38.8289283024,1,19,schedule_conflict,vnf,1,33.0,22,6,2,2,0,0,"{""cpu"": 16, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,518,33.0,33.0,38.6232344115,1,19,deadline,vnf,1,33.0,22,10,4,3,0,0,"{""cpu"": 12, ""deadline"": 2, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,520,33.0,33.0,37.1480699133,1,19,deadline,vnf,1,33.0,22,8,3,3,0,0,"{""cpu"": 14, ""deadline"": 2, ""ram"": 5, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,514,33.0,33.0,39.7904010248,1,19,schedule_conflict,vnf,1,33.0,22,10,4,3,0,0,"{""cpu"": 12, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,508,33.0,33.0,50.7812801129,3,19,schedule_conflict,vnf,1,33.0,22,10,4,3,0,0,"{""cpu"": 12, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,519,33.0,33.0,37.795826288,1,19,deadline,vnf,1,33.0,22,6,3,3,0,0,"{""cpu"": 16, ""deadline"": 2, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,532,34.0,34.0,43.2742347094,2,12,schedule_conflict,vnf,1,34.0,22,9,7,5,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,526,34.0,34.0,45.840625218,2,12,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,528,34.0,34.0,40.8887494313,1,12,schedule_conflict,vnf,1,34.0,22,9,7,5,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,524,34.0,34.0,47.5302404936,2,12,schedule_conflict,vnf,1,34.0,22,11,6,4,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 5, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,534,34.0,34.0,51.9145279507,3,12,schedule_conflict,vnf,1,34.0,22,9,7,5,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,531,34.0,34.0,40.9606086517,1,12,schedule_conflict,vnf,1,34.0,22,7,4,4,0,0,"{""cpu"": 15, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,527,34.0,34.0,52.459757691,3,12,schedule_conflict,vnf,1,34.0,22,11,8,2,0,0,"{""cpu"": 11, ""hdd"": 6, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,530,34.0,34.0,39.3556049663,1,12,deadline,vnf,1,34.0,22,11,6,4,0,0,"{""cpu"": 11, ""deadline"": 2, ""hdd"": 2, ""ram"": 5, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,523,34.0,34.0,48.1800190175,2,12,schedule_conflict,vnf,1,34.0,22,11,6,4,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 5, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,525,34.0,34.0,41.782217154099996,1,12,schedule_conflict,vnf,1,34.0,22,8,6,4,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,533,34.0,34.0,37.9879900476,1,12,deadline,vnf,1,34.0,22,8,4,3,0,0,"{""cpu"": 14, ""deadline"": 3, ""hdd"": 1, ""ram"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,529,34.0,34.0,55.830828744,4,12,schedule_conflict,vnf,1,34.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,539,35.0,35.0,46.2876657595,2,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,541,35.0,35.0,41.5142620291,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,536,35.0,35.0,39.9881625676,1,9,deadline,destination,1,35.0,22,7,7,6,1,0,"{""cpu"": 15, ""deadline"": 6, ""hdd"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,540,35.0,35.0,41.9761783912,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,543,35.0,35.0,39.9249599324,1,9,schedule_conflict,vnf,1,35.0,22,9,5,5,0,0,"{""cpu"": 13, ""deadline"": 2, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,535,35.0,35.0,48.9760652698,3,9,bandwidth,vnf,1,35.0,22,6,6,5,0,0,"{""bandwidth"": 3, ""cpu"": 16, ""hdd"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,538,35.0,35.0,41.771721191,1,9,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,542,35.0,35.0,40.8094782474,1,9,schedule_conflict,vnf,1,35.0,22,6,5,4,0,0,"{""cpu"": 16, ""deadline"": 1, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,537,35.0,35.0,41.6507967432,1,9,schedule_conflict,vnf,1,35.0,22,12,7,4,0,0,"{""cpu"": 10, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,560,36.0,36.0,46.9794629893,2,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,556,36.0,36.0,48.0034528131,2,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,557,36.0,36.0,81.3834715751,8,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,554,36.0,36.0,49.1000410941,2,18,schedule_conflict,vnf,1,36.0,22,6,4,4,0,0,"{""cpu"": 16, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,545,36.0,36.0,41.091886897500004,1,18,schedule_conflict,vnf,1,36.0,22,14,7,3,0,0,"{""cpu"": 8, ""deadline"": 1, ""hdd"": 4, ""ram"": 7, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,552,36.0,36.0,44.235132398,1,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,550,36.0,36.0,41.3499580867,1,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,546,36.0,36.0,46.3083447573,2,18,schedule_conflict,vnf,1,36.0,22,12,6,3,0,0,"{""cpu"": 10, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,548,36.0,36.0,42.1807962206,1,18,schedule_conflict,vnf,1,36.0,22,6,4,4,0,0,"{""cpu"": 16, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,559,36.0,36.0,42.3407031628,1,18,schedule_conflict,vnf,1,36.0,22,6,3,3,0,0,"{""cpu"": 16, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,561,36.0,36.0,42.2997218204,1,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,558,36.0,36.0,43.2196758335,1,18,schedule_conflict,vnf,1,36.0,22,11,6,3,0,0,"{""cpu"": 11, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,553,36.0,36.0,41.2930002442,1,18,schedule_conflict,vnf,1,36.0,22,8,3,3,0,0,"{""cpu"": 14, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,549,36.0,36.0,42.776098644,1,18,schedule_conflict,vnf,1,36.0,22,8,4,3,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,551,36.0,36.0,41.070772536999996,1,18,schedule_conflict,vnf,1,36.0,22,11,9,5,0,0,"{""cpu"": 11, ""deadline"": 2, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,547,36.0,36.0,40.703663221,1,18,schedule_conflict,vnf,1,36.0,22,8,3,3,0,0,"{""cpu"": 14, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,544,36.0,36.0,41.030825739,1,18,deadline,vnf,1,36.0,22,5,3,2,0,0,"{""cpu"": 17, ""deadline"": 1, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,555,36.0,36.0,41.2268112636,1,18,deadline,vnf,1,36.0,22,11,4,2,0,0,"{""cpu"": 11, ""deadline"": 1, ""hdd"": 2, ""ram"": 7, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,567,37.0,37.0,50.3903115732,2,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,563,37.0,37.0,69.63373774179999,6,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,570,37.0,37.0,44.7549164242,1,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,566,37.0,37.0,54.9580356922,3,11,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,571,37.0,37.0,43.3743238076,1,11,schedule_conflict,vnf,1,37.0,22,5,3,3,0,0,"{""cpu"": 17, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,564,37.0,37.0,49.5116085711,2,11,schedule_conflict,vnf,1,37.0,22,4,2,2,0,0,"{""cpu"": 18, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,569,37.0,37.0,43.4018286619,1,11,schedule_conflict,vnf,1,37.0,22,9,7,3,0,0,"{""cpu"": 13, ""deadline"": 1, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,565,37.0,37.0,54.9980287987,3,11,schedule_conflict,vnf,1,37.0,22,4,2,2,0,0,"{""cpu"": 18, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,568,37.0,37.0,42.7677934218,1,11,schedule_conflict,vnf,1,37.0,22,9,7,3,0,0,"{""cpu"": 13, ""deadline"": 1, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,562,37.0,37.0,51.015186243900004,3,11,schedule_conflict,vnf,1,37.0,22,4,4,3,0,0,"{""cpu"": 18, ""hdd"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,572,37.0,37.0,65.07239697119999,6,11,schedule_conflict,vnf,1,37.0,22,4,4,3,0,0,"{""cpu"": 18, ""hdd"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,583,38.0,38.0,45.2166889875,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,579,38.0,38.0,43.400675467,1,14,deadline,destination,1,38.0,22,8,7,5,1,0,"{""cpu"": 14, ""deadline"": 2, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,580,38.0,38.0,55.4673733834,3,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,584,38.0,38.0,49.2895195465,2,14,bandwidth,vnf,1,38.0,22,11,8,3,0,0,"{""bandwidth"": 2, ""cpu"": 11, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,582,38.0,38.0,46.43592917,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,578,38.0,38.0,43.9750216937,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,577,38.0,38.0,44.7257473918,1,14,deadline,vnf,1,38.0,22,10,4,2,0,0,"{""cpu"": 12, ""deadline"": 1, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,581,38.0,38.0,54.0039144382,3,14,schedule_conflict,vnf,1,38.0,22,10,6,2,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,585,38.0,38.0,43.5853819229,1,14,deadline,vnf,1,38.0,22,5,3,2,0,0,"{""cpu"": 17, ""deadline"": 2, ""hdd"": 1, ""ram"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,573,38.0,38.0,45.1227781891,1,14,bandwidth,vnf,1,38.0,22,5,3,2,0,0,"{""bandwidth"": 1, ""cpu"": 17, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,586,38.0,38.0,44.9823325406,1,14,bandwidth,vnf,1,38.0,22,6,5,4,0,0,"{""bandwidth"": 2, ""cpu"": 16, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,576,38.0,38.0,45.330428007,1,14,bandwidth,vnf,1,38.0,22,6,5,4,0,0,"{""bandwidth"": 2, ""cpu"": 16, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,575,38.0,38.0,44.519781600900004,1,14,bandwidth,vnf,1,38.0,22,6,4,2,0,0,"{""bandwidth"": 1, ""cpu"": 16, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,574,38.0,38.0,70.3705355554,6,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,594,39.0,39.0,56.8997433747,3,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,592,39.0,39.0,51.5373233373,2,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,588,39.0,39.0,45.2134532026,1,10,schedule_conflict,vnf,1,39.0,22,11,8,3,0,0,"{""cpu"": 11, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,593,39.0,39.0,49.9775776294,1,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,595,39.0,39.0,53.8703044632,3,10,schedule_conflict,vnf,1,39.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,591,39.0,39.0,50.4449011218,2,10,schedule_conflict,vnf,1,39.0,22,7,7,3,0,0,"{""cpu"": 15, ""hdd"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,590,39.0,39.0,46.0521185647,1,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,587,39.0,39.0,43.9955407735,1,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,596,39.0,39.0,80.04054958750001,8,10,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,589,39.0,39.0,46.660644866,1,10,schedule_conflict,vnf,1,39.0,22,9,5,2,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,607,40.0,40.0,48.803056056100004,1,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,603,40.0,40.0,47.6099573151,1,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,606,40.0,40.0,51.685208814999996,2,16,schedule_conflict,vnf,1,40.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,599,40.0,40.0,49.9152133819,2,16,schedule_conflict,vnf,1,40.0,22,11,8,5,0,0,"{""cpu"": 11, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,605,40.0,40.0,47.2975253384,1,16,schedule_conflict,vnf,1,40.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,611,40.0,40.0,47.187810437,1,16,schedule_conflict,vnf,1,40.0,22,9,5,4,0,0,"{""cpu"": 13, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,608,40.0,40.0,46.2441114381,1,16,schedule_conflict,vnf,1,40.0,22,11,8,5,0,0,"{""cpu"": 11, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,598,40.0,40.0,46.7895362481,1,16,schedule_conflict,vnf,1,40.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,601,40.0,40.0,48.028001524000004,1,16,schedule_conflict,vnf,1,40.0,22,9,5,4,0,0,"{""cpu"": 13, ""hdd"": 1, ""ram"": 4, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,597,40.0,40.0,64.82308609,5,16,schedule_conflict,vnf,1,40.0,22,9,8,6,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 6}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,602,40.0,40.0,46.7380142962,1,16,schedule_conflict,vnf,1,40.0,22,6,4,3,0,0,"{""cpu"": 16, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,612,40.0,40.0,63.8884688475,4,16,schedule_conflict,vnf,1,40.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,609,40.0,40.0,46.6379217065,1,16,schedule_conflict,vnf,1,40.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,600,40.0,40.0,64.9496773738,5,16,schedule_conflict,vnf,1,40.0,22,8,8,5,0,0,"{""cpu"": 14, ""hdd"": 3, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,604,40.0,40.0,65.0098055948,5,16,schedule_conflict,vnf,1,40.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,610,40.0,40.0,45.6348577241,1,16,schedule_conflict,vnf,1,40.0,22,9,8,5,0,0,"{""cpu"": 13, ""deadline"": 1, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,613,41.0,41.0,47.1175247743,1,21,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,614,41.0,41.0,47.734379897,1,21,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,616,41.0,41.0,58.2591599255,3,21,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,624,41.0,41.0,75.5617447491,6,21,schedule_conflict,vnf,1,41.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,633,41.0,41.0,47.4596296318,1,21,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,620,41.0,41.0,47.1104135901,1,21,schedule_conflict,vnf,1,41.0,22,7,7,5,0,0,"{""cpu"": 15, ""hdd"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,630,41.0,41.0,58.132881884599996,3,21,schedule_conflict,vnf,1,41.0,22,9,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,622,41.0,41.0,48.5965101234,1,21,schedule_conflict,vnf,1,41.0,22,7,7,5,0,0,"{""cpu"": 15, ""hdd"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,631,41.0,41.0,48.498161186,1,21,schedule_conflict,vnf,1,41.0,22,9,7,5,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,626,41.0,41.0,59.3742157485,3,21,schedule_conflict,vnf,1,41.0,22,8,5,4,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,632,41.0,41.0,47.0049729983,1,21,schedule_conflict,vnf,1,41.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,629,41.0,41.0,55.8331473079,3,21,schedule_conflict,vnf,1,41.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,628,41.0,41.0,47.0220630325,1,21,schedule_conflict,vnf,1,41.0,22,8,5,4,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,618,41.0,41.0,50.5809057006,2,21,schedule_conflict,vnf,1,41.0,22,7,7,5,0,0,"{""cpu"": 15, ""hdd"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,623,41.0,41.0,46.5446573637,1,21,schedule_conflict,vnf,1,41.0,22,8,7,5,0,0,"{""cpu"": 14, ""deadline"": 1, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,625,41.0,41.0,71.7384665896,6,21,schedule_conflict,vnf,1,41.0,22,8,5,4,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,615,41.0,41.0,47.9856470735,1,21,schedule_conflict,vnf,1,41.0,22,7,5,4,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,627,41.0,41.0,66.97210354570001,5,21,schedule_conflict,vnf,1,41.0,22,8,5,4,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,621,41.0,41.0,46.7441801724,1,21,schedule_conflict,vnf,1,41.0,22,8,5,4,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,617,41.0,41.0,50.694203597,2,21,schedule_conflict,vnf,1,41.0,22,9,7,4,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,619,41.0,41.0,53.2742460148,2,21,schedule_conflict,vnf,1,41.0,22,8,7,5,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,652,42.0,42.0,47.5064542194,1,19,schedule_conflict,vnf,1,42.0,22,10,8,5,0,0,"{""cpu"": 12, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,644,42.0,42.0,49.8658893518,1,19,schedule_conflict,vnf,1,42.0,22,8,7,5,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,634,42.0,42.0,50.1800971571,1,19,schedule_conflict,vnf,1,42.0,22,8,5,4,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,651,42.0,42.0,48.742092001,1,19,schedule_conflict,vnf,1,42.0,22,10,8,4,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,637,42.0,42.0,49.3910464643,1,19,schedule_conflict,vnf,1,42.0,22,10,8,4,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,639,42.0,42.0,47.1624419496,1,19,deadline,vnf,1,42.0,22,9,8,5,0,0,"{""cpu"": 13, ""deadline"": 3, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,645,42.0,42.0,47.974100618899996,1,19,schedule_conflict,vnf,1,42.0,22,8,5,4,0,0,"{""cpu"": 14, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,649,42.0,42.0,46.9751147673,1,19,schedule_conflict,vnf,1,42.0,22,8,5,4,0,0,"{""cpu"": 14, ""deadline"": 1, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,636,42.0,42.0,80.217694465,7,19,schedule_conflict,vnf,1,42.0,22,10,8,4,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,635,42.0,42.0,56.7066807454,3,19,schedule_conflict,vnf,1,42.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,643,42.0,42.0,48.6339792512,1,19,schedule_conflict,vnf,1,42.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,642,42.0,42.0,49.6753609495,1,19,schedule_conflict,vnf,1,42.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,640,42.0,42.0,53.2961335385,1,19,bandwidth,vnf,1,42.0,22,9,8,5,0,0,"{""bandwidth"": 5, ""cpu"": 13, ""hdd"": 3, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,646,42.0,42.0,47.5185316527,1,19,schedule_conflict,vnf,1,42.0,22,8,7,5,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,641,42.0,42.0,59.9481319278,4,19,schedule_conflict,vnf,1,42.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,638,42.0,42.0,46.1243748141,1,19,deadline,vnf,1,42.0,22,8,5,4,0,0,"{""cpu"": 14, ""deadline"": 2, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,647,42.0,42.0,57.6589149655,3,19,schedule_conflict,vnf,1,42.0,22,8,7,5,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,648,42.0,42.0,46.5091954999,1,19,deadline,vnf,1,42.0,22,9,8,5,0,0,"{""cpu"": 13, ""deadline"": 3, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,650,42.0,42.0,53.613877377899996,2,19,schedule_conflict,vnf,1,42.0,22,9,8,5,0,0,"{""cpu"": 13, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,655,43.0,43.0,51.8296413507,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,666,43.0,43.0,49.9264802331,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,664,43.0,43.0,55.064962908,2,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,661,43.0,43.0,48.4317369027,1,14,deadline,destination,1,43.0,22,11,8,4,2,0,"{""cpu"": 11, ""deadline"": 3, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,653,43.0,43.0,50.5672061635,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,656,43.0,43.0,48.9114031234,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,654,43.0,43.0,53.114778041,2,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,663,43.0,43.0,49.6298079581,1,14,deadline,destination,1,43.0,22,6,4,3,1,0,"{""cpu"": 16, ""deadline"": 1, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,660,43.0,43.0,49.3652124857,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,665,43.0,43.0,59.7019142739,3,14,schedule_conflict,vnf,1,43.0,22,6,5,2,0,0,"{""cpu"": 16, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,658,43.0,43.0,48.2923037991,1,14,deadline,vnf,1,43.0,22,6,5,2,0,0,"{""cpu"": 16, ""deadline"": 1, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,657,43.0,43.0,88.08586670540001,8,14,schedule_conflict,vnf,1,43.0,22,8,5,2,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,659,43.0,43.0,48.3189183552,1,14,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,662,43.0,43.0,48.1590168119,1,14,deadline,vnf,1,43.0,22,5,4,2,0,0,"{""cpu"": 17, ""deadline"": 2, ""hdd"": 2, ""ram"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,672,44.0,44.0,60.3309946556,2,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,667,44.0,44.0,51.0330675632,1,13,schedule_conflict,vnf,1,44.0,22,6,3,1,0,0,"{""cpu"": 16, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,674,44.0,44.0,52.5049580085,1,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,675,44.0,44.0,50.3669607299,1,13,schedule_conflict,vnf,1,44.0,22,5,3,1,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,669,44.0,44.0,56.7389614477,2,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,676,44.0,44.0,81.9702025891,7,13,schedule_conflict,vnf,1,44.0,22,5,3,1,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,668,44.0,44.0,57.9488883884,2,13,schedule_conflict,vnf,1,44.0,22,5,4,1,0,0,"{""cpu"": 17, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,677,44.0,44.0,63.4444452487,3,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,673,44.0,44.0,53.1895067057,2,13,schedule_conflict,vnf,1,44.0,22,4,3,1,0,0,"{""cpu"": 18, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,678,44.0,44.0,56.7216638458,2,13,schedule_conflict,vnf,1,44.0,22,5,3,1,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,670,44.0,44.0,55.928500402,2,13,schedule_conflict,vnf,1,44.0,22,5,3,1,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,671,44.0,44.0,54.0353888462,2,13,schedule_conflict,vnf,1,44.0,22,5,3,1,0,0,"{""cpu"": 17, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,679,44.0,44.0,59.3922918568,3,13,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,687,45.0,45.0,64.2620053412,3,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,697,45.0,45.0,60.4096840177,2,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,692,45.0,45.0,53.8513288559,1,18,schedule_conflict,vnf,1,45.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,682,45.0,45.0,53.781017401599996,2,18,schedule_conflict,vnf,1,45.0,22,11,5,3,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,690,45.0,45.0,51.3280163592,1,18,schedule_conflict,vnf,1,45.0,22,8,6,4,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,694,45.0,45.0,52.2454205962,1,18,schedule_conflict,vnf,1,45.0,22,8,6,4,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,684,45.0,45.0,53.0979588393,2,18,deadline,vnf,2,50.70846406956325,22,16,16,15,0,0,"{""cpu"": 6, ""deadline"": 15, ""hdd"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,691,45.0,45.0,67.4469529567,4,18,schedule_conflict,vnf,1,45.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,688,45.0,45.0,51.519790672,1,18,schedule_conflict,vnf,1,45.0,22,8,7,4,0,0,"{""cpu"": 14, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,681,45.0,45.0,52.9163691477,1,18,schedule_conflict,vnf,1,45.0,22,11,5,3,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,686,45.0,45.0,55.3712925812,2,18,schedule_conflict,vnf,1,45.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,680,45.0,45.0,52.107908767699996,1,18,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,693,45.0,45.0,50.6757374602,1,18,schedule_conflict,vnf,1,45.0,22,11,5,3,0,0,"{""cpu"": 11, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,685,45.0,45.0,56.9675802723,2,18,schedule_conflict,vnf,1,45.0,22,7,6,4,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,695,45.0,45.0,48.9558382158,1,18,deadline,vnf,1,45.0,22,7,4,3,0,0,"{""cpu"": 15, ""deadline"": 2, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,696,45.0,45.0,50.7626872065,1,18,schedule_conflict,vnf,1,45.0,22,8,6,4,0,0,"{""cpu"": 14, ""deadline"": 1, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,683,45.0,45.0,49.7554042671,1,18,deadline,vnf,1,45.0,22,13,8,5,0,0,"{""cpu"": 9, ""deadline"": 3, ""hdd"": 3, ""ram"": 5, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,689,45.0,45.0,49.1617163452,1,18,schedule_conflict,vnf,1,45.0,22,8,7,5,0,0,"{""cpu"": 14, ""deadline"": 2, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,716,46.0,46.0,57.653290124899996,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,714,46.0,46.0,60.3218619432,2,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,710,46.0,46.0,54.3218198461,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,704,46.0,46.0,52.4763489848,1,19,schedule_conflict,vnf,1,46.0,22,13,7,2,0,0,"{""cpu"": 9, ""hdd"": 5, ""ram"": 6, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,700,46.0,46.0,50.843825626,1,19,deadline,vnf,1,46.0,22,7,4,2,0,0,"{""cpu"": 15, ""deadline"": 1, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,709,46.0,46.0,52.4480808064,1,19,deadline,destination,1,46.0,22,9,8,4,1,0,"{""cpu"": 13, ""deadline"": 1, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,713,46.0,46.0,53.4121074137,1,19,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,711,46.0,46.0,57.1177916318,2,19,schedule_conflict,vnf,1,46.0,22,12,7,3,0,0,"{""cpu"": 10, ""hdd"": 4, ""ram"": 5, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,712,46.0,46.0,63.9093178356,3,19,schedule_conflict,vnf,1,46.0,22,8,7,3,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,708,46.0,46.0,51.4999927992,1,19,schedule_conflict,vnf,1,46.0,22,12,7,2,0,0,"{""cpu"": 10, ""hdd"": 5, ""ram"": 5, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,702,46.0,46.0,55.6755013763,1,19,schedule_conflict,vnf,1,46.0,22,10,4,2,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,705,46.0,46.0,54.0494408843,1,19,schedule_conflict,vnf,1,46.0,22,12,7,2,0,0,"{""cpu"": 10, ""hdd"": 5, ""ram"": 5, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,707,46.0,46.0,53.4488385608,1,19,schedule_conflict,vnf,1,46.0,22,8,7,3,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,715,46.0,46.0,52.4127662927,1,19,schedule_conflict,vnf,1,46.0,22,7,4,2,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,703,46.0,46.0,58.226491230600004,2,19,schedule_conflict,vnf,1,46.0,22,10,4,2,0,0,"{""cpu"": 12, ""hdd"": 2, ""ram"": 6, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,698,46.0,46.0,53.6843515784,1,19,schedule_conflict,vnf,1,46.0,22,7,6,3,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,701,46.0,46.0,61.530540013999996,3,19,schedule_conflict,vnf,1,46.0,22,8,7,3,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,706,46.0,46.0,53.4115191104,1,19,schedule_conflict,vnf,1,46.0,22,12,7,2,0,0,"{""cpu"": 10, ""hdd"": 5, ""ram"": 5, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,699,46.0,46.0,51.190018665400004,1,19,schedule_conflict,vnf,1,46.0,22,12,7,2,0,0,"{""cpu"": 10, ""hdd"": 5, ""ram"": 5, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,729,47.0,47.0,61.4028165808,2,15,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,726,47.0,47.0,57.0176581571,2,15,schedule_conflict,vnf,1,47.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,717,47.0,47.0,55.1473358673,1,15,schedule_conflict,destination,1,47.0,22,9,7,5,1,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,728,47.0,47.0,51.7555766539,1,15,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,724,47.0,47.0,61.9154466649,3,15,schedule_conflict,vnf,1,47.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,727,47.0,47.0,77.6803667243,6,15,schedule_conflict,vnf,1,47.0,22,8,8,5,0,0,"{""cpu"": 14, ""hdd"": 3, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,721,47.0,47.0,57.378565724699996,2,15,schedule_conflict,vnf,1,47.0,22,8,8,5,0,0,"{""cpu"": 14, ""hdd"": 3, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,725,47.0,47.0,53.6145706968,1,15,schedule_conflict,vnf,1,47.0,22,7,7,4,0,0,"{""cpu"": 15, ""hdd"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,731,47.0,47.0,63.1467757738,3,15,schedule_conflict,vnf,1,47.0,22,12,8,5,0,0,"{""cpu"": 10, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,718,47.0,47.0,53.8582223432,1,15,schedule_conflict,vnf,1,47.0,22,12,8,2,0,0,"{""cpu"": 10, ""hdd"": 6, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,719,47.0,47.0,66.0606876498,4,15,schedule_conflict,vnf,1,47.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,723,47.0,47.0,56.8934881814,2,15,schedule_conflict,vnf,1,47.0,22,12,8,5,0,0,"{""cpu"": 10, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,720,47.0,47.0,53.0926412262,1,15,schedule_conflict,vnf,1,47.0,22,7,4,3,0,0,"{""cpu"": 15, ""hdd"": 1, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,722,47.0,47.0,54.2114333335,1,15,schedule_conflict,vnf,1,47.0,22,8,8,5,0,0,"{""cpu"": 14, ""hdd"": 3, ""schedule_conflict"": 5}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,730,47.0,47.0,52.1536724874,1,15,schedule_conflict,vnf,1,47.0,22,12,8,5,0,0,"{""cpu"": 10, ""deadline"": 2, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,732,48.0,48.0,63.7811503087,2,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,736,48.0,48.0,53.4634262021,1,16,schedule_conflict,destination,1,48.0,22,12,4,3,1,0,"{""cpu"": 10, ""hdd"": 1, ""ram"": 8, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,744,48.0,48.0,58.1392064444,2,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,737,48.0,48.0,58.9290820457,2,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,739,48.0,48.0,53.4154420068,1,16,deadline,destination,1,48.0,22,11,4,3,1,0,"{""cpu"": 11, ""deadline"": 1, ""hdd"": 1, ""ram"": 7, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,741,48.0,48.0,58.4400590745,2,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,734,48.0,48.0,55.9968893727,1,16,schedule_conflict,vnf,1,48.0,22,7,7,4,0,0,"{""cpu"": 15, ""hdd"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,743,48.0,48.0,56.1121700267,1,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,746,48.0,48.0,54.3326780399,1,16,bandwidth,destination,1,48.0,22,7,7,4,1,0,"{""bandwidth"": 1, ""cpu"": 15, ""hdd"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,733,48.0,48.0,74.0778790633,5,16,schedule_conflict,vnf,1,48.0,22,10,7,2,0,0,"{""cpu"": 12, ""hdd"": 5, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,738,48.0,48.0,58.3643112105,2,16,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,740,48.0,48.0,53.4680170185,1,16,deadline,vnf,1,48.0,22,6,6,3,0,0,"{""cpu"": 16, ""deadline"": 2, ""hdd"": 3, ""schedule_conflict"": 1}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,735,48.0,48.0,59.273294091400004,2,16,schedule_conflict,vnf,1,48.0,22,9,6,2,0,0,"{""cpu"": 13, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,745,48.0,48.0,53.4021232134,1,16,schedule_conflict,vnf,1,48.0,22,6,6,3,0,0,"{""cpu"": 16, ""hdd"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,747,48.0,48.0,54.8753810577,1,16,schedule_conflict,vnf,1,48.0,22,6,6,3,0,0,"{""cpu"": 16, ""hdd"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,742,48.0,48.0,53.1822613673,1,16,deadline,vnf,1,48.0,22,6,6,3,0,0,"{""cpu"": 16, ""deadline"": 3, ""hdd"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,752,49.0,49.0,55.6050765531,1,17,schedule_conflict,vnf,1,49.0,22,11,7,3,0,0,"{""cpu"": 11, ""hdd"": 4, ""ram"": 4, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,755,49.0,49.0,58.2973034588,1,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,760,49.0,49.0,58.8595089553,1,17,schedule_conflict,vnf,1,49.0,22,10,7,3,0,0,"{""cpu"": 12, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,754,49.0,49.0,66.0802175663,3,17,schedule_conflict,vnf,1,49.0,22,7,5,2,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,750,49.0,49.0,60.379701976999996,2,17,schedule_conflict,vnf,1,49.0,22,8,7,3,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,756,49.0,49.0,68.0831156567,3,17,schedule_conflict,vnf,1,49.0,22,8,4,2,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,749,49.0,49.0,60.734097864,2,17,schedule_conflict,vnf,1,49.0,22,8,4,2,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,762,49.0,49.0,56.4802616472,1,17,schedule_conflict,vnf,1,49.0,22,7,5,2,0,0,"{""cpu"": 15, ""hdd"": 3, ""ram"": 2, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,763,49.0,49.0,53.6090436426,1,17,deadline,vnf,1,49.0,22,10,4,2,0,0,"{""cpu"": 12, ""deadline"": 2, ""hdd"": 2, ""ram"": 6}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,753,49.0,49.0,87.1001970896,7,17,schedule_conflict,vnf,1,49.0,22,8,7,3,0,0,"{""cpu"": 14, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,759,49.0,49.0,65.6191744419,3,17,accepted,commit,,,,,,,,,{}
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,748,49.0,49.0,55.3725952698,1,17,schedule_conflict,vnf,1,49.0,22,7,6,4,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 1, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,751,49.0,49.0,54.3321533051,1,17,schedule_conflict,vnf,1,49.0,22,7,7,3,0,0,"{""cpu"": 15, ""deadline"": 1, ""hdd"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,758,49.0,49.0,58.9347414298,2,17,schedule_conflict,vnf,1,49.0,22,7,4,2,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,761,49.0,49.0,80.9182930195,5,17,schedule_conflict,vnf,1,49.0,22,10,7,4,0,0,"{""cpu"": 12, ""hdd"": 3, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,764,49.0,49.0,55.4972094929,1,17,schedule_conflict,vnf,1,49.0,22,6,6,2,0,0,"{""cpu"": 16, ""hdd"": 4, ""schedule_conflict"": 2}"
+HRL-VGAE,validation,25,,2,data\conus_high_load\val\episode_0001.json,757,49.0,49.0,58.0132538636,1,17,schedule_conflict,vnf,1,49.0,22,7,4,2,0,0,"{""cpu"": 15, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 2}"

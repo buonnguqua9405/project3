@@ -1,0 +1,23 @@
+{
+  "model": "Cogent",
+  "scenario": "cogent_urban_hard",
+  "topology": "cogent",
+  "requests": 2491,
+  "accepted": 460,
+  "rejected": 2031,
+  "ar": 0.1846647932557206,
+  "cost": 2017338.6617893877,
+  "avg_cost": 4385.51882997693,
+  "servers": 31,
+  "avg_length": 1,
+  "single_vnf": 2491,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "67118abc825d147c0ff23f26cacf416cb45b3faa876731ef0675ea42fc56b02d",
+  "reasons": {
+    "bandwidth": 359,
+    "schedule_conflict": 378,
+    "deadline": 88,
+    "cpu": 1206
+  }
+}

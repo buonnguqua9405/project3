@@ -1,0 +1,23 @@
+{
+  "model": "CONUS",
+  "scenario": "episode_0007",
+  "topology": "episode",
+  "requests": 2492,
+  "accepted": 239,
+  "rejected": 2253,
+  "ar": 0.09590690208667736,
+  "cost": 1407558.8718999384,
+  "avg_cost": 5889.367664853299,
+  "servers": 22,
+  "avg_length": 1.8824237560192616,
+  "single_vnf": 1527,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "e36729b2902f27a39da073706bfadf96ee50eefb97146da1ae18cb0bf772e2a7",
+  "reasons": {
+    "deadline": 187,
+    "schedule_conflict": 1975,
+    "bandwidth": 29,
+    "cpu": 62
+  }
+}

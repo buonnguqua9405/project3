@@ -1,0 +1,23 @@
+{
+  "model": "CONUS",
+  "scenario": "conus_uniform_hard",
+  "topology": "conus",
+  "requests": 2488,
+  "accepted": 413,
+  "rejected": 2075,
+  "ar": 0.1659967845659164,
+  "cost": 1362281.489013603,
+  "avg_cost": 3298.5023947060604,
+  "servers": 22,
+  "avg_length": 1,
+  "single_vnf": 2488,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "6b6e77bdef99ee87252c0bf57b1b5201cc430bbca52dc983bb2e12a224b0fc18",
+  "reasons": {
+    "deadline": 43,
+    "schedule_conflict": 48,
+    "bandwidth": 52,
+    "cpu": 1932
+  }
+}

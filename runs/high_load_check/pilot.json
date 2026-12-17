@@ -1,0 +1,118 @@
+{
+  "source": "runs/experiment_09/best.pt",
+  "epoch": 25,
+  "seed": 42,
+  "results": [
+    {
+      "rate": 5,
+      "path": "data/conus_high_load/train/episode_0000.json",
+      "policy": "DefaultBaseline",
+      "requests": 254,
+      "accepted": 182,
+      "ar": 0.7165354330708661,
+      "reasons": {
+        "deadline": 18,
+        "schedule_conflict": 47,
+        "bandwidth": 7
+      }
+    },
+    {
+      "rate": 5,
+      "path": "data/conus_high_load/train/episode_0000.json",
+      "policy": "HRL-VGAE",
+      "requests": 254,
+      "accepted": 181,
+      "ar": 0.7125984251968503,
+      "reasons": {
+        "deadline": 26,
+        "schedule_conflict": 44,
+        "bandwidth": 3
+      }
+    },
+    {
+      "rate": 15,
+      "path": "data/conus_high_load/train/episode_0001.json",
+      "policy": "DefaultBaseline",
+      "requests": 715,
+      "accepted": 316,
+      "ar": 0.44195804195804195,
+      "reasons": {
+        "deadline": 49,
+        "cpu": 77,
+        "schedule_conflict": 263,
+        "bandwidth": 10
+      }
+    },
+    {
+      "rate": 15,
+      "path": "data/conus_high_load/train/episode_0001.json",
+      "policy": "HRL-VGAE",
+      "requests": 715,
+      "accepted": 254,
+      "ar": 0.35524475524475524,
+      "reasons": {
+        "deadline": 54,
+        "cpu": 21,
+        "schedule_conflict": 384,
+        "bandwidth": 2
+      }
+    },
+    {
+      "rate": 30,
+      "path": "data/conus_high_load/train/episode_0002.json",
+      "policy": "DefaultBaseline",
+      "requests": 1510,
+      "accepted": 394,
+      "ar": 0.2609271523178808,
+      "reasons": {
+        "cpu": 584,
+        "schedule_conflict": 434,
+        "deadline": 92,
+        "bandwidth": 6
+      }
+    },
+    {
+      "rate": 30,
+      "path": "data/conus_high_load/train/episode_0002.json",
+      "policy": "HRL-VGAE",
+      "requests": 1510,
+      "accepted": 227,
+      "ar": 0.15033112582781458,
+      "reasons": {
+        "deadline": 97,
+        "schedule_conflict": 1148,
+        "cpu": 30,
+        "bandwidth": 8
+      }
+    },
+    {
+      "rate": 50,
+      "path": "data/conus_high_load/train/episode_0003.json",
+      "policy": "DefaultBaseline",
+      "requests": 2457,
+      "accepted": 426,
+      "ar": 0.17338217338217338,
+      "reasons": {
+        "schedule_conflict": 514,
+        "cpu": 1366,
+        "ram": 1,
+        "deadline": 136,
+        "bandwidth": 14
+      }
+    },
+    {
+      "rate": 50,
+      "path": "data/conus_high_load/train/episode_0003.json",
+      "policy": "HRL-VGAE",
+      "requests": 2457,
+      "accepted": 237,
+      "ar": 0.09645909645909646,
+      "reasons": {
+        "cpu": 243,
+        "schedule_conflict": 1841,
+        "deadline": 132,
+        "bandwidth": 4
+      }
+    }
+  ]
+}

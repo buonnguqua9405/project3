@@ -1,0 +1,62 @@
+[
+  {
+    "w_accept": 0.5777218275718408,
+    "w_cost": 0.42227817242815924,
+    "acc_ratio": 0.7719298245614035,
+    "deploy_cost": 679618.9314398621,
+    "avg_cost_per_accepted": 15445.884805451411,
+    "accepted": 44,
+    "rejected": 13,
+    "path": "data/experiment_06/val\\episode_0000.json",
+    "ablation": "HRL-VGAE",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.5777218275718408,
+    "w_cost": 0.42227817242815924,
+    "acc_ratio": 0.875,
+    "deploy_cost": 853146.1313407084,
+    "avg_cost_per_accepted": 15234.752345369792,
+    "accepted": 56,
+    "rejected": 8,
+    "path": "data/experiment_06/val\\episode_0001.json",
+    "ablation": "HRL-VGAE",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.5777218275718408,
+    "w_cost": 0.42227817242815924,
+    "acc_ratio": 0.7974683544303798,
+    "deploy_cost": 1030575.7421354618,
+    "avg_cost_per_accepted": 16358.345113261297,
+    "accepted": 63,
+    "rejected": 16,
+    "path": "data/experiment_06/val\\episode_0002.json",
+    "ablation": "HRL-VGAE",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.5777218275718408,
+    "w_cost": 0.42227817242815924,
+    "acc_ratio": 0.7974683544303798,
+    "deploy_cost": 925199.0024605402,
+    "avg_cost_per_accepted": 14685.698451754606,
+    "accepted": 63,
+    "rejected": 16,
+    "path": "data/experiment_06/val\\episode_0003.json",
+    "ablation": "HRL-VGAE",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.5777218275718408,
+    "w_cost": 0.42227817242815924,
+    "acc_ratio": 0.9491525423728814,
+    "deploy_cost": 886722.8252022194,
+    "avg_cost_per_accepted": 15834.336164325347,
+    "accepted": 56,
+    "rejected": 3,
+    "path": "data/experiment_06/val\\episode_0004.json",
+    "ablation": "HRL-VGAE",
+    "seed": 42
+  }
+]

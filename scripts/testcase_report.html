@@ -1,0 +1,39 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HRL-VGAE | 36 kịch bản mạng</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.5 system-ui,sans-serif;color:#1b3045;background:#f5f7fa;margin:auto;padding:4vw;max-width:1240px}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-1px;margin:10px 0}small{font-size:13px;letter-spacing:.08em;font-weight:700;color:#246559}p{color:#445974}nav{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:24px 0}label{font-size:13px;color:#465b70;display:block}select,button{display:block;font:inherit;color:#1b3045;padding:9px 12px;border:1px solid #b5c4d1;border-radius:6px;background:white}button{cursor:pointer}section{overflow:auto;background:white;border:1px solid #d5dfe8;border-radius:10px;margin:14px 0 26px}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{text-align:right;border-bottom:1px solid #e6ecf0;padding:10px 13px;font-variant-numeric:tabular-nums}th{font-size:13px;color:#425873;background:#edf2f6}td:first-child,th:first-child{text-align:left}td:first-child{font-weight:550}tbody tr:hover{background:#f5f7fa}td.win{background:#d8f3e7;color:#0b5e47;font-weight:650}h2{font-size:19px;margin:20px 0 0}a{color:#126585}
+</style>
+<small>HRL-VGAE &nbsp; / &nbsp; ĐÁNH GIÁ TRÊN DATA/TESTCASE</small>
+<h1>Khả năng tiếp nhận chuỗi dịch vụ</h1>
+<p>Cogent dùng epoch 40. Fine-tune dùng epoch 8 sau khi chuyển sang CONUS. CONUS dùng epoch 25 train từ đầu. Baseline ưu tiên deadline gần nhất và máy chủ còn nhiều CPU nhất.</p>
+<nav>
+<label>Mạng<select id="network"><option value="">Tất cả</option><option>Cogent</option><option>CONUS</option><option>NSF</option></select></label>
+<label>Phân bố<select id="pattern"><option value="">Tất cả</option><option>centers</option><option>rural</option><option>uniform</option><option>urban</option></select></label>
+<label>Mức độ<select id="level"><option value="">Tất cả</option><option>easy</option><option>normal</option><option>hard</option></select></label>
+<label>So sánh theo<select id="metric"><option value="ar">Tỷ lệ chấp nhận (AR)</option><option value="accepted">Số SFC được nhận</option><option value="avg_cost">Chi phí / SFC nhận</option><option value="deadline">Từ chối do deadline</option><option value="cpu">Từ chối do CPU</option><option value="bandwidth">Thiếu băng thông</option><option value="schedule_conflict">Xung đột lịch</option></select></label>
+<button id="reset">Đặt lại</button></nav>
+<label><input type="checkbox" id="exclude"> Bỏ conus_rural_easy khỏi phép tính (300 request, thời gian đến khác biệt)</label>
+<h2 id="caption"></h2>
+<section><table><thead><tr><th>Chính sách</th><th>Nhận</th><th>AR trung bình</th><th>AR gộp</th><th>Chi phí / SFC nhận</th></tr></thead><tbody id="global"></tbody></table></section>
+<h2 id="measure"></h2>
+<p>Ô xanh đánh dấu tỷ lệ hoặc số SFC nhận cao nhất, hoặc chi phí hay số từ chối thấp nhất. Chọn tên file để xem log từng request của model Cogent.</p>
+<section><table><thead><tr><th>Kịch bản</th><th>SFC</th><th>Cogent</th><th>Fine-tune</th><th>CONUS</th><th>Baseline</th></tr></thead><tbody id="cases"></tbody></table></section>
+<p>AR trung bình cho mỗi kịch bản trọng số bằng nhau. AR gộp tính trên tất cả request đang hiển thị. Chi phí đơn vị tính trên các SFC được nhận. Mỗi chính sách có thể nhận các SFC khác nhau.</p>
+<script>
+const data=DATA_HERE, models=['Cogent','Finetune','CONUS','DefaultBaseline'];
+const el=id=>document.getElementById(id), num=x=>x.toLocaleString('vi-VN',{maximumFractionDigits:2}), pct=x=>num(x*100)+'%';
+const tab=arr=>'<tr>'+arr.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+function draw(){
+const filters=['network','pattern','level'].map(id=>el(id).value.toLowerCase()),key=el('metric').value;
+const cases=Object.keys(data).filter(n=>filters.every((f,i)=>!f||n.split('_')[i]===f)&&(!el('exclude').checked||n!=='conus_rural_easy'));
+const sum=(rows,k)=>rows.reduce((s,r)=>s+r[k],0), total=sum(cases.map(n=>data[n].Cogent),'requests');
+el('caption').textContent=cases.length+' kịch bản · '+num(total)+' SFC mỗi chính sách';
+el('measure').textContent=el('metric').selectedOptions[0].text;
+el('global').innerHTML=cases.length?models.map(m=>{const r=cases.map(n=>data[n][m]),a=sum(r,'accepted');return tab([m,num(a),pct(sum(r,'ar')/r.length),pct(a/total),a?num(sum(r,'cost')/a):'—'])}).join(''):'';
+el('cases').innerHTML=cases.map(n=>{
+const v=models.map(m=>{let r=data[n][m];return key in r?r[key]:(r.reasons[key]||0)}),best=(['ar','accepted'].includes(key)?Math.max:Math.min)(...v.filter(x=>x!==null));
+return '<tr><td><a href="Cogent/'+n+'_requests.csv">'+n+'</a></td><td>'+num(data[n].Cogent.requests)+'</td>'+v.map(x=>'<td class="'+(x===best?'win':'')+'">'+(x===null?'—':key==='ar'?pct(x):num(x))+'</td>').join('')+'</tr>'}).join('');
+}
+document.querySelectorAll('select,input').forEach(i=>i.onchange=draw);
+el('reset').onclick=()=>{document.querySelectorAll('select').forEach(i=>i.selectedIndex=0);el('exclude').checked=false;draw()};draw();
+</script></html>

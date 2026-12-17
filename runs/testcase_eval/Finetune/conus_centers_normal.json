@@ -1,0 +1,22 @@
+{
+  "model": "Finetune",
+  "scenario": "conus_centers_normal",
+  "topology": "conus",
+  "requests": 2483,
+  "accepted": 1497,
+  "rejected": 986,
+  "ar": 0.6028997180829642,
+  "cost": 735098.9065650867,
+  "avg_cost": 491.048033777613,
+  "servers": 7,
+  "avg_length": 1.991139750302054,
+  "single_vnf": 845,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "571befd5685746d5350961226a4b86f8aa8d9985b22b10ca7cd7cfc4e263e085",
+  "reasons": {
+    "deadline": 112,
+    "schedule_conflict": 641,
+    "bandwidth": 233
+  }
+}

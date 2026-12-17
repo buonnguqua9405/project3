@@ -1,0 +1,284 @@
+{
+  "topology": "data/train/episode_0000.json",
+  "scheme": "hard",
+  "segments": [
+    2,
+    8
+  ],
+  "sim_duration": 50,
+  "arrival_rate": 2,
+  "bandwidth": [
+    1,
+    10
+  ],
+  "delay_ratio": [
+    1,
+    1.2
+  ],
+  "splits": {
+    "train": {
+      "seed": 1201,
+      "requests": 1931,
+      "lengths": {
+        "2": 259,
+        "3": 290,
+        "4": 254,
+        "5": 278,
+        "6": 300,
+        "7": 261,
+        "8": 289
+      },
+      "avg_bw": 5.42670056965303,
+      "avg_deadline_budget": 27.709184733993112,
+      "avg_per_slot": 1.931,
+      "files": [
+        {
+          "file": "train/episode_0000.json",
+          "seed": 1949913698,
+          "count": 113,
+          "sha256": "cdf59509985f91bb568c877ad24a9d0ec26b04d44cd7a97d0b23e29afc964032"
+        },
+        {
+          "file": "train/episode_0001.json",
+          "seed": 955366988,
+          "count": 121,
+          "sha256": "4fa48deaf4c7549d6fe9bad1c0045e5e30db36402c6dcde9f05909550a6f3978"
+        },
+        {
+          "file": "train/episode_0002.json",
+          "seed": 26784160,
+          "count": 121,
+          "sha256": "a77d74ebe0b4537b1389aaa7fed324ec89a3ca3366abdd77b105ad23113f32fb"
+        },
+        {
+          "file": "train/episode_0003.json",
+          "seed": 425374177,
+          "count": 95,
+          "sha256": "01d3a78554ebe538033c172bd3312acdc7cc651741abccd960e45d5407ba75b8"
+        },
+        {
+          "file": "train/episode_0004.json",
+          "seed": 1797565695,
+          "count": 94,
+          "sha256": "b19690ff11a60e13b75dbe4f4b569e888a85c83e2d79f43e4ee9c85e6133e734"
+        },
+        {
+          "file": "train/episode_0005.json",
+          "seed": 538841261,
+          "count": 88,
+          "sha256": "a8dbe3e5000981dba910fb31cb2c574868e92a556092d4aa6fd8f78691c07860"
+        },
+        {
+          "file": "train/episode_0006.json",
+          "seed": 1389876981,
+          "count": 90,
+          "sha256": "a97b050681f269ac4a22b2ebdab797e0aa06ba44651dafdbcf6a355b652c94fc"
+        },
+        {
+          "file": "train/episode_0007.json",
+          "seed": 883615265,
+          "count": 92,
+          "sha256": "7a9531316bf7c97953f4b93e03f1c51129b828c38d155a659a689a221b136042"
+        },
+        {
+          "file": "train/episode_0008.json",
+          "seed": 838604459,
+          "count": 97,
+          "sha256": "1117fcf56d5ea20c631efb0ececce15f3545e6fd4256cc19a266e664b0d2aa86"
+        },
+        {
+          "file": "train/episode_0009.json",
+          "seed": 1126769546,
+          "count": 84,
+          "sha256": "dacf1129eeded89988557490d38a389ff32a28549127a308aba8c863dab30546"
+        },
+        {
+          "file": "train/episode_0010.json",
+          "seed": 1514628730,
+          "count": 100,
+          "sha256": "79a13f81ce82e62a115f296cbf90edbd25d9cd635f2ced69a37127957665fae9"
+        },
+        {
+          "file": "train/episode_0011.json",
+          "seed": 1260849420,
+          "count": 92,
+          "sha256": "a5f7ca61686f8bd4a9305b139b083db383e8662b0a040312bcadcc4fcf1fdcec"
+        },
+        {
+          "file": "train/episode_0012.json",
+          "seed": 1959217299,
+          "count": 101,
+          "sha256": "310d8934eb4b0673b051296f8f512f1a30b2ac96d659b16f2ac4f57e10253fb0"
+        },
+        {
+          "file": "train/episode_0013.json",
+          "seed": 1213779948,
+          "count": 90,
+          "sha256": "6aa1918503ed4e36298231321498a30ccd3756a4f6967efbfd129f44dfb1e1c9"
+        },
+        {
+          "file": "train/episode_0014.json",
+          "seed": 1850782395,
+          "count": 84,
+          "sha256": "b5e9af72e82ce2560549088f5a1d55cde112965c3d0b9fba0eb165aed85a5fd2"
+        },
+        {
+          "file": "train/episode_0015.json",
+          "seed": 2140645566,
+          "count": 83,
+          "sha256": "808d338d80b51f0c5d97cd88660e49b1feb10a182102c1b15fafa540d7be9fb4"
+        },
+        {
+          "file": "train/episode_0016.json",
+          "seed": 309817964,
+          "count": 81,
+          "sha256": "367f5f28d2d833b7f8037b40ed134dc047840985de82d70ce54e0955c4d42393"
+        },
+        {
+          "file": "train/episode_0017.json",
+          "seed": 704790323,
+          "count": 83,
+          "sha256": "29d8d85ca0c5cd58bf81e0bb6c4cf6b111b79240e58f02a25ead02b527869774"
+        },
+        {
+          "file": "train/episode_0018.json",
+          "seed": 1331427857,
+          "count": 113,
+          "sha256": "9fa01d62fc2378d33d582daa3d6df32b72375e14e90d44f59851ad8e241c8219"
+        },
+        {
+          "file": "train/episode_0019.json",
+          "seed": 388972291,
+          "count": 109,
+          "sha256": "e31346ef10aabfaad5f0bbc8aeed7db1083a596bf27028c5f2c2613614c444f7"
+        }
+      ]
+    },
+    "val": {
+      "seed": 1202,
+      "requests": 505,
+      "lengths": {
+        "2": 82,
+        "3": 62,
+        "4": 70,
+        "5": 70,
+        "6": 77,
+        "7": 67,
+        "8": 77
+      },
+      "avg_bw": 5.471387524752475,
+      "avg_deadline_budget": 27.296145338024555,
+      "avg_per_slot": 2.02,
+      "files": [
+        {
+          "file": "val/episode_0000.json",
+          "seed": 1469086537,
+          "count": 87,
+          "sha256": "096494a83473b59ad712c6a49ceca31f29f5c566e8f4642c7e8ca5c51ba6bdc4"
+        },
+        {
+          "file": "val/episode_0001.json",
+          "seed": 99069248,
+          "count": 120,
+          "sha256": "47d3deed5f32b19a299eed1def3bbc563ed5424cc33d68ca60f0ad5a561d2941"
+        },
+        {
+          "file": "val/episode_0002.json",
+          "seed": 1342548914,
+          "count": 98,
+          "sha256": "4fec55090c5afb0e3aa4130356f347d06e429cc360c62269f5b317a8da0ab387"
+        },
+        {
+          "file": "val/episode_0003.json",
+          "seed": 739493626,
+          "count": 105,
+          "sha256": "c33ef58dad55505e604840675d61341f90dda0c6439a43833d85e2a16b207c77"
+        },
+        {
+          "file": "val/episode_0004.json",
+          "seed": 1817692502,
+          "count": 95,
+          "sha256": "2356409b2efd2a3596cef6aed88056c59be3f4e9ca0098ba37cdca8be5e7cb73"
+        }
+      ]
+    },
+    "test": {
+      "seed": 1203,
+      "requests": 953,
+      "lengths": {
+        "2": 137,
+        "3": 147,
+        "4": 155,
+        "5": 140,
+        "6": 121,
+        "7": 136,
+        "8": 117
+      },
+      "avg_bw": 5.508496537250787,
+      "avg_deadline_budget": 26.6412646613638,
+      "avg_per_slot": 1.906,
+      "files": [
+        {
+          "file": "test/episode_0000.json",
+          "seed": 2105012208,
+          "count": 101,
+          "sha256": "a0cdf4249876166c5c79b7463bc1e316e64fd8debe8ade24fed87e49cd55e86f"
+        },
+        {
+          "file": "test/episode_0001.json",
+          "seed": 129959690,
+          "count": 87,
+          "sha256": "5ba781d5062e9729761ba22e615587ad272fbb921e88ddbec09566105eaf66e5"
+        },
+        {
+          "file": "test/episode_0002.json",
+          "seed": 492382868,
+          "count": 89,
+          "sha256": "3f4ef46cf0b2784d3adca3bf750080cf2973888a7da0cae7a4e3f3fd3717149a"
+        },
+        {
+          "file": "test/episode_0003.json",
+          "seed": 1291982333,
+          "count": 96,
+          "sha256": "545fa098c6ffb293130fc7beb349d5e59211e8b09c2a684471dfad343b62d914"
+        },
+        {
+          "file": "test/episode_0004.json",
+          "seed": 116822458,
+          "count": 108,
+          "sha256": "891dfaa57334593d9d85053630179f939c75bd0edb095d9379eb495322421b17"
+        },
+        {
+          "file": "test/episode_0005.json",
+          "seed": 1096962463,
+          "count": 105,
+          "sha256": "ccce8458872db11e070bc4c8c72847f9e48c4e466a56c0c2ce43a137ff517552"
+        },
+        {
+          "file": "test/episode_0006.json",
+          "seed": 129633836,
+          "count": 89,
+          "sha256": "272fdf63a0cedcd96f31d1d358162670ad6eac5be35be0870d2ca0680f0ad6f7"
+        },
+        {
+          "file": "test/episode_0007.json",
+          "seed": 2079529481,
+          "count": 92,
+          "sha256": "17f7cb306c015b865180b302751e96b08da44fed4e2c13654a60ced096d5f8ec"
+        },
+        {
+          "file": "test/episode_0008.json",
+          "seed": 49477624,
+          "count": 94,
+          "sha256": "779643558b40e867349c2947f51b3d46ace489bf31dc5c8389aeac5f65699959"
+        },
+        {
+          "file": "test/episode_0009.json",
+          "seed": 1149522561,
+          "count": 92,
+          "sha256": "5583d8ff7914adfc94266021eadcd86c2a8cdebd844fe92fc1b494d392ffcb48"
+        }
+      ]
+    }
+  }
+}

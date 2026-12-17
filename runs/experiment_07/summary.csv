@@ -1,0 +1,6 @@
+Model,Accepted,Rejected,Mean_AR,Pooled_AR,Avg_Cost
+HRL_epoch40,284,54,84.61,84.02,15563.7
+GreedyFIFO_epoch29,279,59,82.86,82.54,15907.29
+HRL_epoch29,278,60,82.82,82.25,15552.84
+GreedyFIFO_epoch40,276,62,82.23,81.66,15474.39
+DefaultBaseline,217,121,64.77,64.2,15160.63

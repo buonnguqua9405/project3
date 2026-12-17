@@ -1,0 +1,339 @@
+mode,split,epoch,scan_weight,episode,file,sfc_id,arrival,decision_time,deadline,length,arrivals_in_slot,reason,stage,vnf_index,stage_start,servers,after_cpu,after_ram,after_hdd,after_stage,after_destination,candidate_failures
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,0,3.0,3.0,43.030072018,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,1,4.0,4.0,46.5002099834,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,2,4.0,4.0,46.6347165594,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,3,5.0,5.0,20.2419149853,3,1,deadline,vnf,3,16.371860835961243,22,21,21,21,0,0,"{""cpu"": 1, ""deadline"": 21}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,4,6.0,6.0,15.4570548389,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,5,8.0,8.0,31.9473429424,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,6,8.0,8.0,51.7927218394,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,7,9.0,9.0,45.0065781978,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,8,10.0,10.0,58.3298436843,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,10,11.0,11.0,55.3367868559,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,9,11.0,11.0,20.366140969299998,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,11,12.0,12.0,22.9682751607,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,12,13.0,13.0,39.2739972389,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,13,13.0,13.0,38.359230342800004,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,14,16.0,16.0,32.1806737198,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,16,17.0,17.0,58.6156539948,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,15,17.0,17.0,59.7103418024,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,17,18.0,18.0,30.6877356476,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,18,19.0,19.0,59.7243711466,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,20,20.0,20.0,32.7363064248,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,19,20.0,20.0,34.7821803496,3,3,deadline,destination,3,30.50387699661697,22,18,17,16,3,0,"{""cpu"": 4, ""deadline"": 16, ""hdd"": 1, ""ram"": 1}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,21,20.0,20.0,40.1800821692,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,22,21.0,21.0,42.3265613057,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,23,22.0,22.0,37.7359672738,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,24,24.0,24.0,41.3424514542,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,25,24.0,24.0,41.7592553049,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,26,25.0,25.0,52.029261399700005,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,27,25.0,25.0,54.2662335438,6,2,schedule_conflict,vnf,4,37.77322441294169,22,19,16,16,0,0,"{""cpu"": 3, ""ram"": 3, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,28,26.0,26.0,50.9309705267,4,1,schedule_conflict,vnf,3,34.913150532955875,22,15,14,14,0,0,"{""cpu"": 7, ""ram"": 1, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,29,27.0,27.0,47.263641054800004,5,1,deadline,vnf,5,45.944737240755266,22,21,21,20,0,0,"{""cpu"": 1, ""deadline"": 20, ""hdd"": 1}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,30,28.0,28.0,44.1914712737,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,31,29.0,29.0,53.8099701187,4,1,schedule_conflict,vnf,4,42.85304600761702,22,21,19,19,0,0,"{""cpu"": 1, ""ram"": 2, ""schedule_conflict"": 19}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,33,30.0,30.0,50.7640473821,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,32,30.0,30.0,62.9121125557,7,2,deadline,destination,7,58.982626850238624,22,22,22,22,5,0,"{""deadline"": 22}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,34,32.0,32.0,59.0629103135,5,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,36,33.0,33.0,49.970154596,3,3,schedule_conflict,vnf,2,37.46696900251069,22,19,13,12,0,0,"{""cpu"": 3, ""hdd"": 1, ""ram"": 6, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,37,33.0,33.0,64.40601476009999,5,3,schedule_conflict,vnf,2,37.20918030202586,22,19,15,13,0,0,"{""cpu"": 3, ""hdd"": 2, ""ram"": 4, ""schedule_conflict"": 13}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,35,33.0,33.0,57.4824518966,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,38,34.0,34.0,52.771469618400005,4,1,deadline,vnf,4,50.56912858656897,22,21,21,21,0,0,"{""cpu"": 1, ""deadline"": 21}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,39,35.0,35.0,60.9072875737,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,40,37.0,37.0,53.2701461057,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,42,38.0,38.0,50.5498228914,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,41,38.0,38.0,67.6873328189,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,46,39.0,39.0,49.4586366002,2,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,47,39.0,39.0,55.911611402700004,3,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,45,39.0,39.0,75.80209363899999,7,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,43,39.0,39.0,52.4717043972,3,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,44,39.0,39.0,80.51354944970001,6,5,schedule_conflict,vnf,3,46.39137569141019,22,17,17,16,0,0,"{""cpu"": 5, ""hdd"": 1, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,48,40.0,40.0,83.2998328013,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,49,41.0,41.0,61.5130187262,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,51,43.0,43.0,63.0573757471,4,2,schedule_conflict,vnf,2,48.37373834254544,22,17,16,16,0,0,"{""cpu"": 5, ""ram"": 1, ""schedule_conflict"": 16}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,50,43.0,43.0,66.7954300403,5,2,deadline,vnf,5,65.04762887942184,22,21,21,21,0,0,"{""cpu"": 1, ""deadline"": 21}"
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,52,44.0,44.0,76.5722526763,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,53,45.0,45.0,62.0207760598,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,54,46.0,46.0,58.4013667589,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,55,48.0,48.0,80.2700893786,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,1,data/experiment_06/val\episode_0000.json,56,49.0,49.0,86.9504934703,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,1,0.0,0.0,31.2942116984,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,0,0.0,0.0,31.5440944085,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,2,1.0,1.0,17.0565362043,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,4,2.0,2.0,12.5686445985,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,3,2.0,2.0,23.5700738061,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,5,2.0,2.0,41.8696254805,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,6,3.0,3.0,37.0050395277,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,8,4.0,4.0,16.4437365505,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,7,4.0,4.0,23.5991509494,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,9,6.0,6.0,35.2377301425,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,11,7.0,7.0,17.8779635213,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,10,7.0,7.0,36.4190391717,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,12,9.0,9.0,27.7110571014,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,13,10.0,10.0,19.113028599099998,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,15,12.0,12.0,49.0869446811,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,14,12.0,12.0,23.7382442683,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,17,14.0,14.0,57.4071705215,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,16,14.0,14.0,24.214624098199998,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,19,15.0,15.0,34.6711356979,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,18,15.0,15.0,37.2098761035,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,20,16.0,16.0,55.6656981867,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,22,18.0,18.0,62.7729104456,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,21,18.0,18.0,58.3389432462,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,24,19.0,19.0,34.574325813,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,23,19.0,19.0,39.2838455632,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,25,21.0,21.0,51.7641438907,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,27,22.0,22.0,49.637186597500005,6,2,deadline,vnf,6,48.41645657078217,22,22,22,22,0,0,"{""deadline"": 22}"
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,26,22.0,22.0,45.496083480500005,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,28,23.0,23.0,64.4110468537,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,29,23.0,23.0,31.569510168500003,2,2,deadline,destination,2,28.06329344800113,22,19,19,18,2,0,"{""cpu"": 3, ""deadline"": 18, ""hdd"": 1}"
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,33,24.0,24.0,49.897980767199996,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,31,24.0,24.0,39.038105041899996,3,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,30,24.0,24.0,34.3370619448,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,32,24.0,24.0,61.8422636936,7,4,schedule_conflict,vnf,4,41.89057859039595,22,20,20,20,0,0,"{""cpu"": 2, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,34,28.0,28.0,47.446058385200004,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,35,28.0,28.0,70.3041864977,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,37,29.0,29.0,41.3142134215,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,36,29.0,29.0,49.0786155793,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,39,30.0,30.0,44.289866904,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,38,30.0,30.0,70.0545644617,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,40,32.0,32.0,44.550871788,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,41,33.0,33.0,45.2863620651,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,42,33.0,33.0,68.4463134889,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,43,35.0,35.0,65.2569377934,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,44,36.0,36.0,52.2682978104,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,45,36.0,36.0,83.2201710224,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,47,37.0,37.0,75.5692662591,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,46,37.0,37.0,68.52439743229999,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,49,39.0,39.0,77.3855435326,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,48,39.0,39.0,55.0674023149,4,3,deadline,vnf,4,53.823758771061875,22,17,17,17,0,0,"{""cpu"": 5, ""deadline"": 17}"
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,50,39.0,39.0,64.4284968927,6,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,51,40.0,40.0,77.2944733028,7,1,schedule_conflict,vnf,6,60.72041827398662,22,20,20,20,0,0,"{""cpu"": 2, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,52,41.0,41.0,69.079757422,5,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,53,42.0,42.0,63.990546352500004,4,2,deadline,vnf,4,59.860718971156295,22,20,18,18,0,0,"{""cpu"": 2, ""deadline"": 15, ""ram"": 2, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,54,42.0,42.0,65.3017863547,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,55,44.0,44.0,59.2828208313,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,56,45.0,45.0,71.5980860232,5,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,57,46.0,46.0,87.45518315460001,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,59,47.0,47.0,84.38680978939999,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,58,47.0,47.0,86.8506321635,8,2,schedule_conflict,vnf,4,61.35140742280328,22,17,17,17,0,0,"{""cpu"": 5, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,61,48.0,48.0,63.323182454299996,3,2,deadline,vnf,3,60.09001673756441,22,18,16,15,0,0,"{""cpu"": 4, ""deadline"": 15, ""hdd"": 1, ""ram"": 2}"
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,60,48.0,48.0,61.3935489105,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,62,49.0,49.0,65.0003160448,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,2,data/experiment_06/val\episode_0001.json,63,49.0,49.0,77.7471379265,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,3,0.0,0.0,38.2985262132,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,2,0.0,0.0,40.7397826233,7,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,0,0.0,0.0,30.0642886029,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,1,0.0,0.0,32.3557254762,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,6,1.0,1.0,13.415702637,2,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,8,1.0,1.0,44.7529912907,8,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,5,1.0,1.0,33.6157777116,6,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,4,1.0,1.0,14.6319318125,2,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,7,1.0,1.0,13.3670905509,2,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,9,2.0,2.0,43.5051783983,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,10,3.0,3.0,28.3057608991,5,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,12,6.0,6.0,36.802397273699995,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,14,6.0,6.0,49.8900643424,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,11,6.0,6.0,48.0370948761,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,13,6.0,6.0,38.4200327189,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,16,7.0,7.0,22.8025173876,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,15,7.0,7.0,51.1453650744,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,17,8.0,8.0,30.8127736787,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,18,8.0,8.0,27.8663823083,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,20,10.0,10.0,37.587917599600004,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,19,10.0,10.0,19.7766808246,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,21,11.0,11.0,58.5429401471,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,22,12.0,12.0,29.9467137606,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,23,13.0,13.0,31.1684617792,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,24,13.0,13.0,31.165726209,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,25,14.0,14.0,29.8454164871,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,26,14.0,14.0,39.1042693021,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,27,15.0,15.0,44.472739101,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,28,15.0,15.0,70.15249539140001,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,32,16.0,16.0,34.2984014019,4,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,29,16.0,16.0,50.468185318,6,5,schedule_conflict,vnf,3,26.400687745736093,22,13,12,11,0,0,"{""cpu"": 9, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,30,16.0,16.0,37.910892505,4,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,33,16.0,16.0,28.0907045013,2,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,31,16.0,16.0,48.3497616429,6,5,schedule_conflict,vnf,1,16.0,22,12,11,7,0,0,"{""cpu"": 10, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 7}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,34,17.0,17.0,29.4554461351,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,36,18.0,18.0,29.528132753199998,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,35,18.0,18.0,31.120603607299998,2,3,schedule_conflict,vnf,1,18.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,37,18.0,18.0,54.3487756697,6,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,38,19.0,19.0,31.2583031194,2,2,schedule_conflict,vnf,1,19.0,22,14,8,5,0,0,"{""cpu"": 8, ""hdd"": 3, ""ram"": 6, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,39,19.0,19.0,60.628030525,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,41,20.0,20.0,38.1755666759,4,2,schedule_conflict,vnf,1,20.0,22,8,5,3,0,0,"{""cpu"": 14, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,40,20.0,20.0,49.163871028900004,5,2,schedule_conflict,vnf,1,20.0,22,14,8,3,0,0,"{""cpu"": 8, ""hdd"": 5, ""ram"": 6, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,43,21.0,21.0,41.875114549100005,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,42,21.0,21.0,49.0897201849,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,45,23.0,23.0,42.262064798400004,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,44,23.0,23.0,62.9474584569,8,2,schedule_conflict,vnf,1,23.0,22,5,4,3,0,0,"{""cpu"": 17, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,46,24.0,24.0,52.925612799199996,5,1,schedule_conflict,vnf,1,24.0,22,9,6,4,0,0,"{""cpu"": 13, ""hdd"": 2, ""ram"": 3, ""schedule_conflict"": 4}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,48,25.0,25.0,46.256524807299996,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,47,25.0,25.0,50.6907177831,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,49,25.0,25.0,34.6866194527,2,3,deadline,vnf,2,30.88258509856347,22,15,14,10,0,0,"{""cpu"": 7, ""deadline"": 7, ""hdd"": 4, ""ram"": 1, ""schedule_conflict"": 3}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,50,27.0,27.0,60.413451414,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,51,28.0,28.0,65.3573302819,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,52,29.0,29.0,63.3231143376,7,1,schedule_conflict,vnf,2,33.000538041983674,22,17,12,11,0,0,"{""cpu"": 5, ""hdd"": 1, ""ram"": 5, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,53,30.0,30.0,50.1953059931,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,55,33.0,33.0,71.2576635636,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,54,33.0,33.0,59.5294698064,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,57,34.0,34.0,61.3514593032,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,56,34.0,34.0,75.0941889515,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,58,36.0,36.0,51.989385254300004,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,59,37.0,37.0,48.891623366,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,60,37.0,37.0,59.753352127599996,4,2,schedule_conflict,vnf,3,49.852614800764876,22,19,18,17,0,0,"{""cpu"": 3, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 17}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,62,38.0,38.0,70.3417940683,7,2,deadline,destination,7,66.78831864038013,22,22,22,22,2,0,"{""deadline"": 22}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,61,38.0,38.0,48.4546697209,2,2,schedule_conflict,vnf,1,38.0,22,14,12,11,0,0,"{""cpu"": 8, ""hdd"": 1, ""ram"": 2, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,63,41.0,41.0,79.49297889350001,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,64,42.0,42.0,79.2129417065,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,66,43.0,43.0,74.4483619679,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,65,43.0,43.0,73.95760952410001,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,68,44.0,44.0,86.1082868238,7,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,67,44.0,44.0,75.9915068654,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,69,44.0,44.0,55.7261309291,2,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,70,44.0,44.0,79.07487554650001,6,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,72,45.0,45.0,72.7920612666,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,71,45.0,45.0,61.214281660699996,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,75,46.0,46.0,86.3918182177,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,73,46.0,46.0,81.5609665675,6,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,74,46.0,46.0,70.6847828942,4,3,schedule_conflict,vnf,3,56.74338370866493,22,17,16,15,0,0,"{""cpu"": 5, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,76,48.0,48.0,73.3461014709,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,77,48.0,48.0,73.1058761692,4,2,schedule_conflict,vnf,3,56.3227515504553,22,16,15,14,0,0,"{""cpu"": 6, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,3,data/experiment_06/val\episode_0002.json,78,49.0,49.0,84.89974805610001,7,1,schedule_conflict,vnf,3,60.11151922828876,22,19,18,15,0,0,"{""cpu"": 3, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,0,0.0,0.0,9.959222981,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,1,0.0,0.0,18.7930303904,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,4,1.0,1.0,17.5780754709,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,2,1.0,1.0,40.084372092,8,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,3,1.0,1.0,28.8532249056,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,5,3.0,3.0,15.3532978243,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,7,4.0,4.0,15.5158768649,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,8,4.0,4.0,36.7187315386,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,6,4.0,4.0,18.7043590004,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,9,5.0,5.0,20.7671301827,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,10,6.0,6.0,20.6874040858,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,12,7.0,7.0,28.9010179709,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,11,7.0,7.0,27.7690365357,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,13,8.0,8.0,33.3184492835,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,14,9.0,9.0,18.134214107200002,2,1,deadline,vnf,2,14.36911883996381,22,21,19,19,0,0,"{""cpu"": 1, ""deadline"": 18, ""ram"": 2, ""schedule_conflict"": 1}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,15,10.0,10.0,41.7285664244,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,16,10.0,10.0,42.4393928439,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,17,11.0,11.0,22.0522981155,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,18,11.0,11.0,40.481133482800004,6,2,schedule_conflict,vnf,4,26.189988068627233,22,21,20,20,0,0,"{""cpu"": 1, ""ram"": 1, ""schedule_conflict"": 20}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,19,12.0,12.0,56.9499427302,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,21,13.0,13.0,30.0547235502,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,20,13.0,13.0,36.459813874700004,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,22,14.0,14.0,51.7471674616,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,23,15.0,15.0,31.2037769768,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,25,18.0,18.0,43.6949519956,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,24,18.0,18.0,54.468940542,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,28,19.0,19.0,32.8432058961,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,26,19.0,19.0,50.6674974094,7,3,deadline,vnf,7,48.66987970321593,22,22,21,21,0,0,"{""deadline"": 21, ""ram"": 1}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,27,19.0,19.0,54.1168322318,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,30,20.0,20.0,29.4154286855,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,31,20.0,20.0,39.953054424200005,4,3,deadline,vnf,4,37.32723151355348,22,20,20,20,0,0,"{""cpu"": 2, ""deadline"": 20}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,29,20.0,20.0,47.2952723956,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,32,21.0,21.0,36.2162938895,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,33,22.0,22.0,71.5857249943,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,36,23.0,23.0,31.0961289488,2,4,deadline,vnf,2,28.21586353235672,22,21,18,17,0,0,"{""cpu"": 1, ""deadline"": 17, ""hdd"": 1, ""ram"": 3}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,37,23.0,23.0,67.0867851546,8,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,35,23.0,23.0,51.5904677378,5,4,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,34,23.0,23.0,60.6025731713,8,4,deadline,destination,8,56.95309587033171,22,22,22,22,2,0,"{""deadline"": 22}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,38,24.0,24.0,34.8980230523,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,40,25.0,25.0,46.0033584439,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,39,25.0,25.0,34.9735896174,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,42,26.0,26.0,48.381428796,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,41,26.0,26.0,74.5709668427,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,44,27.0,27.0,68.0027216372,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,43,27.0,27.0,64.6179103418,7,2,schedule_conflict,vnf,2,32.40629645127543,22,14,14,11,0,0,"{""cpu"": 8, ""hdd"": 3, ""schedule_conflict"": 11}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,45,28.0,28.0,68.0576713264,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,46,29.0,29.0,51.145988404099995,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,47,30.0,30.0,38.4660311456,2,1,deadline,vnf,2,35.63529144273916,22,15,15,14,0,0,"{""cpu"": 7, ""deadline"": 14, ""hdd"": 1}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,48,31.0,31.0,61.878942791499995,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,49,32.0,32.0,54.6347732814,5,1,deadline,vnf,5,52.641693820512444,22,22,22,22,0,0,"{""deadline"": 22}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,51,33.0,33.0,53.141022365400005,4,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,52,33.0,33.0,75.52884507499999,7,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,54,33.0,33.0,60.092825180999995,5,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,50,33.0,33.0,60.693389449099996,5,5,schedule_conflict,vnf,2,38.83403932448788,22,18,18,15,0,0,"{""cpu"": 4, ""hdd"": 3, ""schedule_conflict"": 15}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,53,33.0,33.0,68.70655039639999,7,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,56,35.0,35.0,54.3254224286,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,55,35.0,35.0,60.1414707049,5,3,deadline,vnf,5,56.7330304374815,22,20,20,19,0,0,"{""cpu"": 2, ""deadline"": 19, ""hdd"": 1}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,57,35.0,35.0,51.5076565039,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,58,36.0,36.0,45.6308550117,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,59,36.0,36.0,45.6859162394,2,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,60,37.0,37.0,72.81643167210001,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,61,38.0,38.0,76.1355286931,7,1,schedule_conflict,vnf,1,38.0,22,13,12,9,0,0,"{""cpu"": 9, ""hdd"": 3, ""ram"": 1, ""schedule_conflict"": 9}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,62,39.0,39.0,59.6876419032,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,63,39.0,39.0,58.032565752,3,2,schedule_conflict,vnf,2,42.957202413809725,22,13,13,12,0,0,"{""cpu"": 9, ""hdd"": 1, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,64,41.0,41.0,59.4541913983,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,65,41.0,41.0,70.23240253419999,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,66,43.0,43.0,52.859340848,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,67,44.0,44.0,83.0059348094,8,1,schedule_conflict,vnf,2,48.792226218626745,22,14,12,10,0,0,"{""cpu"": 8, ""hdd"": 2, ""ram"": 2, ""schedule_conflict"": 10}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,70,45.0,45.0,86.424844181,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,68,45.0,45.0,58.9404479256,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,69,45.0,45.0,78.8346826042,6,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,71,46.0,46.0,81.88205999190001,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,73,47.0,47.0,91.078850579,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,72,47.0,47.0,60.2693224214,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,78,48.0,48.0,63.2590486533,2,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,76,48.0,48.0,66.932658024,3,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,75,48.0,48.0,90.7716546934,8,5,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,74,48.0,48.0,89.3876940028,8,5,schedule_conflict,vnf,1,48.0,22,14,13,8,0,0,"{""cpu"": 8, ""hdd"": 5, ""ram"": 1, ""schedule_conflict"": 8}"
+HRL-VGAE,evaluation,0,,4,data/experiment_06/val\episode_0003.json,77,48.0,48.0,74.8812986104,6,5,schedule_conflict,vnf,1,48.0,22,12,9,5,0,0,"{""cpu"": 10, ""hdd"": 4, ""ram"": 3, ""schedule_conflict"": 5}"
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,0,1.0,1.0,33.8852951515,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,1,3.0,3.0,17.796060703400002,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,2,4.0,4.0,43.5029676717,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,5,6.0,6.0,30.5399765074,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,3,6.0,6.0,45.2588154748,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,4,6.0,6.0,20.526456463800002,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,7,8.0,8.0,37.8427502789,5,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,6,8.0,8.0,53.4616665693,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,8,10.0,10.0,27.5644728823,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,9,11.0,11.0,27.6295899188,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,11,11.0,11.0,49.4435750124,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,10,11.0,11.0,44.7048355429,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,14,12.0,12.0,32.8987520445,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,12,12.0,12.0,35.7903611587,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,13,12.0,12.0,33.588352567,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,15,13.0,13.0,31.1912365306,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,18,14.0,14.0,51.8449128984,7,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,16,14.0,14.0,40.2534579171,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,17,14.0,14.0,39.6525365905,5,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,19,15.0,15.0,33.3562021994,3,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,21,17.0,17.0,26.725801900500002,2,2,deadline,vnf,2,22.728460141235082,22,16,14,14,0,0,"{""cpu"": 6, ""deadline"": 14, ""ram"": 2}"
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,20,17.0,17.0,38.582097420699995,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,22,18.0,18.0,53.9649033803,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,23,18.0,18.0,58.4152445016,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,24,19.0,19.0,41.9223696743,5,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,25,20.0,20.0,51.4024388405,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,26,22.0,22.0,37.4147293439,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,28,23.0,23.0,49.3722770964,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,27,23.0,23.0,42.675881343499995,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,29,24.0,24.0,60.2773025768,7,1,schedule_conflict,vnf,3,33.63350699277528,22,16,15,14,0,0,"{""cpu"": 6, ""hdd"": 1, ""ram"": 1, ""schedule_conflict"": 14}"
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,31,25.0,25.0,43.2415765605,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,30,25.0,25.0,52.4739892405,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,33,26.0,26.0,50.2612154646,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,34,26.0,26.0,41.7729857348,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,32,26.0,26.0,45.1511483512,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,35,27.0,27.0,48.9451443535,5,1,schedule_conflict,vnf,2,32.06503631282159,22,19,15,12,0,0,"{""cpu"": 3, ""hdd"": 3, ""ram"": 4, ""schedule_conflict"": 12}"
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,36,30.0,30.0,68.1582559044,7,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,37,32.0,32.0,61.384797029699996,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,39,34.0,34.0,67.2907062724,7,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,38,34.0,34.0,74.305421982,8,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,40,36.0,36.0,64.8405260436,5,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,42,37.0,37.0,58.913840693699996,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,41,37.0,37.0,81.72948256379999,8,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,43,37.0,37.0,56.7716885121,3,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,44,38.0,38.0,81.0889442693,8,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,45,39.0,39.0,55.6521106737,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,46,40.0,40.0,65.0600711137,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,47,42.0,42.0,64.67249850889999,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,48,42.0,42.0,70.175511785,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,50,43.0,43.0,70.4307023615,4,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,49,43.0,43.0,72.6856816589,6,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,51,43.0,43.0,56.022019528499996,2,3,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,53,44.0,44.0,58.8928136333,3,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,52,44.0,44.0,67.7629503595,4,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,54,46.0,46.0,66.85765793990001,4,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,55,47.0,47.0,56.151118746,2,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,56,48.0,48.0,83.1445789471,6,1,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,57,49.0,49.0,76.9582670284,6,2,accepted,commit,,,,,,,,,{}
+HRL-VGAE,evaluation,0,,5,data/experiment_06/val\episode_0004.json,58,49.0,49.0,89.7564338944,8,2,accepted,commit,,,,,,,,,{}

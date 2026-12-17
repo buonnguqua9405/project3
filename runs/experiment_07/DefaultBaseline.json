@@ -1,0 +1,62 @@
+[
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.6842105263157895,
+    "deploy_cost": 594028.6418166906,
+    "avg_cost_per_accepted": 15231.503636325398,
+    "accepted": 39,
+    "rejected": 18,
+    "path": "data/experiment_06/val\\episode_0000.json",
+    "ablation": "DefaultBaseline",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.75,
+    "deploy_cost": 692728.2290214845,
+    "avg_cost_per_accepted": 14431.83810461426,
+    "accepted": 48,
+    "rejected": 16,
+    "path": "data/experiment_06/val\\episode_0001.json",
+    "ablation": "DefaultBaseline",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.5569620253164557,
+    "deploy_cost": 707135.2024787746,
+    "avg_cost_per_accepted": 16071.254601790331,
+    "accepted": 44,
+    "rejected": 35,
+    "path": "data/experiment_06/val\\episode_0002.json",
+    "ablation": "DefaultBaseline",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.620253164556962,
+    "deploy_cost": 716652.0370234794,
+    "avg_cost_per_accepted": 14625.551775989374,
+    "accepted": 49,
+    "rejected": 30,
+    "path": "data/experiment_06/val\\episode_0003.json",
+    "ablation": "DefaultBaseline",
+    "seed": 42
+  },
+  {
+    "w_accept": 0.8759327745208147,
+    "w_cost": 0.12406722547918525,
+    "acc_ratio": 0.6271186440677966,
+    "deploy_cost": 579312.0062451666,
+    "avg_cost_per_accepted": 15657.081249869369,
+    "accepted": 37,
+    "rejected": 22,
+    "path": "data/experiment_06/val\\episode_0004.json",
+    "ablation": "DefaultBaseline",
+    "seed": 42
+  }
+]

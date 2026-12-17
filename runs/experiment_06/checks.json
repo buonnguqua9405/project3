@@ -1,0 +1,279 @@
+{
+  "seed": 42,
+  "device": "cpu",
+  "split": "train",
+  "checks": [
+    {
+      "checkpoint": "runs/experiment_05/last.pt",
+      "epoch": 40,
+      "shapes": [
+        {
+          "nodes": 104,
+          "graph_id": "bc6125e0634c525d",
+          "embedding": [
+            104,
+            32
+          ],
+          "mask": 104,
+          "servers": 31
+        },
+        {
+          "nodes": 75,
+          "graph_id": "59ecd5ba1aaf2f9f",
+          "embedding": [
+            75,
+            32
+          ],
+          "mask": 75,
+          "servers": 22
+        },
+        {
+          "nodes": 104,
+          "graph_id": "bc6125e0634c525d",
+          "embedding": [
+            104,
+            32
+          ],
+          "mask": 104,
+          "servers": 31
+        }
+      ],
+      "inference": {
+        "file": "episode_0000.json",
+        "requests": 74,
+        "accepted": 47,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      }
+    },
+    {
+      "checkpoint": "runs/experiment_05/best.pt",
+      "epoch": 29,
+      "shapes": [
+        {
+          "nodes": 104,
+          "graph_id": "bc6125e0634c525d",
+          "embedding": [
+            104,
+            32
+          ],
+          "mask": 104,
+          "servers": 31
+        },
+        {
+          "nodes": 75,
+          "graph_id": "59ecd5ba1aaf2f9f",
+          "embedding": [
+            75,
+            32
+          ],
+          "mask": 75,
+          "servers": 22
+        },
+        {
+          "nodes": 104,
+          "graph_id": "bc6125e0634c525d",
+          "embedding": [
+            104,
+            32
+          ],
+          "mask": 104,
+          "servers": 31
+        }
+      ],
+      "inference": {
+        "file": "episode_0000.json",
+        "requests": 74,
+        "accepted": 56,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      }
+    }
+  ],
+  "baseline": {
+    "episodes": [
+      {
+        "file": "episode_0000.json",
+        "requests": 74,
+        "accepted": 47,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0001.json",
+        "requests": 75,
+        "accepted": 48,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0002.json",
+        "requests": 88,
+        "accepted": 47,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0003.json",
+        "requests": 83,
+        "accepted": 49,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0004.json",
+        "requests": 71,
+        "accepted": 48,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0005.json",
+        "requests": 74,
+        "accepted": 49,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0006.json",
+        "requests": 60,
+        "accepted": 46,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0007.json",
+        "requests": 82,
+        "accepted": 53,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0008.json",
+        "requests": 70,
+        "accepted": 43,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0009.json",
+        "requests": 65,
+        "accepted": 49,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0010.json",
+        "requests": 63,
+        "accepted": 44,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0011.json",
+        "requests": 74,
+        "accepted": 48,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0012.json",
+        "requests": 75,
+        "accepted": 48,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0013.json",
+        "requests": 63,
+        "accepted": 35,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0014.json",
+        "requests": 77,
+        "accepted": 46,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0015.json",
+        "requests": 69,
+        "accepted": 39,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0016.json",
+        "requests": 64,
+        "accepted": 44,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0017.json",
+        "requests": 58,
+        "accepted": 42,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0018.json",
+        "requests": 55,
+        "accepted": 36,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      },
+      {
+        "file": "episode_0019.json",
+        "requests": 75,
+        "accepted": 51,
+        "hl_updates": 0,
+        "ll_updates": 0,
+        "vgae_loss": 0.0
+      }
+    ],
+    "requests": 1415,
+    "accepted": 912
+  },
+  "training": [
+    {
+      "file": "episode_0000.json",
+      "requests": 74,
+      "accepted": 56,
+      "hl_updates": 3,
+      "ll_updates": 16,
+      "vgae_loss": 2.092134475708008
+    },
+    {
+      "file": "episode_0001.json",
+      "requests": 75,
+      "accepted": 63,
+      "hl_updates": 18,
+      "ll_updates": 18,
+      "vgae_loss": 1.9971249103546143
+    }
+  ]
+}

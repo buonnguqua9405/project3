@@ -1,0 +1,142 @@
+[
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0000.json",
+    "n": 101,
+    "accepted": 51,
+    "cost": 1059088.9648356019
+  },
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0001.json",
+    "n": 87,
+    "accepted": 45,
+    "cost": 1000774.96886252
+  },
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0002.json",
+    "n": 89,
+    "accepted": 51,
+    "cost": 1049752.1883030701
+  },
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0003.json",
+    "n": 96,
+    "accepted": 47,
+    "cost": 1005773.8856511652
+  },
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0004.json",
+    "n": 108,
+    "accepted": 56,
+    "cost": 1174636.200955271
+  },
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0005.json",
+    "n": 105,
+    "accepted": 55,
+    "cost": 1064286.8531390387
+  },
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0006.json",
+    "n": 89,
+    "accepted": 48,
+    "cost": 887602.1117954568
+  },
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0007.json",
+    "n": 92,
+    "accepted": 48,
+    "cost": 1010690.9879234952
+  },
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0008.json",
+    "n": 94,
+    "accepted": 47,
+    "cost": 987863.2389514139
+  },
+  {
+    "mode": "HRL-VGAE",
+    "file": "episode_0009.json",
+    "n": 92,
+    "accepted": 58,
+    "cost": 1155789.7215690312
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0000.json",
+    "n": 101,
+    "accepted": 49,
+    "cost": 908421.1294697531
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0001.json",
+    "n": 87,
+    "accepted": 43,
+    "cost": 826333.8384662217
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0002.json",
+    "n": 89,
+    "accepted": 44,
+    "cost": 902051.4429724814
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0003.json",
+    "n": 96,
+    "accepted": 47,
+    "cost": 978484.7135150111
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0004.json",
+    "n": 108,
+    "accepted": 49,
+    "cost": 1016446.4983196103
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0005.json",
+    "n": 105,
+    "accepted": 56,
+    "cost": 991559.6770563597
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0006.json",
+    "n": 89,
+    "accepted": 44,
+    "cost": 801752.7585927758
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0007.json",
+    "n": 92,
+    "accepted": 43,
+    "cost": 907975.914721232
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0008.json",
+    "n": 94,
+    "accepted": 49,
+    "cost": 1024519.1876984879
+  },
+  {
+    "mode": "DefaultBaseline",
+    "file": "episode_0009.json",
+    "n": 92,
+    "accepted": 50,
+    "cost": 1063885.5274919912
+  }
+]

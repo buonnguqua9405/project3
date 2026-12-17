@@ -1,0 +1,23 @@
+{
+  "model": "Cogent",
+  "scenario": "episode_0006",
+  "topology": "episode",
+  "requests": 1504,
+  "accepted": 208,
+  "rejected": 1296,
+  "ar": 0.13829787234042554,
+  "cost": 1415096.8557027434,
+  "avg_cost": 6803.350267801651,
+  "servers": 22,
+  "avg_length": 1.877659574468085,
+  "single_vnf": 920,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "64e4551f6b1c74ee9acd7369c76223b81cd7fc76fb37912b048df9260c8a2878",
+  "reasons": {
+    "cpu": 103,
+    "schedule_conflict": 1037,
+    "deadline": 134,
+    "bandwidth": 22
+  }
+}

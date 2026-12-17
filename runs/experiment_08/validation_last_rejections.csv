@@ -1,0 +1,14 @@
+mode,split,epoch,scan_weight,group,value,total,accepted,rejected,cpu,ram,hdd,bandwidth,no_path,deadline,schedule_conflict,no_server,invalid_duration
+HRL-VGAE,evaluation,0,,all,all,338,282,56,0,0,0,0,0,22,34,0,0
+HRL-VGAE,evaluation,0,,arrivals_in_slot,1,95,79,16,0,0,0,0,0,6,10,0,0
+HRL-VGAE,evaluation,0,,arrivals_in_slot,2,138,117,21,0,0,0,0,0,8,13,0,0
+HRL-VGAE,evaluation,0,,arrivals_in_slot,3,60,50,10,0,0,0,0,0,6,4,0,0
+HRL-VGAE,evaluation,0,,arrivals_in_slot,4,20,17,3,0,0,0,0,0,2,1,0,0
+HRL-VGAE,evaluation,0,,arrivals_in_slot,5,25,19,6,0,0,0,0,0,0,6,0,0
+HRL-VGAE,evaluation,0,,length,2,61,52,9,0,0,0,0,0,6,3,0,0
+HRL-VGAE,evaluation,0,,length,3,47,42,5,0,0,0,0,0,3,2,0,0
+HRL-VGAE,evaluation,0,,length,4,60,49,11,0,0,0,0,0,4,7,0,0
+HRL-VGAE,evaluation,0,,length,5,38,29,9,0,0,0,0,0,4,5,0,0
+HRL-VGAE,evaluation,0,,length,6,43,36,7,0,0,0,0,0,1,6,0,0
+HRL-VGAE,evaluation,0,,length,7,46,36,10,0,0,0,0,0,3,7,0,0
+HRL-VGAE,evaluation,0,,length,8,43,38,5,0,0,0,0,0,1,4,0,0

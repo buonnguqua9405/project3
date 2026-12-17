@@ -1,0 +1,22 @@
+{
+  "model": "CONUS",
+  "scenario": "nsf_rural_hard",
+  "topology": "nsf",
+  "requests": 2458,
+  "accepted": 373,
+  "rejected": 2085,
+  "ar": 0.15174938974776242,
+  "cost": 267771.0028547991,
+  "avg_cost": 717.8847261522764,
+  "servers": 5,
+  "avg_length": 2.0065093572009762,
+  "single_vnf": 804,
+  "first_arrival": 0.0,
+  "last_arrival": 49.0,
+  "sha256": "6f654429383c14066550356049059c1fa468e01d321f65248260241fef86ab15",
+  "reasons": {
+    "schedule_conflict": 1144,
+    "deadline": 64,
+    "bandwidth": 877
+  }
+}
