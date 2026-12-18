@@ -10,6 +10,7 @@ from torch import nn, optim
 from config import Config
 from models import LLNodeScorer
 from utils.pareto import ParetoScalarizer
+from .ar import train_ar
 
 
 class LLReplayBuffer:
@@ -17,7 +18,8 @@ class LLReplayBuffer:
         self.buf = deque(maxlen=capacity)
 
     def push(self, state_tuple, next_state_tuple, reward_vec, done: float):
-        self.buf.append((state_tuple, next_state_tuple, reward_vec.copy(), done))
+        reward = reward_vec.copy() if isinstance(reward_vec, np.ndarray) else float(reward_vec)
+        self.buf.append((state_tuple, next_state_tuple, reward, done))
 
     def sample(self, batch_size: int):
         return random.sample(self.buf, batch_size)
@@ -40,6 +42,13 @@ class LLAgent:
         self.optimizer = optim.Adam(self.q_net.parameters(), lr=cfg.qnet.lr)
         self.buffer = LLReplayBuffer(cfg.qnet.ll_buffer_size)
 
+    @staticmethod
+    def _candidate_features(features, valid_nodes):
+        # Legacy policies share a scalar across all candidates.
+        if features.ndim == 1:
+            return features.unsqueeze(0).expand(len(valid_nodes), -1)
+        return features[valid_nodes]
+
     def select_node(
         self,
         z_global: torch.Tensor,
@@ -48,7 +57,7 @@ class LLAgent:
         vnf_features: torch.Tensor,
         sfc_features: torch.Tensor,
         cpu_mask: np.ndarray,
-        pareto_w: torch.Tensor,
+        pareto_w: torch.Tensor | None = None,
         current_source: int | None = None,
         G: nx.Graph | None = None,
         k_hop: int = 3,
@@ -97,29 +106,38 @@ class LLAgent:
             z_valid = z_nodes[valid_nodes]
             zg_exp = z_global.unsqueeze(0).expand(k, -1)
             zp_exp = z_prev_node.unsqueeze(0).expand(k, -1)
-            vf_exp = vnf_features.unsqueeze(0).expand(k, -1)
+            vf_exp = self._candidate_features(vnf_features, valid_nodes)
             sf_exp = sfc_features.unsqueeze(0).expand(k, -1)
-            pw_exp = pareto_w.unsqueeze(0).expand(k, -1)
+            pw_exp = None if self.cfg.ar_only else pareto_w.unsqueeze(0).expand(k, -1)
             q_vecs = self.q_net(zg_exp, zp_exp, z_valid, vf_exp, sf_exp, pw_exp)
             q_np = q_vecs.cpu().numpy()
 
-        w_np = pareto_w.detach().cpu().numpy()
-        scores = ParetoScalarizer.scalarize_q(q_np, w_np)
+        scores = (q_np[:, 0] if self.cfg.ar_only else
+                  ParetoScalarizer.scalarize_q(q_np, pareto_w.detach().cpu().numpy()))
         best_score = float(np.max(scores))
         tied = np.flatnonzero(scores >= best_score - 1e-12)
         best_local = int(tied[0]) if len(tied) == 1 else int(self._tie_rng.choice(tied.tolist()))
         chosen = int(valid_nodes[best_local])
         return int(chosen)
 
-    def store_transition(self, state_tuple, next_state_tuple, reward_vec: np.ndarray, done: float):
+    def _expand_next(self, state):
+        graph, previous, nodes, vnf, sfc, mask = state
+        valid = np.flatnonzero(mask)
+        n = len(valid)
+        return (graph.expand(n, -1), previous.expand(n, -1), nodes[valid],
+                self._candidate_features(vnf, valid), sfc.expand(n, -1))
+
+    def store_transition(self, state_tuple, next_state_tuple, reward_vec: np.ndarray | float, done: float):
         self.buffer.push(state_tuple, next_state_tuple, reward_vec, done)
 
     def train_step(self, pareto_w: torch.Tensor | None = None) -> float | None:
-        min_buf = min(self.cfg.qnet.batch_size, self.cfg.qnet.ll_buffer_size // 10)
+        min_buf = self.cfg.qnet.batch_size
         if len(self.buffer) < min_buf:
             return None
 
         batch = self.buffer.sample(self.cfg.qnet.batch_size)
+        if self.cfg.ar_only:
+            return train_ar(self, batch, self._expand_next, placement=True)
         states, next_states, reward_vecs, dones = zip(*batch)
 
         zg_l, zp_l, zc_l, vf_l, sf_l, pw_l = zip(*states)
@@ -151,7 +169,7 @@ class LLAgent:
                     eval_zg.append(nzg.unsqueeze(0).expand(k, -1))
                     eval_zp.append(nzp.unsqueeze(0).expand(k, -1))
                     eval_zv.append(n_all_z[valid_idx])
-                    eval_vf.append(nvf.unsqueeze(0).expand(k, -1))
+                    eval_vf.append(self._candidate_features(nvf, valid_idx))
                     eval_sf.append(nsf.unsqueeze(0).expand(k, -1))
                     eval_pw.append(npw.unsqueeze(0).expand(k, -1))
                     slices.append((cursor, cursor + k))

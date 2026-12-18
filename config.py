@@ -73,7 +73,6 @@ class DeployCostConfig:
 
 @dataclass
 class ParetoConfig:
-    enabled: bool = True
     num_weight_bins: int = 11
     chebyshev_rho: float = 0.05
     accept_weight_init: float = 0.5
@@ -104,6 +103,7 @@ class ParetoConfig:
 
 @dataclass
 class RewardConfig:
+    wait_penalty: float = 0.10
     mu_cpu: float = 0.001
     mu_bw: float = 0.001
     theta: float = 2.0
@@ -140,6 +140,10 @@ class Config:
     deploy_cost: DeployCostConfig = field(default_factory=DeployCostConfig)
     pareto: ParetoConfig = field(default_factory=ParetoConfig)
 
+    objective: str = "ar"
+    future_wait: bool = False
+    candidate_ratios: bool = False
+    future_horizon: int = 5
     saved_scales: Optional[dict] = None
 
     # Scales are fixed across episodes, including evaluation on unseen traces.
@@ -166,8 +170,32 @@ class Config:
         return self.vgae.d_latent
 
     @property
+    def ar_only(self):
+        if self.objective not in ("ar", "pareto"):
+            raise ValueError(f"Unknown objective: {self.objective}")
+        return self.objective == "ar"
+
+    @property
+    def d_preference(self):
+        return 0 if self.ar_only else 2
+
+    @property
+    def n_objectives(self):
+        return 1 if self.ar_only else 2
+
+    def restore_future_config(self, arch):
+        # Pre-AR checkpoints always used two preference inputs and two heads.
+        self.objective = arch.get("objective", "pareto")
+        self.vgae.d_in = arch.get("d_in", 8)
+        self.future_wait = arch.get("future_wait", False)
+        self.candidate_ratios = arch.get("candidate_ratios", False)
+        self.future_horizon = arch.get("future_horizon", 5)
+        self.reward.wait_penalty = arch.get("wait_penalty", 0.10)
+
+    @property
     def d_node_repr(self) -> int:
-        return self.vgae.d_in if self.train.ablation_mode == "HRL-noVGAE" else self.vgae.d_latent
+        base = self.vgae.d_in if self.train.ablation_mode == "HRL-noVGAE" else self.vgae.d_latent
+        return base + (8 if self.future_wait else 0)
 
     @property
     def d_global(self) -> int:
@@ -175,21 +203,25 @@ class Config:
 
     @property
     def d_sfc_full(self) -> int:
-        return 2 * self.d_node_repr + self.qnet.d_sfc
+        return 2 * self.d_node_repr + self.qnet.d_sfc + int(self.future_wait)
+
+    @property
+    def d_vnf(self) -> int:
+        return 6 if self.candidate_ratios else self.qnet.d_vnf
 
     @property
     def d_ll_input(self) -> int:
         return (
             self.d_global
             + 2 * self.d_node_repr
-            + self.qnet.d_vnf
+            + self.d_vnf
             + self.d_sfc_full
-            + 2
+            + self.d_preference
         )
 
     @property
     def d_hl_input(self) -> int:
-        return self.d_global + self.d_sfc_full + 2
+        return self.d_global + self.d_sfc_full + self.d_preference
 
     @property
     def sfc_quota_per_timestep(self) -> int:

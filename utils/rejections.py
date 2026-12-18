@@ -31,7 +31,7 @@ class RejectionLog:
         fields = [*common, "episode", "file", "sfc_id", "arrival", "decision_time", "deadline",
                   "length", "arrivals_in_slot", "reason", "stage", "vnf_index", "stage_start",
                   "servers", "after_cpu", "after_ram", "after_hdd", "after_stage",
-                  "after_destination", "candidate_failures"]
+                  "after_destination", "candidate_failures", "waited"]
         with self.details.open("a" if self.started else "w", newline="", encoding="utf-8") as handle:
             writer = csv.DictWriter(handle, fieldnames=fields)
             if not self.started:

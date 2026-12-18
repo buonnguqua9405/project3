@@ -8,6 +8,7 @@ import torch.optim as optim
 from config import Config
 from models import HLSharedQScorer
 from utils.pareto import ParetoScalarizer
+from .ar import train_ar
 
 
 class HLReplayBuffer:
@@ -42,6 +43,9 @@ class HLReplayBuffer:
             )
         )
 
+    def push_ar(self, state, following, reward, done):
+        self.buf.append((state, following, float(reward), done))
+
     def sample(self, batch_size: int):
         return random.sample(self.buf, batch_size)
 
@@ -63,12 +67,46 @@ class HLAgent:
         self.optimizer = optim.Adam(self.q_net.parameters(), lr=cfg.qnet.lr)
         self.buffer = HLReplayBuffer(cfg.qnet.hl_buffer_size)
 
+        self.wait_buffer = deque(maxlen=cfg.qnet.hl_buffer_size)
+
+    def choose_wait(self, env, sfc, z_global, sfc_feat, pareto_w, train):
+        """Return the WAIT context or None for immediate rejection."""
+        if not env.can_wait(sfc):
+            return None
+        original = env.failure_context
+        try:
+            _, options = env.placement_options(sfc.source, sfc, 0, env.t + 1, [sfc.source])
+        finally:
+            env.failure_context = original
+        if not options:
+            return None
+        extra = z_global.new_tensor([
+            len(options) / max(1, len(env._server_nodes)),
+            (sfc.deadline - env.t - 1) / (sfc.deadline - sfc.arrival_time),
+        ])
+        features = [z_global, sfc_feat]
+        if not self.cfg.ar_only:
+            features.append(pareto_w)
+        context = torch.cat([*features, extra]).detach()
+        if train and random.random() < self.epsilon:
+            wait = random.random() < 0.5
+        else:
+            with torch.no_grad():
+                predicted = self.q_net.wait_head(context)
+                if self.cfg.ar_only:
+                    # A rejection yields zero. A tie permits exploration of a feasible retry.
+                    wait = predicted.item() >= 0
+                else:
+                    reject = predicted.new_tensor(self.cfg.pareto.failure_penalty_vector())
+                    wait = torch.dot(predicted - self.cfg.reward.wait_penalty - reject, pareto_w).item() > 0
+        return context.cpu() if wait else None
+
     def select_sfc(
         self,
         z_global: torch.Tensor,
         queue: List,
         t: int,
-        pareto_w: torch.Tensor,
+        pareto_w: torch.Tensor | None = None,
         z_nodes: Optional[torch.Tensor] = None,
         env=None,
     ) -> Optional[Tuple[int, Any]]:
@@ -106,27 +144,37 @@ class HLAgent:
                 sfc_feats_np = np.stack([queue[i].to_feature_vector(t) for i in valid_indices]).astype(np.float32)
                 sfc_feats_t = torch.from_numpy(sfc_feats_np).to(self.device)
             zg_exp = z_global.unsqueeze(0).expand(m, -1)
-            pw_exp = pareto_w.unsqueeze(0).expand(m, -1)
+            pw_exp = None if self.cfg.ar_only else pareto_w.unsqueeze(0).expand(m, -1)
             q_vecs = self.q_net(zg_exp, sfc_feats_t, pw_exp)
             q_np = q_vecs.cpu().numpy()
 
-        w_np = pareto_w.detach().cpu().numpy()
-        scores = ParetoScalarizer.scalarize_q(q_np, w_np)
+        scores = (q_np[:, 0] if self.cfg.ar_only else
+                  ParetoScalarizer.scalarize_q(q_np, pareto_w.detach().cpu().numpy()))
         best_score = float(np.max(scores))
         tied = np.flatnonzero(scores >= best_score - 1e-12)
         best_local = int(tied[0]) if len(tied) == 1 else int(self._tie_rng.choice(tied.tolist()))
         best_idx = valid_indices[best_local]
         return best_idx, queue[best_idx]
 
+    @staticmethod
+    def _expand_next(state):
+        graph, sfcs = state
+        return graph.expand(len(sfcs), -1), sfcs
+
     def store_transition(self, *args, **kwargs):
-        self.buffer.push(*args, **kwargs)
+        if self.cfg.ar_only:
+            self.buffer.push_ar(*args, **kwargs)
+        else:
+            self.buffer.push(*args, **kwargs)
 
     def train_step(self) -> Optional[float]:
-        min_buf = min(self.cfg.qnet.batch_size, self.cfg.qnet.hl_buffer_size // 10)
+        min_buf = self.cfg.qnet.batch_size
         if len(self.buffer) < min_buf:
             return None
 
         batch = self.buffer.sample(self.cfg.qnet.batch_size)
+        if self.cfg.ar_only:
+            return train_ar(self, batch, self._expand_next, placement=False)
         (
             z_globals,
             sfc_feats,
@@ -194,6 +242,12 @@ class HLAgent:
 
         target_t = torch.from_numpy(target_q_vecs).to(self.device)
         loss = nn.MSELoss()(current_q, target_t)
+        if self.wait_buffer:
+            # The one allowed retry terminates this binary decision. No bootstrap.
+            samples = random.sample(self.wait_buffer, min(len(batch), len(self.wait_buffer)))
+            contexts, outcomes = zip(*samples)
+            predicted = self.q_net.wait_head(torch.stack(contexts).to(self.device))
+            loss = loss + nn.functional.mse_loss(predicted, torch.stack(outcomes).to(self.device))
         self.optimizer.zero_grad(set_to_none=True)
         loss.backward()
         nn.utils.clip_grad_norm_(self.q_net.parameters(), 10.0)

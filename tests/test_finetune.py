@@ -37,7 +37,7 @@ class FineTuneTests(unittest.TestCase):
             train.main()
 
     def test_transfer_resets_training_state_and_syncs_targets(self):
-        cfg = train.Config()
+        cfg = train.Config(objective="pareto")
         cpu = torch.device("cpu")
         scales = dict(cfg.normalization_scales(), bandwidth=123.0)
         source = dict(vgae=train.MNVGAE(cfg).state_dict(), normalization_scales=scales,

@@ -239,13 +239,11 @@ def _choose_close_node(G: nx.Graph, current: int, candidates: list, rng: np.rand
     """
     if not candidates:
         return None
-    dists = []
-    for n in candidates:
-        try:
-            d = nx.shortest_path_length(G, current, n)
-        except nx.NetworkXNoPath:
-            d = 1e9
-        dists.append(float(d))
+    # Generator graphs change resource balances, never their unweighted adjacency.
+    distances = G.graph.setdefault("_hop_cache", {})
+    if current not in distances:
+        distances[current] = dict(nx.single_source_shortest_path_length(G, current))
+    dists = [float(distances[current].get(n, 1e9)) for n in candidates]
     max_d = max(dists)
     weights = np.array([max_d - d + 1.0 for d in dists], dtype=np.float64)
     w = np.clip(weights, 1e-9, None)
@@ -258,10 +256,14 @@ def _choose_close_node(G: nx.Graph, current: int, candidates: list, rng: np.rand
 def _create_path(G: nx.Graph, src: int, dst: int, rng: np.random.Generator, k: int = 5):
     if src == dst:
         return [src]
-    try:
-        paths = list(islice(nx.shortest_simple_paths(G, src, dst), k))
-    except (nx.NetworkXNoPath, nx.NodeNotFound):
-        return None
+    routes = G.graph.setdefault("_path_cache", {})
+    key = (src, dst, k)
+    if key not in routes:
+        try:
+            routes[key] = list(islice(nx.shortest_simple_paths(G, src, dst), k))
+        except (nx.NetworkXNoPath, nx.NodeNotFound):
+            return None
+    paths = routes[key]
     if not paths:
         return None
     return list(paths[int(rng.integers(0, len(paths)))])
@@ -383,6 +385,7 @@ def generate_requests(
     segments: int = None,
     scheme: str = "easy",
     min_segments: int = 1,
+    routing_cache: dict = None,
     **_ignored,
 ) -> list:
     """Baseline generate_requests: Poisson arrivals, Exponential start, feasible SFC."""
@@ -392,6 +395,11 @@ def generate_requests(
         raise ValueError("Expected 1 <= min_segments <= segments")
     random_rate = _SCHEME_RANDOM_RATE.get(scheme, 0.0)
     G0 = _build_work_graph(V, E)
+    if routing_cache is not None:
+        # Preserve neighbor order because it breaks ties between equal-length paths.
+        signature = tuple((u, tuple(G0[u])) for u in G0)
+        caches = routing_cache.setdefault(signature, {"_hop_cache": {}, "_path_cache": {}})
+        G0.graph.update(caches)
     manager = _GenManager(G0)
     base_manager = _GenManager(G0.copy())
 

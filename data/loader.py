@@ -5,6 +5,7 @@ import os
 import glob
 import hashlib
 import bisect
+from functools import lru_cache
 from typing import List, Tuple, Dict
 import numpy as np
 import networkx as nx
@@ -148,7 +149,50 @@ def parse_episode(path: str) -> Tuple[nx.Graph, List[SFCRequest], List[Dict], st
     return G, requests, F_raw, topology_id
 
 
+@lru_cache(maxsize=256)
+def structural_features(n, links):
+    """Cache by actual adjacency and delays, including validation edge masks."""
+    graph = nx.Graph()
+    graph.add_nodes_from(range(n))
+    graph.add_weighted_edges_from(links)
+    between = nx.betweenness_centrality(graph, weight=None)
+    close = nx.closeness_centrality(graph)
+    cluster = nx.clustering(graph)
+    scale = max(1e-9, max((d for _, _, d in links), default=0))
+    return np.array([
+        [graph.degree(u) / max(n - 1, 1), between[u], close[u], cluster[u],
+         sum(e["weight"] for e in graph[u].values()) / max(1, graph.degree(u)) / scale]
+        for u in range(n)], dtype=np.float32)
+
+
+def _features16(graph, t):
+    n = len(graph)
+    x = np.zeros((n, 16), dtype=np.float32)
+    for u, nd in graph.nodes(data=True):
+        for i, name in enumerate(("cpu", "ram", "hdd")):
+            total = nd.get(name + "_total", 0.)
+            if total > 0:
+                x[u, i] = _query_sparse(nd.get(f"_{name}_times", [0.]),
+                                        nd.get(f"_{name}_values", [total]), t) / total
+                x[u, i + 3] = total
+        x[u, 12:15] = nd["is_function_node"], nd.get("proc_delay", 0.), nd.get("cost_cpu", 0.)
+    for j in (3, 4, 5, 13, 14):
+        x[:, j] /= max(float(x[:, j].max()), 1e-9)
+    links = []
+    for u, v, edge in graph.edges(data=True):
+        links.append((u, v, float(edge["delay"])))
+    x[:, [8, 9, 10, 11, 15]] = structural_features(n, tuple(links))
+    for u in graph:
+        free = [_query_sparse(e.get("_bw_times", [0.]), e.get("_bw_values", [e["bw_total"]]), t)
+                / e["bw_total"] for e in graph[u].values()]
+        if free:
+            x[u, 6:8] = sum(free) / len(free), min(free)
+    return x
+
+
 def get_node_features_from_graph(G: nx.Graph, d_in: int = 8, t: float = 0.0) -> np.ndarray:
+    if d_in == 16:
+        return _features16(G, t)
     nodes = sorted(G.nodes())
     n = len(nodes)
     node_idx = {u: i for i, u in enumerate(nodes)}

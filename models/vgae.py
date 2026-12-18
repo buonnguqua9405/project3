@@ -9,7 +9,7 @@ warnings.filterwarnings(
     message=r".*torch\.jit\.script.*",
 )
 
-from torch_geometric.nn import GCNConv
+from torch_geometric.nn import GCNConv, global_max_pool, global_mean_pool
 from config import Config
 
 class MNVGAE(nn.Module):
@@ -47,10 +47,14 @@ class MNVGAE(nn.Module):
         edge_index: torch.Tensor,
         graph_id=None,
         update_temporal: bool = True,
+        batch: torch.Tensor | None = None,
     ):
         mu, logvar = self.encode(x, edge_index)
         z_nodes = self.reparameterize(mu, logvar)
-        z_global = torch.cat([z_nodes.mean(dim=0), z_nodes.max(dim=0).values], dim=-1)
+        if batch is None:
+            z_global = torch.cat([z_nodes.mean(dim=0), z_nodes.max(dim=0).values], dim=-1)
+        else:
+            z_global = torch.cat([global_mean_pool(z_nodes, batch), global_max_pool(z_nodes, batch)], dim=-1)
 
         if self.temporal_enabled and graph_id is not None:
             prev = self._graph_states.get(graph_id, z_global.detach())

@@ -205,11 +205,14 @@ def _load_checkpoint(checkpoint: str, cfg: Config, device: torch.device):
     ckpt = torch.load(checkpoint, map_location=device)
     cfg.saved_scales = ckpt.get("normalization_scales")
     arch = ckpt.get("arch_cfg")
+    cfg.restore_future_config(arch or {})
+    if cfg.future_wait and cfg.train.ablation_mode != "HRL-VGAE":
+        raise ValueError("Future WAIT checkpoints require --ablation HRL-VGAE")
     if arch:
         mismatches = [
             f"{k}: ckpt={arch[k]} != cfg={v}"
             for k, v in [("d_in", cfg.vgae.d_in), ("d_latent", cfg.vgae.d_latent),
-                         ("d_sfc", cfg.qnet.d_sfc), ("d_vnf", cfg.qnet.d_vnf),
+                         ("d_sfc", cfg.qnet.d_sfc), ("d_vnf", cfg.d_vnf),
                          ("d_hl_input", cfg.d_hl_input), ("d_ll_input", cfg.d_ll_input)]
             if k in arch and arch[k] != v
         ]
@@ -242,6 +245,8 @@ def _load_checkpoint(checkpoint: str, cfg: Config, device: torch.device):
         raise ValueError(f"Incompatible LL checkpoint {checkpoint}: {e}") from e
     ll_agent.epsilon = 0.0
 
+    if cfg.ar_only:
+        return vgae, hl_agent, ll_agent, None
     scalarizer = ParetoScalarizer(cfg)
     scalarizer.w_accept = float(ckpt.get("w_accept", 0.5))
     scalarizer.w_cost = float(ckpt.get("w_cost", 0.5))
@@ -260,17 +265,18 @@ def _eval_ar_cost(args):
         args.checkpoint, cfg, device
     )
 
-    w_acc = float(scalarizer.w_accept)
-    w_cost = float(scalarizer.w_cost)
-    print(
-        f"[ar-cost] using checkpoint weights: w_accept={w_acc:.4f}  w_cost={w_cost:.4f}",
-        flush=True,
-    )
-
-    rejection_log = RejectionLog(args.ar_cost_out or args.pareto_out)
+    ar_only = cfg.ar_only or args.ar_only
+    if ar_only:
+        out_path = args.ar_out or args.ar_cost_out or "ar_results.json"
+    else:
+        out_path = args.ar_cost_out or args.pareto_out
+        print(f"[ar-cost] w_accept={scalarizer.w_accept:.4f}  w_cost={scalarizer.w_cost:.4f}")
+    if args.max_episodes is None and not ar_only:
+        args.max_episodes = 10
+    rejection_log = RejectionLog(out_path)
     paths = _resolve_episode_paths(args)
     if not paths:
-        print(f"[ar-cost] WARNING: no episodes found under data-dir={args.data_dir}")
+        raise ValueError(f"No episodes found under {args.data_dir}")
 
     results = []
     with torch.no_grad():
@@ -296,44 +302,31 @@ def _eval_ar_cost(args):
             rejection_log.record(env, path, 0, "evaluation", episode)
             accepted = int(stats.get("accepted", 0))
             rejected = int(stats.get("rejected", 0))
-            deploy_cost = float(stats["total_deploy_cost"])
-            avg_cost_per_accepted = deploy_cost / accepted if accepted > 0 else 0.0
             entry = {
-                "w_accept": w_acc,
-                "w_cost": w_cost,
                 "acc_ratio": float(stats["acceptance_ratio"]),
-                "deploy_cost": deploy_cost,
-                "avg_cost_per_accepted": avg_cost_per_accepted,
-                "accepted": accepted,
-                "rejected": rejected,
-                "path": path,
-                "ablation": cfg.train.ablation_mode,
-                "seed": int(cfg.train.seed),
+                "accepted": accepted, "rejected": rejected,
+                "wait_count": stats["wait_count"], "wait_success": stats["wait_success"],
+                "path": path, "ablation": cfg.train.ablation_mode,
+                "seed": int(cfg.train.seed), "objective": cfg.objective,
             }
+            if not ar_only:
+                entry.update(w_accept=scalarizer.w_accept, w_cost=scalarizer.w_cost,
+                             deploy_cost=stats["total_deploy_cost"],
+                             avg_cost_per_accepted=stats["avg_cost_per_accepted"])
             results.append(entry)
-            print(
-                f"  {os.path.basename(path)}  AR={entry['acc_ratio']:.4f}  "
-                f"cost={entry['deploy_cost']:.2f}  "
-                f"acc={entry['accepted']} rej={entry['rejected']}",
-                flush=True,
-            )
+            print(f"  {os.path.basename(path)}  AR={entry['acc_ratio']:.4f}  "
+                  f"acc={accepted} rej={rejected}", flush=True)
 
     rejection_log.flush()
-    out_path = args.ar_cost_out or args.pareto_out
     _ensure_parent(out_path)
     with open(out_path, "w") as f:
         json.dump(results, f, indent=2)
-
-    if results:
-        mean_ar = float(np.mean([e["acc_ratio"] for e in results]))
-        mean_cost = float(np.mean([e["deploy_cost"] for e in results]))
-        print(
-            f"[ar-cost] n={len(results)}  mean_AR={mean_ar:.4f}  "
-            f"mean_cost={mean_cost:.2f}  saved to {out_path}",
-            flush=True,
-        )
-    else:
-        print(f"[ar-cost] n=0  saved to {out_path}", flush=True)
+    mean_ar = float(np.mean([e["acc_ratio"] for e in results]))
+    accepted = sum(e["accepted"] for e in results)
+    total = accepted + sum(e["rejected"] for e in results)
+    extra = "" if ar_only else f"mean_cost={np.mean([e['deploy_cost'] for e in results]):.2f}  "
+    print(f"n={len(results)}  mean_AR={mean_ar:.4f}  pooled_AR={accepted / max(1, total):.4f}  "
+          f"accepted={accepted}/{total}  {extra}saved to {out_path}", flush=True)
 
 
 def _scan_pareto(args):
@@ -348,6 +341,8 @@ def _scan_pareto(args):
         args.checkpoint, cfg, device
     )
 
+    if cfg.ar_only:
+        raise ValueError("AR checkpoints have no Pareto weights. Use --ar-only.")
     paths = _resolve_episode_paths(args)
     if not paths:
         print(f"[pareto] WARNING: no episodes found under data-dir={args.data_dir}")
@@ -433,6 +428,8 @@ def _scan_pareto(args):
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--ar-only", action="store_true", help="Evaluate acceptance ratio without cost metrics")
+    parser.add_argument("--ar-out", help="JSON output for AR evaluation")
     parser.add_argument("--scan-json", type=str, default="pareto_front.json")
     parser.add_argument("--out", type=str, default="hv_result.json")
     parser.add_argument("--eps", type=float, default=1e-2)
@@ -452,7 +449,8 @@ def main():
     parser.add_argument("--episodes", type=str, nargs="+", default=None)
     parser.add_argument("--recursive", action="store_true")
     parser.add_argument("--pareto-points", type=int, default=11)
-    parser.add_argument("--max-episodes", type=int, default=10)
+    parser.add_argument("--max-episodes", type=int, default=None,
+                        help="Episode limit (default all for AR, 10 for legacy evaluation)")
     parser.add_argument("--pareto-out", type=str, default="pareto_front.json")
     parser.add_argument(
         "--ar-cost-out",
@@ -477,7 +475,11 @@ def main():
     if args.ref_acc is not None and args.ref_cost is not None:
         ref_pt = np.array([args.ref_acc, -args.ref_cost], dtype=np.float64)
 
-    if args.ar_cost_only:
+    if args.ar_only and (args.pareto_scan or args.compute_hv or args.ar_cost_only):
+        parser.error("--ar-only cannot be combined with Pareto or cost evaluation")
+    if args.pareto_scan and args.max_episodes is None:
+        args.max_episodes = 10
+    if args.ar_cost_only or args.ar_only:
         _eval_ar_cost(args)
     elif args.pareto_scan:
         _scan_pareto(args)

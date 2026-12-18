@@ -1,5 +1,6 @@
 import argparse
 from collections import Counter
+from dataclasses import replace
 import os
 import random
 import sys
@@ -14,7 +15,7 @@ warnings.filterwarnings(
 
 import numpy as np
 import torch
-import torch.nn.functional as F
+from utils.vgae_loss import recon_loss_sampled as _compute_recon_loss_sampled
 from torch import optim
 
 from agents import HLAgent, LLAgent
@@ -99,17 +100,18 @@ def encode_graph(vgae, env, device, cfg=None, update_temporal=True, t=None):
     vgae.eval()
     with torch.inference_mode():
         z_nodes, z_global, mu, logvar = vgae(x, ei, graph_id=env.topology_id, update_temporal=update_temporal)
+    if cfg is not None and cfg.future_wait:
+        # Late fusion keeps VGAE reconstruction and latent dimensions unchanged.
+        future = torch.from_numpy(env.future_features(env.t if t is None else t)).to(device)
+        z_nodes = torch.cat((z_nodes, future), dim=-1)
+        z_global = torch.cat((z_global, future.mean(0), future.amax(0)), dim=-1)
     return z_nodes.detach(), z_global.detach(), x, ei, mu, logvar
 
 
-def build_vnf_feature(vnf, cfg, device, env=None):
-    cpu_norm = env.get_vnf_cpu_norm(vnf) if env is not None else float(np.clip(vnf.cpu_req / max(1e-6, cfg.network.cpu_capacity_mips), 0.0, 1.0))
-    return torch.tensor([cpu_norm], dtype=torch.float32, device=device)
-
-
-def build_vnf_feature_cpu(vnf, cfg, env=None) -> torch.Tensor:
-    cpu_norm = env.get_vnf_cpu_norm(vnf) if env is not None else float(np.clip(vnf.cpu_req / max(1e-6, cfg.network.cpu_capacity_mips), 0.0, 1.0))
-    return torch.tensor([cpu_norm], dtype=torch.float32)
+def build_vnf_feature_cpu(vnf, env, start, placements) -> torch.Tensor:
+    if env.cfg.candidate_ratios:
+        return torch.from_numpy(env.candidate_resource_ratios(vnf, start, placements))
+    return torch.tensor([env.get_vnf_cpu_norm(vnf)], dtype=torch.float32)
 
 
 def build_sfc_feature(sfc, t: float, z_nodes: torch.Tensor, env: NFVEnvironment, device: torch.device) -> torch.Tensor:
@@ -123,21 +125,25 @@ def build_sfc_feature_cpu(sfc, t: float, z_nodes_cpu: torch.Tensor, env: NFVEnvi
     return torch.cat([z_nodes_cpu[sfc.source], z_nodes_cpu[sfc.dest], torch.from_numpy(scalars)], dim=-1)
 
 
-def _compute_recon_loss_sampled(z_nodes, edge_index, num_nodes, neg_ratio, device):
-    num_pos = edge_index.shape[1]
-    if num_pos == 0:
-        return torch.tensor(0.0, device=device)
-    pos_score = (z_nodes[edge_index[0]] * z_nodes[edge_index[1]]).sum(dim=-1)
-    num_neg = max(1, int(num_pos * neg_ratio))
-    neg_src = torch.randint(0, num_nodes, (num_neg,), device=device)
-    neg_dst = torch.randint(0, num_nodes, (num_neg,), device=device)
-    neg_score = (z_nodes[neg_src] * z_nodes[neg_dst]).sum(dim=-1)
-    return F.binary_cross_entropy_with_logits(pos_score, torch.ones_like(pos_score)) + \
-           F.binary_cross_entropy_with_logits(neg_score, torch.zeros_like(neg_score))
-
-
 def _build_reward_vec_2obj(r_perf: float, r_cost: float) -> np.ndarray:
     return np.array([r_perf, r_cost], dtype=np.float32)
+
+
+def _expand_policy_input(state, model, level, cfg):
+    """Insert zero columns beside each old embedding without shifting scalar weights."""
+    key = "trunk.0.weight" if level == "hl" else "shared.0.weight"
+    d = cfg.vgae.d_latent
+    blocks = [(2 * d, 16)]  # global mean and max
+    if level == "ll":
+        blocks.extend([(d, 8), (d, 8), (cfg.d_vnf, 0)])  # previous, candidate, VNF
+    blocks.extend([(d, 8), (d, 8), (cfg.qnet.d_sfc, 1), (cfg.d_preference, 0)])  # source, destination, scalars
+    columns = []
+    for size, extra in blocks:
+        columns.extend([True] * size + [False] * extra)
+    expanded = state[key].new_zeros((state[key].size(0), len(columns)))
+    expanded[:, columns] = state[key]
+    new_head = {k: v for k, v in model.state_dict().items() if k.startswith("wait_head.")}
+    return {**state, key: expanded, **new_head}
 
 
 def _validate_ckpt_arch(ckpt: dict, cfg: Config, *, check_rl: bool = True):
@@ -145,7 +151,7 @@ def _validate_ckpt_arch(ckpt: dict, cfg: Config, *, check_rl: bool = True):
     if arch:
         checks = [("d_in", cfg.vgae.d_in), ("d_latent", cfg.vgae.d_latent)]
         if check_rl:
-            checks.extend([("d_sfc", cfg.qnet.d_sfc), ("d_vnf", cfg.qnet.d_vnf),
+            checks.extend([("objective", cfg.objective), ("d_sfc", cfg.qnet.d_sfc), ("d_vnf", cfg.d_vnf),
                            ("d_hl_input", cfg.d_hl_input), ("d_ll_input", cfg.d_ll_input)])
         mismatches = [f"{k}: ckpt={arch[k]} != cfg={v}" for k, v in checks if k in arch and arch[k] != v]
         if mismatches:
@@ -157,7 +163,14 @@ def _validate_ckpt_arch(ckpt: dict, cfg: Config, *, check_rl: bool = True):
 
 def _load_policy(ckpt, cfg, env, vgae, hl_agent, ll_agent, scalarizer, *, resume):
     """Restore the policy, including the feature scales and Pareto inputs it uses."""
-    _validate_ckpt_arch(ckpt, cfg, check_rl=True)
+    arch = ckpt.get("arch_cfg") or {}
+    old_cfg = replace(cfg, future_wait=arch.get("future_wait", False),
+                      candidate_ratios=arch.get("candidate_ratios", False))
+    upgrade = cfg.future_wait and not old_cfg.future_wait
+    add_ratios = cfg.candidate_ratios and not old_cfg.candidate_ratios
+    if (upgrade or add_ratios) and resume:
+        raise ValueError("Upgrading requires fine-tuning with fresh optimizers")
+    _validate_ckpt_arch(ckpt, old_cfg)
     missing = {"vgae", "hl_q", "ll_q"}.difference(ckpt)
     if missing:
         raise ValueError(f"Expected a full HRL checkpoint, missing {sorted(missing)}")
@@ -169,11 +182,21 @@ def _load_policy(ckpt, cfg, env, vgae, hl_agent, ll_agent, scalarizer, *, resume
     vgae.load_state_dict(vgae_state)
     for level, agent in (("hl", hl_agent), ("ll", ll_agent)):
         online = ckpt[f"{level}_q"]
+        if level == "ll" and add_ratios:
+            # Drop the old absolute CPU column. Preserve all other input weights.
+            w = online["shared.0.weight"]
+            offset = old_cfg.d_global + 2 * old_cfg.d_node_repr
+            new_w = torch.cat((w[:, :offset], w.new_zeros(w.size(0), cfg.d_vnf),
+                               w[:, offset + old_cfg.d_vnf:]), dim=1)
+            online = {**online, "shared.0.weight": new_w}
+        if upgrade:
+            online = _expand_policy_input(online, agent.q_net, level, cfg)
         agent.q_net.load_state_dict(online)
         target = ckpt.get(f"{level}_target_q", online) if resume else online
         agent.target_net.load_state_dict(target)
-    scalarizer.w_accept = float(ckpt.get("w_accept", scalarizer.w_accept))
-    scalarizer.w_cost = float(ckpt.get("w_cost", scalarizer.w_cost))
+    if not cfg.ar_only:
+        scalarizer.w_accept = float(ckpt.get("w_accept", scalarizer.w_accept))
+        scalarizer.w_cost = float(ckpt.get("w_cost", scalarizer.w_cost))
 
 
 def load_pretrained_vgae(vgae: MNVGAE, checkpoint_path: str, device: torch.device, cfg: Config = None) -> optim.Optimizer | None:
@@ -201,7 +224,7 @@ def run_episode(
     hl_agent: HLAgent,
     ll_agent: LLAgent,
     vgae_optimizer: optim.Optimizer | None,
-    scalarizer: ParetoScalarizer,
+    scalarizer: ParetoScalarizer | None,
     cfg: Config,
     device: torch.device,
     pareto_archive: ParetoArchive | None = None,
@@ -216,17 +239,23 @@ def run_episode(
     vgae_updates, hl_updates, ll_updates = 0, 0, 0
     sfc_vgae_count, sfc_total_count = 0, 0
     done = False
-    failure_vec = cfg.pareto.failure_penalty_vector()
+    ar = cfg.ar_only
+    if ar and (fixed_weight is not None or pareto_archive is not None):
+        raise ValueError("AR policies do not use Pareto weights or an archive")
+    failure_vec = None if ar else cfg.pareto.failure_penalty_vector()
+    pending_waits = {}
+    wait_success = 0
 
     if vgae is not None:
         vgae.reset_temporal_state(env.topology_id)
 
-    w_accept, w_cost = (
-        fixed_weight
-        if fixed_weight
-        else (scalarizer.sample_weight() if train else (scalarizer.w_accept, scalarizer.w_cost))
-    )
-    pareto_w = torch.tensor([w_accept, w_cost], dtype=torch.float32, device=device)
+    pareto_w = pareto_w_cpu = None
+    if not ar:
+        w_accept, w_cost = fixed_weight or (
+            scalarizer.sample_weight() if train else (scalarizer.w_accept, scalarizer.w_cost)
+        )
+        pareto_w = torch.tensor([w_accept, w_cost], dtype=torch.float32, device=device)
+        pareto_w_cpu = pareto_w.cpu() if train else None
 
     z_nodes, z_global, x, ei, mu, logvar = encode_graph(vgae, env, device, cfg)
     z_nodes_cpu = z_nodes.cpu() if train else None
@@ -259,12 +288,7 @@ def run_episode(
             vgae_optimizer.step()
             vgae_loss_acc += v_loss.item()
             vgae_updates += 1
-            vgae.eval()
-            with torch.inference_mode():
-                z_nodes, z_global, mu, logvar = vgae(
-                    x, ei, graph_id=env.topology_id, update_temporal=True
-                )
-            z_nodes, z_global = z_nodes.detach(), z_global.detach()
+            z_nodes, z_global, x, ei, mu, logvar = encode_graph(vgae, env, device, cfg)
             z_nodes_cpu = z_nodes.cpu() if train else None
             sfc_vgae_count = 0
 
@@ -281,41 +305,52 @@ def run_episode(
         sfc_idx, selected_sfc = hl_res
         sfc_feat = build_sfc_feature(selected_sfc, env.t, z_nodes, env, device)
         sfc_feat_cpu = sfc_feat.cpu() if train else None
-        pareto_w_cpu = pareto_w.cpu() if train else None
         ll_records, partial_allocations, embedding_failed = [], [], False
         curr_src = selected_sfc.source
         held_path = [curr_src]
         cur_t = float(env.t)
         destination = None
         failure = {}
+        wait_context = None
 
         for i in range(selected_sfc.F_k):
             vnf = selected_sfc.vnf_sequence[i]
             ll_mask_i, placements = env.placement_options(curr_src, selected_sfc, i, cur_t, held_path)
+            # Snapshot demand ratios before this allocation mutates the resource timelines.
+            vnf_feat_cpu = build_vnf_feature_cpu(vnf, env, cur_t, placements)
             if train and ll_records:
                 ll_records[-1]["next_mask"] = ll_mask_i.copy()
+                ll_records[-1]["next_vnf"] = vnf_feat_cpu
             z_prev = z_nodes[curr_src].detach()
-            vnf_feat = build_vnf_feature(vnf, cfg, device, env=env)
 
             chosen_node = ll_agent.select_node(
-                z_global, z_prev, z_nodes, vnf_feat, sfc_feat, ll_mask_i, pareto_w,
+                z_global, z_prev, z_nodes, vnf_feat_cpu.to(device), sfc_feat, ll_mask_i, pareto_w,
                 current_source=curr_src, G=env.G, k_hop=cfg.train.k_hop_explore, t=cur_t,
             )
             if chosen_node is None:
+                if cfg.future_wait and i == 0 and not placements:
+                    wait_context = hl_agent.choose_wait(
+                        env, selected_sfc, z_global, sfc_feat, pareto_w, train
+                    )
                 failure = env.failure_context
                 embedding_failed = True
                 break
 
             state_record = (
                 z_global.cpu(), z_prev.cpu(), z_nodes_cpu[chosen_node],
-                vnf_feat.cpu(), sfc_feat_cpu, pareto_w_cpu,
+                vnf_feat_cpu[chosen_node].clone() if cfg.candidate_ratios else vnf_feat_cpu,
+                sfc_feat_cpu,
             ) if train else None
+            if train and not ar:
+                state_record += (pareto_w_cpu,)
 
             path, serve_end, destination = placements[chosen_node]
             if not env.allocate(
                 chosen_node, path, vnf.cpu_req, selected_sfc.bandwidth,
                 ram_req=vnf.ram_req, hdd_req=vnf.hdd_req, t_start=cur_t, t_end=serve_end,
             ):
+                if ar and train:
+                    ll_records.append({"state": state_record})
                 failure = dict(stage="allocation", stage_start=cur_t, vnf_index=i + 1)
                 embedding_failed = True
                 break
@@ -323,12 +358,11 @@ def run_episode(
                 chosen_node, path, vnf.cpu_req, selected_sfc.bandwidth,
                 vnf.ram_req, vnf.hdd_req, cur_t, serve_end,
             ))
-            p_cost, p_delay = compute_path_cost_delay(env.G, path, cur_t)
-            load_std_step = env.get_load_std(t=cur_t)
-            ll_records.append({
-                "state": state_record, "path_cost": p_cost, "path_delay": p_delay,
-                "target_node": chosen_node, "serve_end": serve_end, "load_std": load_std_step,
-            })
+            record = {"state": state_record, "target_node": chosen_node}
+            if not ar:
+                p_cost, p_delay = compute_path_cost_delay(env.G, path, cur_t)
+                record.update(path_cost=p_cost, path_delay=p_delay, load_std=env.get_load_std(t=cur_t))
+            ll_records.append(record)
             held_path.extend(path[1:])
             curr_src = chosen_node
             cur_t = serve_end
@@ -357,29 +391,38 @@ def run_episode(
                     partial_allocations.append(
                         (selected_sfc.dest, dest_path, 0.0, selected_sfc.bandwidth, 0.0, 0.0, cur_t, dest_end)
                     )
-                    dest_cost, dest_delay = compute_path_cost_delay(env.G, dest_path, cur_t)
-                    load_std_dest = env.get_load_std(t=cur_t)
+                    if not ar:
+                        dest_cost, dest_delay = compute_path_cost_delay(env.G, dest_path, cur_t)
+                        load_std_dest = env.get_load_std(t=cur_t)
                 else:
                     failure = dict(stage="destination", stage_start=cur_t)
                     embedding_failed = True
             if not embedding_failed:
-                deploy_cost = total_deploy_cost(env.G, partial_allocations, cfg)
+                deploy_cost = 0.0 if ar else total_deploy_cost(env.G, partial_allocations, cfg)
                 embedding_failed = not env.commit_sfc(selected_sfc, partial_allocations, deploy_cost)
 
         sfc_total_count += 1
 
-        if embedding_failed:
+        if wait_context is not None:
+            env.defer_sfc(selected_sfc)
+            pending_waits[selected_sfc.sfc_id] = wait_context
+            r_H = 0.0 if ar else -cfg.reward.wait_penalty
+            if not ar:
+                hl_reward_vec = _build_reward_vec_2obj(r_H, r_H)
+        elif embedding_failed:
             env.remove_sfc_from_queue(selected_sfc)
             env.reject_sfc(selected_sfc, partial_allocations, **failure)
 
             if partial_allocations:
                 z_nodes, z_global, z_nodes_cpu, x, ei = pre_sfc_state
 
-            hl_reward_vec = failure_vec.copy()
-            r_H = scalarizer.scalarize(float(failure_vec[0]), float(failure_vec[1]), w_accept, w_cost)
+            r_H = 0.0
+            if not ar:
+                hl_reward_vec = failure_vec.copy()
+                r_H = scalarizer.scalarize(float(failure_vec[0]), float(failure_vec[1]), w_accept, w_cost)
 
             if train and ll_records:
-                ll_fail_vec = failure_vec / max(1, len(ll_records))
+                ll_fail_vec = 0.0 if ar else failure_vec / max(1, len(ll_records))
                 for rec in ll_records:
                     ll_agent.store_transition(rec["state"], None, ll_fail_vec, 1.0)
 
@@ -392,54 +435,59 @@ def run_episode(
             )
             z_nodes_cpu = z_nodes.cpu() if train else None
 
-            n_steps = selected_sfc.F_k + 1
-            dl_budget = max(1.0, float(selected_sfc.deadline - selected_sfc.arrival_time))
-            hop_ref = max(1.0, env._mean_hop_dist)
-            w_q_sum = max(1e-6, cfg.reward.alpha + cfg.reward.beta + cfg.reward.gamma_load)
-            for rec in ll_records:
-                q_pen = (
-                    cfg.reward.alpha * min(1.0, rec["path_cost"] / hop_ref)
-                    + cfg.reward.beta * min(1.0, rec["path_delay"] / dl_budget)
-                    + cfg.reward.gamma_load * min(1.0, 2.0 * rec["load_std"])
+            if ar:
+                # Exactly one point per committed request, even after a retry.
+                r_H = 1.0
+                ep_ll_r += float(bool(ll_records))
+            else:
+                n_steps = selected_sfc.F_k + 1
+                dl_budget = max(1.0, float(selected_sfc.deadline - selected_sfc.arrival_time))
+                hop_ref = max(1.0, env._mean_hop_dist)
+                w_q_sum = max(1e-6, cfg.reward.alpha + cfg.reward.beta + cfg.reward.gamma_load)
+                for rec in ll_records:
+                    q_pen = (
+                        cfg.reward.alpha * min(1.0, rec["path_cost"] / hop_ref)
+                        + cfg.reward.beta * min(1.0, rec["path_delay"] / dl_budget)
+                        + cfg.reward.gamma_load * min(1.0, 2.0 * rec["load_std"])
+                    ) / w_q_sum
+                    rec["r_quality"] = float(np.clip(1.0 - q_pen, 0.0, 1.0))
+                q_pen_dest = (
+                    cfg.reward.alpha * min(1.0, dest_cost / hop_ref)
+                    + cfg.reward.beta * min(1.0, dest_delay / dl_budget)
+                    + cfg.reward.gamma_load * min(1.0, 2.0 * load_std_dest)
                 ) / w_q_sum
-                rec["r_quality"] = float(np.clip(1.0 - q_pen, 0.0, 1.0))
-            q_pen_dest = (
-                cfg.reward.alpha * min(1.0, dest_cost / hop_ref)
-                + cfg.reward.beta * min(1.0, dest_delay / dl_budget)
-                + cfg.reward.gamma_load * min(1.0, 2.0 * load_std_dest)
-            ) / w_q_sum
-            r_dest = float(np.clip(1.0 - q_pen_dest, 0.0, 1.0))
-            r_bar_quality = (sum(r["r_quality"] for r in ll_records) + r_dest) / n_steps
+                r_dest = float(np.clip(1.0 - q_pen_dest, 0.0, 1.0))
+                r_bar_quality = (sum(r["r_quality"] for r in ll_records) + r_dest) / n_steps
 
-            revenue = env.norm_revenue(selected_sfc)
-            norm_rev = float(np.clip(revenue / max(1e-6, env._max_norm_revenue), 0.0, 1.0))
-            norm_urg = float(np.clip(selected_sfc.urgency(env.t), 0.0, 1.0))
-            r_acc_c = float(
-                np.clip(
-                    (norm_rev + cfg.reward.theta * norm_urg + cfg.reward.lambda_L * r_bar_quality)
-                    / max(1e-6, 1.0 + cfg.reward.theta + cfg.reward.lambda_L),
-                    0.0,
-                    1.0,
+                revenue = env.norm_revenue(selected_sfc)
+                norm_rev = float(np.clip(revenue / max(1e-6, env._max_norm_revenue), 0.0, 1.0))
+                norm_urg = float(np.clip(selected_sfc.urgency(env.t), 0.0, 1.0))
+                r_acc_c = float(
+                    np.clip(
+                        (norm_rev + cfg.reward.theta * norm_urg + cfg.reward.lambda_L * r_bar_quality)
+                        / max(1e-6, 1.0 + cfg.reward.theta + cfg.reward.lambda_L),
+                        0.0,
+                        1.0,
+                    )
                 )
-            )
-            max_sfc_cost = env.estimate_sfc_max_cost(selected_sfc)
-            norm_cost = float(np.clip(deploy_cost / max_sfc_cost, 0.0, 1.0))
-            r_cost_c = float(1.0 - norm_cost)
-            hl_reward_vec = _build_reward_vec_2obj(r_acc_c, r_cost_c)
-            r_H = scalarizer.scalarize(r_acc_c, r_cost_c, w_accept, w_cost)
-            scalarizer.update_utopia(r_acc_c, r_cost_c)
-            ep_r_acc += r_acc_c
-            ep_r_cost += r_cost_c
-            ep_ll_r += r_bar_quality
+                max_sfc_cost = env.estimate_sfc_max_cost(selected_sfc)
+                norm_cost = float(np.clip(deploy_cost / max_sfc_cost, 0.0, 1.0))
+                r_cost_c = float(1.0 - norm_cost)
+                hl_reward_vec = _build_reward_vec_2obj(r_acc_c, r_cost_c)
+                r_H = scalarizer.scalarize(r_acc_c, r_cost_c, w_accept, w_cost)
+                scalarizer.update_utopia(r_acc_c, r_cost_c)
+                ep_r_acc += r_acc_c
+                ep_r_cost += r_cost_c
+                ep_ll_r += r_bar_quality
 
             if tracker:
                 hops = sum(len(item[1]) - 1 for item in partial_allocations)
-                tracker.record_sfc_success(hops, revenue)
+                tracker.record_sfc_success(hops, 0.0 if ar else revenue)
 
             if train:
                 for k, cur_rec in enumerate(ll_records):
                     is_term = k == len(ll_records) - 1
-                    r_vec = _build_reward_vec_2obj(
+                    r_vec = float(is_term) if ar else _build_reward_vec_2obj(
                         cur_rec["r_quality"], r_cost_c
                     )
                     next_s = (
@@ -449,14 +497,20 @@ def run_episode(
                             cur_rec["next_z_global"],
                             cur_rec["next_z_nodes"][cur_rec["target_node"]],
                             cur_rec["next_z_nodes"],
-                            build_vnf_feature_cpu(selected_sfc.vnf_sequence[k + 1], cfg, env=env),
+                            cur_rec["next_vnf"],
                             sfc_feat_cpu,
                             cur_rec["next_mask"],
-                            pareto_w_cpu,
                         )
                     )
+                    if next_s is not None and not ar:
+                        next_s += (pareto_w_cpu,)
                     ll_agent.store_transition(cur_rec["state"], next_s, r_vec, float(is_term))
 
+        if wait_context is None and selected_sfc.sfc_id in pending_waits:
+            context = pending_waits.pop(selected_sfc.sfc_id)
+            wait_success += int(not embedding_failed)
+            if train:
+                hl_agent.wait_buffer.append((context, r_H if ar else torch.from_numpy(hl_reward_vec.copy())))
         ep_hl_r += r_H
         # Replay must reference the next decision, including across idle periods.
         if not env.queue:
@@ -472,11 +526,15 @@ def run_episode(
                 build_sfc_feature_cpu(q, env.t, z_nodes_cpu, env)
                 for q in next_sfcs
             ]
-            hl_agent.store_transition(
-                prev_hl_z_global, sfc_feat_cpu, pareto_w_cpu, sfc_idx, hl_reward_vec,
-                z_global.cpu(), next_feats, pareto_w_cpu,
-                float(done), valid_action_mask=np.ones(len(next_feats), dtype=bool),
-            )
+            if ar:
+                following = (z_global.cpu(), torch.stack(next_feats)) if next_feats and not done else None
+                hl_agent.store_transition((prev_hl_z_global, sfc_feat_cpu), following, r_H, done)
+            else:
+                hl_agent.store_transition(
+                    prev_hl_z_global, sfc_feat_cpu, pareto_w_cpu, sfc_idx, hl_reward_vec,
+                    z_global.cpu(), next_feats, pareto_w_cpu,
+                    float(done), valid_action_mask=np.ones(len(next_feats), dtype=bool),
+                )
 
         if train and (sfc_total_count % cfg.train.train_interval_sfc == 0):
             if cfg.train.ablation_mode in ["HRL-VGAE", "HRL-noVGAE", "Random-Fit", "GreedyFIFO"] and not ll_frozen:
@@ -502,7 +560,7 @@ def run_episode(
             total_deploy_cost=env.total_deploy_cost,
         )
 
-    if train and not fixed_weight:
+    if train and not ar and not fixed_weight:
         scalarizer.adapt_weights(
             env.acceptance_ratio(),
             min(1.0, (env.total_deploy_cost / max(1.0, env.accepted)) / 1000.0),
@@ -510,7 +568,8 @@ def run_episode(
         scalarizer.w_accept = scalarizer.w_accept * 0.9 + w_accept * 0.1
         scalarizer.w_cost = 1.0 - scalarizer.w_accept
 
-    return {
+    stats = {
+        "wait_count": len(env.waited), "wait_success": wait_success,
         "hl_reward": ep_hl_r, "ll_reward": ep_ll_r,
         "acceptance_ratio": env.acceptance_ratio(),
         "accepted": env.accepted, "rejected": env.rejected,
@@ -519,6 +578,13 @@ def run_episode(
         "ll_loss": ll_loss_acc / max(1, ll_updates),
         "hl_updates": hl_updates, "ll_updates": ll_updates,
         "epsilon_hl": hl_agent.epsilon, "epsilon_ll": ll_agent.epsilon,
+    }
+    if ar:
+        if ep_hl_r != env.accepted or pending_waits:
+            raise RuntimeError("Incomplete AR reward accounting")
+        return stats
+    return {
+        **stats,
         "total_deploy_cost": env.total_deploy_cost,
         "avg_cost_per_accepted": (env.total_deploy_cost / env.accepted) if env.accepted > 0 else 0.0,
         "total_node_placement_cost": env.total_node_placement_cost,
@@ -538,6 +604,8 @@ def main():
     parser.add_argument("--warmup-epochs", type=int, default=None,
                         help="Full exploration epochs (default: 2 from scratch, 0 for fine-tuning)")
     parser.add_argument("--verbose", action="store_true")
+    parser.add_argument("--objective", choices=["ar", "pareto"],
+                        help="Fresh runs default to ar. Resume and fine-tuning inherit the checkpoint objective.")
     parser.add_argument("--archive-size", type=int, default=200)
     parser.add_argument("--train-file", type=str, default="")
     parser.add_argument("--pretrained-vgae", type=str, default="")
@@ -549,6 +617,10 @@ def main():
     init.add_argument("--resume-train", action="store_true")
     init.add_argument("--finetune-from", metavar="SOURCE_PT",
                       help="Start a new run from a full VGAE + HL + LL policy with fresh optimizers and replay")
+    parser.add_argument("--future-wait", action="store_true",
+                        help="Enable future resource features and learned one-slot WAIT (HRL-VGAE)")
+    parser.add_argument("--candidate-ratios", action=argparse.BooleanOptionalAction,
+                        help="Use per-node CPU, RAM and HDD ratios (default for fresh --future-wait)")
     parser.add_argument("--save-replay-buffer", action="store_true")
     parser.add_argument("--seed", type=int, default=None)
     parser.add_argument("--deterministic", action="store_true")
@@ -586,15 +658,50 @@ def main():
         if len({os.path.normcase(os.path.realpath(p)) for p in paths}) != len(paths):
             parser.error("Fine-tuning source, last checkpoint, best checkpoint and CSV must be distinct")
 
+    if args.finetune_from:
+        source = torch.load(args.finetune_from, map_location="cpu", weights_only=True)
+        cfg.restore_future_config(source.get("arch_cfg") or {})
+    elif args.resume_train:
+        if not os.path.isfile(args.checkpoint):
+            parser.error("Missing checkpoint for --resume-train")
+        _rckpt = torch.load(args.checkpoint, map_location="cpu", weights_only=True)
+        cfg.restore_future_config(_rckpt.get("arch_cfg") or {})
+        if args.future_wait and not cfg.future_wait:
+            parser.error("Use --finetune-from to upgrade an older checkpoint")
+    if args.objective:
+        if (args.resume_train or args.finetune_from) and cfg.objective != args.objective:
+            parser.error("Checkpoint objective mismatch. Use --pretrained-vgae to start new Q networks.")
+        cfg.objective = args.objective
+    print(f"[objective] {cfg.objective} | {cfg.n_objectives} Q value(s) per action", flush=True)
+    cfg.future_wait |= args.future_wait
+    if args.candidate_ratios is not None:
+        if args.resume_train and args.candidate_ratios != cfg.candidate_ratios:
+            parser.error("Resume requires the same candidate features as the checkpoint")
+        if cfg.candidate_ratios and not args.candidate_ratios:
+            parser.error("Cannot remove candidate ratios from an existing policy")
+        cfg.candidate_ratios = args.candidate_ratios
+    elif not args.resume_train and not args.finetune_from:
+        cfg.candidate_ratios = cfg.future_wait
+    if cfg.candidate_ratios and (args.ablation != "HRL-VGAE" or args.ll_checkpoint):
+        parser.error("Candidate ratios require HRL-VGAE and a matching full policy or fresh training")
+    if cfg.candidate_ratios:
+        print(f"[LL] Candidate resource ratios enabled | VNF={cfg.d_vnf} LL={cfg.d_ll_input}")
+    if cfg.future_wait and (args.ablation != "HRL-VGAE" or args.ll_checkpoint):
+        parser.error("Future WAIT requires HRL-VGAE and a matching full policy or fresh training")
+
+    if args.pretrained_vgae and not args.resume_train:
+        encoder = torch.load(args.pretrained_vgae, map_location="cpu", weights_only=True)
+        cfg.vgae.d_in = (encoder.get("pretrain_cfg") or encoder.get("arch_cfg") or {}).get("d_in", 8)
+        del encoder
     env = NFVEnvironment(cfg)
     vgae = MNVGAE(cfg).to(device)
     hl_agent = HLAgent(cfg, device)
     ll_agent = LLAgent(cfg, device)
     vgae_optimizer = (
         load_pretrained_vgae(vgae, args.pretrained_vgae, device, cfg)
-        if args.pretrained_vgae else optim.Adam(vgae.parameters(), lr=cfg.vgae.lr)
+        if args.pretrained_vgae and not args.resume_train else optim.Adam(vgae.parameters(), lr=cfg.vgae.lr)
     )
-    scalarizer = ParetoScalarizer(cfg)
+    scalarizer = None if cfg.ar_only else ParetoScalarizer(cfg)
 
     ll_frozen = False
     if args.ll_checkpoint:
@@ -607,7 +714,7 @@ def main():
         print(f"[ablation] LL policy loaded from {args.ll_checkpoint}, training frozen.")
 
     tracker = MetricsTracker()
-    pareto_archive = ParetoArchive(max_size=args.archive_size)
+    pareto_archive = None if cfg.ar_only else ParetoArchive(max_size=args.archive_size)
 
     best_val_ar = -1.0
     best_val_cost = float("inf")
@@ -615,8 +722,6 @@ def main():
     global_ep = 0
     finetune_source = None
     if args.finetune_from:
-        # Keep the source replay tensors off the GPU and release them before training.
-        source = torch.load(args.finetune_from, map_location="cpu", weights_only=True)
         _load_policy(source, cfg, env, vgae, hl_agent, ll_agent, scalarizer, resume=False)
         finetune_source = {"path": args.finetune_from, "epoch": source.get("epoch")}
         del source
@@ -625,8 +730,10 @@ def main():
         print(f"[finetune] Initialized from {args.finetune_from} (source epoch {finetune_source['epoch']}) "
               f"at epoch 1, global_ep=0, epsilon={hl_agent.epsilon}", flush=True)
     elif args.resume_train and os.path.isfile(args.checkpoint):
-        _rckpt = torch.load(args.checkpoint, map_location=device)
         _load_policy(_rckpt, cfg, env, vgae, hl_agent, ll_agent, scalarizer, resume=True)
+        if "vgae_opt" in _rckpt and _rckpt["vgae_opt"] is None:
+            vgae.requires_grad_(False)
+            vgae_optimizer = None
         finetune_source = _rckpt.get("finetune_source")
         if args.warmup_epochs is None:
             args.warmup_epochs = _rckpt.get("warmup_epochs")
@@ -645,6 +752,7 @@ def main():
         global_ep = int(_rckpt.get("global_ep", 0))
         best_val_ar = float(_rckpt.get("best_val_ar", -1.0))
         best_val_cost = float(_rckpt.get("best_val_cost", float("inf")))
+        hl_agent.wait_buffer.extend(_rckpt.get("wait_buffer", []))
         if "hl_buffer" in _rckpt:
             hl_agent.buffer.buf.extend(_rckpt["hl_buffer"])
         if "ll_buffer" in _rckpt:
@@ -676,12 +784,16 @@ def main():
             "ll_q": ll_agent.q_net.state_dict(),
             "ablation_mode": cfg.train.ablation_mode,
             "arch_cfg": {
+                "future_wait": cfg.future_wait,
+                "candidate_ratios": cfg.candidate_ratios,
+                "future_horizon": cfg.future_horizon,
+                "objective": cfg.objective,
                 "d_in": cfg.vgae.d_in,
                 "d_hidden": cfg.vgae.d_hidden,
                 "d_latent": cfg.vgae.d_latent,
                 "temporal": cfg.vgae.temporal,
                 "d_sfc": cfg.qnet.d_sfc,
-                "d_vnf": cfg.qnet.d_vnf,
+                "d_vnf": cfg.d_vnf,
                 "d_hl_input": cfg.d_hl_input,
                 "d_ll_input": cfg.d_ll_input,
             },
@@ -694,8 +806,6 @@ def main():
             "hl_opt": hl_agent.optimizer.state_dict(),
             "ll_opt": ll_agent.optimizer.state_dict(),
             "vgae_opt": vgae_optimizer.state_dict() if vgae_optimizer is not None else None,
-            "w_accept": scalarizer.w_accept,
-            "w_cost": scalarizer.w_cost,
             "epsilon_hl": hl_agent.epsilon,
             "epsilon_ll": ll_agent.epsilon,
             "hl_train_steps": hl_agent.train_steps,
@@ -703,7 +813,6 @@ def main():
             "epoch": epoch_num,
             "global_ep": global_ep,
             "best_val_ar": best_val_ar,
-            "best_val_cost": best_val_cost,
             "rng_states": {
                 "python": random.getstate(),
                 "numpy": _checkpoint_sequence(np.random.get_state()),
@@ -711,12 +820,17 @@ def main():
                 "cuda": torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None,
             },
         }
+        if not cfg.ar_only:
+            payload["arch_cfg"]["wait_penalty"] = cfg.reward.wait_penalty
+            payload.update(w_accept=scalarizer.w_accept, w_cost=scalarizer.w_cost,
+                           best_val_cost=best_val_cost)
         if args.save_replay_buffer:
+            payload["wait_buffer"] = list(hl_agent.wait_buffer)
             payload["hl_buffer"] = _checkpoint_sequence(list(hl_agent.buffer.buf))
             payload["ll_buffer"] = _checkpoint_sequence(list(ll_agent.buffer.buf))
         return payload
 
-    with TrainingLogger(log_dir=args.log_dir, csv_path=args.csv) as logger:
+    with TrainingLogger(log_dir=args.log_dir, csv_path=args.csv, ar_only=cfg.ar_only) as logger:
         rejection_log = RejectionLog(args.csv)
         try:
             for epoch in range(start_epoch, args.epochs + 1):
@@ -753,15 +867,19 @@ def main():
                         logger.log(m)
 
                         phase = "WARMUP" if is_warmup else "TRAIN"
-                        avg_c = (m.total_deploy_cost / m.accepted) if m.accepted > 0 else 0.0
+                        extra = ""
+                        if not cfg.ar_only:
+                            extra = (f"DeployCost={m.total_deploy_cost:.2f} "
+                                     f"AvgCost={m.total_deploy_cost / max(1, m.accepted):.2f} "
+                                     f"NodeCost={stats['total_node_placement_cost']:.2f} | "
+                                     f"Archive={stats['pareto_archive_size']} | ")
                         print(
                             f"[{phase}] Ep {global_ep:5d} | Epoch {epoch}/{args.epochs} | "
                             f"AccRatio={m.acceptance_ratio:.3f} | acc={m.accepted} rej={m.rejected} | "
+                            f"WaitOK={stats['wait_success']}/{stats['wait_count']} | "
                             f"HL_R={m.hl_reward:.2f} LL_R={m.ll_reward:.2f} | "
                             f"HL_L={m.hl_loss:.4f} LL_L={m.ll_loss:.4f} VGAE_L={m.vgae_loss:.4f} | "
-                            f"eps={m.epsilon:.3f} | DeployCost={m.total_deploy_cost:.2f} AvgCost={avg_c:.2f} "
-                            f"NodeCost={stats.get('total_node_placement_cost', 0.0):.2f} | "
-                            f"Archive={stats['pareto_archive_size']} | time={time.perf_counter() - ep_start:.1f}s",
+                            f"eps={m.epsilon:.3f} | {extra}time={time.perf_counter() - ep_start:.1f}s",
                             flush=True,
                         )
 
@@ -769,6 +887,7 @@ def main():
                     prev_hl_eps, prev_ll_eps = hl_agent.epsilon, ll_agent.epsilon
                     hl_agent.epsilon, ll_agent.epsilon = 0.0, 0.0
                     val_ars, val_costs = [], []
+                    val_waits = val_success = 0
                     try:
                         with torch.no_grad():
                             for val_index, vp in enumerate(val_paths, 1):
@@ -776,14 +895,26 @@ def main():
                                 env.reset(vG, vreqs, topology_id=vtopo)
                                 vstats = run_episode(env, vgae, hl_agent, ll_agent, None, scalarizer, cfg, device, train=False)
                                 rejection_log.record(env, vp, epoch, "validation", val_index)
+                                val_waits += vstats["wait_count"]
+                                val_success += vstats["wait_success"]
                                 val_ars.append(float(vstats["acceptance_ratio"]))
-                                val_costs.append(float(vstats["total_deploy_cost"]))
+                                if not cfg.ar_only:
+                                    val_costs.append(float(vstats["total_deploy_cost"]))
                     finally:
                         hl_agent.epsilon, ll_agent.epsilon = prev_hl_eps, prev_ll_eps
-                    v_ar, v_cost = float(np.mean(val_ars)), float(np.mean(val_costs))
-                    print(f"[VAL] Epoch {epoch} | val_AR={v_ar:.4f} | val_cost={v_cost:.2f}", flush=True)
-                    if v_ar > best_val_ar or (abs(v_ar - best_val_ar) < 1e-12 and v_cost < best_val_cost):
-                        best_val_ar, best_val_cost = v_ar, v_cost
+                    v_ar = float(np.mean(val_ars))
+                    improved = v_ar > best_val_ar
+                    extra = ""
+                    if not cfg.ar_only:
+                        v_cost = float(np.mean(val_costs))
+                        extra = f"val_cost={v_cost:.2f} "
+                        improved |= abs(v_ar - best_val_ar) < 1e-12 and v_cost < best_val_cost
+                        if improved:
+                            best_val_cost = v_cost
+                    print(f"[VAL] Epoch {epoch} | val_AR={v_ar:.4f} | {extra}"
+                          f"WaitOK={val_success}/{val_waits}", flush=True)
+                    if improved:
+                        best_val_ar = v_ar
                         _atomic_torch_save(_build_ckpt_payload(epoch), best_ckpt_path)
                         print(f"[VAL] Saved best checkpoint -> {best_ckpt_path}", flush=True)
                 rejection_log.flush()

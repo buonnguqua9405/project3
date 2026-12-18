@@ -164,6 +164,8 @@ class NFVEnvironment:
         self.total_node_placement_cost = 0.0
         self.t = 0.0
         self.queue = []
+        self._deferred = []
+        self.waited = set()
         self.active_embeddings = []
         self._load_std_cache = None
         self._edge_index_cache = None
@@ -232,7 +234,7 @@ class NFVEnvironment:
 
     def get_sfc_scalar_features(self, sfc: SFCRequest, t: Optional[float] = None) -> np.ndarray:
         q_t = self.t if t is None else float(t)
-        return sfc.to_feature_vector(
+        features = sfc.to_feature_vector(
             q_t,
             bw_scale=self._sfc_bw_scale,
             fk_scale=self._sfc_fk_scale,
@@ -241,8 +243,31 @@ class NFVEnvironment:
             hop_dist_norm=self.get_hop_distance_norm(sfc.source, sfc.dest),
         )
 
+        if self.cfg.future_wait:
+            return np.append(features, np.float32(sfc.sfc_id in self.waited))
+        return features
+
     def get_vnf_cpu_norm(self, vnf) -> float:
         return float(np.clip(vnf.cpu_req / max(1e-6, self._vnf_cpu_scale), 0.0, 1.0))
+
+    def candidate_resource_ratios(self, vnf, start, placements):
+        """Snapshot before allocation, indexed by node ID. Only masked-in rows are scored."""
+        ratios = np.zeros((self.num_nodes, 6), dtype=np.float32)
+        demands = (("cpu", vnf.cpu_req), ("ram", vnf.ram_req), ("hdd", vnf.hdd_req))
+        for node, (_, end, _) in placements.items():
+            nd = self.G.nodes[node]
+            for j, (name, demand) in enumerate(demands):
+                if demand == 0:
+                    continue  # Also covers absent RAM/HDD with zero capacity.
+                times, values = nd[f"_{name}_times"], nd[f"_{name}_values"]
+                now = self._res_query(times, values, start)
+                minimum = self._res_min(times, values, start, end)
+                # placement_options already checked the full interval for this node.
+                if minimum < demand:
+                    raise ValueError(f"Infeasible placement for {name} on node {node}")
+                ratios[node, j] = demand / now
+                ratios[node, j + 3] = demand / minimum
+        return ratios
 
     def estimate_sfc_max_cost(self, sfc: SFCRequest) -> float:
         dc = self.cfg.deploy_cost
@@ -522,7 +547,7 @@ class NFVEnvironment:
         obs = {
             "node_features": (
                 get_node_features_from_graph(self.G, self.cfg.vgae.d_in, q_t)
-                if self._dataset_mode
+                if self._dataset_mode or self.cfg.vgae.d_in == 16
                 else get_node_features(self.G, self.cfg, q_t)
             ),
             "edge_index": self._build_edge_index(),
@@ -532,6 +557,30 @@ class NFVEnvironment:
         self._obs_cache_key = key
         self._obs_cache = obs
         return obs
+
+    def future_features(self, t):
+        """Free fraction at t+1 and minimum on [t,t+H), from current reservations."""
+        features = np.zeros((self.num_nodes, 8), dtype=np.float32)
+
+        def profile(data, name):
+            total = data.get(name + "_total", 0)
+            if total <= 0:
+                return 0., 0.
+            times, values = data[f"_{name}_times"], data[f"_{name}_values"]
+            return (self._res_query(times, values, t + 1) / total,
+                    self._res_min(times, values, t, t + self.cfg.future_horizon) / total)
+
+        for u in self._server_nodes:
+            for j, name in enumerate(("cpu", "ram", "hdd")):
+                features[u, j], features[u, j + 4] = profile(self.G.nodes[u], name)
+        for u, v, edge in self.G.edges(data=True):
+            free, minimum = profile(edge, "bw")
+            for node in (u, v):
+                features[node, 3] += free
+                features[node, 7] += minimum
+        degrees = np.array([max(1, self.G.degree(u)) for u in range(self.num_nodes)])
+        features[:, 3::4] /= degrees[:, None]
+        return features
 
     def _build_edge_index(self) -> np.ndarray:
         if self._edge_index_cache is not None:
@@ -697,12 +746,14 @@ class NFVEnvironment:
         self.accepted += 1
         self.total_attempted += 1
         self.total_deploy_cost += deploy_cost
-        self.total_node_placement_cost += self._node_placement_cost(allocations)
+        if not self.cfg.ar_only:
+            self.total_node_placement_cost += self._node_placement_cost(allocations)
         return True
 
     def _record_outcome(self, sfc, reason, **details):
         self.outcomes.append(dict(
             sfc_id=sfc.sfc_id, arrival=sfc.arrival_time, decision_time=self.t,
+            waited=int(sfc.sfc_id in self.waited),
             deadline=sfc.deadline, length=sfc.F_k, reason=reason, **details,
         ))
 
@@ -723,8 +774,28 @@ class NFVEnvironment:
             rc.mu_cpu * sfc.total_cpu_req() + rc.mu_bw * sfc.bandwidth * (sfc.F_k + 1)
         ) / max(1, sfc.F_k)
 
+    def can_wait(self, sfc):
+        retry = self.t + 1
+        return (self.cfg.future_wait and sfc.sfc_id not in self.waited
+                and not sfc.is_expired(retry) and not self._pending
+                and (self._dataset_mode or retry < self.cfg.train.episode_horizon)
+                and any(q is sfc for q in self.queue))
+
+    def defer_sfc(self, sfc):
+        if not self.can_wait(sfc):
+            raise ValueError("Invalid WAIT action")
+        self.remove_sfc_from_queue(sfc)
+        self.waited.add(sfc.sfc_id)
+        heapq.heappush(self._deferred, (self.t + 1, len(self.waited), sfc))
+
+    def _wake_deferred(self):
+        while self._deferred and self._deferred[0][0] <= self.t:
+            self.queue.append(heapq.heappop(self._deferred)[2])
+
     def _next_event_time(self) -> Optional[float]:
         times = []
+        if self._deferred:
+            times.append(self._deferred[0][0])
         if self._op_heap:
             times.append(self._op_heap[0][0])
         if self._dataset_mode and self._req_cursor < len(self._all_requests):
@@ -737,17 +808,19 @@ class NFVEnvironment:
             return False
         self._load_std_cache = None
         if self._dataset_mode:
-            if self._req_cursor >= len(self._all_requests):
+            if not self._deferred and self._req_cursor >= len(self._all_requests):
                 return True
             self.t = self._next_event_time()
             self._release_expired_active_sfcs()
             self._flush_arrivals()
-            return not self.queue and self._req_cursor == len(self._all_requests)
+            self._wake_deferred()
+            return not self.queue and not self._deferred and self._req_cursor == len(self._all_requests)
 
         self.t = float(math.floor(self.t) + 1)
         self._release_expired_active_sfcs()
         if self.t >= self.cfg.train.episode_horizon:
             return True
+        self._wake_deferred()
         if int(self.t) % self.cfg.sfc.arrival_interval == 0:
             self._arrive_sfcs_random()
         return False

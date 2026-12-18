@@ -567,6 +567,7 @@ def train_one(train_file, checkpoint, csv_path, epochs, passes_per_file, warmup_
     ensure_dir(csv_path.parent)
     cmd = [
         sys.executable, str(PROJECT_ROOT / "train.py"),
+        "--objective", "pareto",  # This legacy benchmark scans weights and reports hypervolume.
         "--train-file", str(train_file),
         "--checkpoint", str(checkpoint),
         "--csv", str(csv_path),
